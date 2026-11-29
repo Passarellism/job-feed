@@ -126,46 +126,10 @@
   "first_seen": "2026-11-23T22:41:34.124912+00:00"
  },
  {
-  "id": "ashby:ramp:be7b0a9e-44b0-4c0f-b947-563c83f5ca10",
-  "company": "Ramp",
-  "title": "Solutions Consultant, Post Sales, Strategic",
-  "location": "Remote (US) | Remote (Canada) | San Francisco, CA | New York, NY (HQ) | Toronto, ON | Miami, FL | United States",
-  "remote": true,
-  "url": "https://jobs.ashbyhq.com/ramp/be7b0a9e-44b0-4c0f-b947-563c83f5ca10",
-  "posted": "2026-11-19T19:09:55.904000+00:00",
-  "comp": "$0 – $298K • Offers Equity • Multiple Ranges",
-  "ats": "ashby",
-  "location_tag": "remote-US",
-  "company_tags": [
-   "fintech",
-   "linkedin-follow"
-  ],
-  "connections": 6,
-  "first_seen": "2026-11-19T19:30:00.086965+00:00"
- },
- {
-  "id": "greenhouse:brex:8950778002",
-  "company": "Brex",
-  "title": "Accounting Partnerships Manager",
-  "location": "New York, New York, United States | New York, NY | San Francisco, CA | San Francisco, California, United States | New York, NY | San Francisco, CA",
-  "remote": null,
-  "url": "https://www.brex.com/careers/8950778002?gh_jid=8950778002",
-  "posted": "2026-11-18T22:23:02+00:00",
-  "comp": "$135,600 - $169,500",
-  "ats": "greenhouse",
-  "location_tag": "relocation-NYC/SF",
-  "company_tags": [
-   "fintech",
-   "linkedin-follow"
-  ],
-  "connections": 0,
-  "first_seen": "2026-11-19T19:30:00.086965+00:00"
- },
- {
   "id": "greenhouse:brex:8962370002",
   "company": "Brex",
   "title": "Embedded Implementation Consultant",
-  "location": "Seattle, Washington, United States | New York, NY | Salt Lake City, UT | San Francisco, CA | Seattle, WA | Vancouver | Salt Lake City, Utah, United States | New York, NY | Salt Lake City, UT | San Francisco, CA | Seattle, WA | Vancouver | San Francisco, California, United States | New York, NY | Salt Lake City, UT | San Francisco, CA | Seattle, WA | Vancouver | New York, New York, United States | New York, NY | Salt Lake City, UT | San Francisco, CA | Seattle, WA | Vancouver | Vancouver, British Columbia, Canada | New York, NY | Salt Lake City, UT | San Francisco, CA | Seattle, WA | Vancouver",
+  "location": "Seattle, Washington, United States | New York, NY | Salt Lake City, UT | San Francisco, CA | Seattle, WA | Vancouver | San Francisco, California, United States | New York, NY | Salt Lake City, UT | San Francisco, CA | Seattle, WA | Vancouver | New York, New York, United States | New York, NY | Salt Lake City, UT | San Francisco, CA | Seattle, WA | Vancouver | Vancouver, British Columbia, Canada | New York, NY | Salt Lake City, UT | San Francisco, CA | Seattle, WA | Vancouver | Salt Lake City, Utah, United States | New York, NY | Salt Lake City, UT | San Francisco, CA | Seattle, WA | Vancouver",
   "remote": null,
   "url": "https://www.brex.com/careers/8962370002?gh_jid=8962370002",
   "posted": "2026-11-25T16:53:35+00:00",
@@ -232,23 +196,6 @@
   "first_seen": "2026-11-21T17:59:55.153216+00:00"
  },
  {
-  "id": "ashby:secureframe:f7d8854b-f23b-42a7-9ac1-6d09bd885160",
-  "company": "Secureframe",
-  "title": "Presales Solutions Engineer, Defense",
-  "location": "New York, NY | New York, New York, United States",
-  "remote": true,
-  "url": "https://jobs.ashbyhq.com/secureframe/f7d8854b-f23b-42a7-9ac1-6d09bd885160",
-  "posted": "2026-11-19T18:33:05.639000+00:00",
-  "comp": "$150K – $175K",
-  "ats": "ashby",
-  "location_tag": "remote-US",
-  "company_tags": [
-   "saas"
-  ],
-  "connections": 0,
-  "first_seen": "2026-11-19T19:30:00.086965+00:00"
- },
- {
   "id": "ashby:hex:158fc2e0-f3f0-40f0-b120-ec3519646fd2",
   "company": "Hex",
   "title": "Sales Engineering Manager, Commercial",
@@ -284,24 +231,6 @@
   "first_seen": "2026-11-25T20:29:28.190999+00:00"
  },
  {
-  "id": "lever:outreach:b7eb292a-f68f-4266-b67a-049c6cafba48",
-  "company": "Outreach",
-  "title": "Senior Forward Deployed Engineer, Managed Services",
-  "location": "Seattle, WA",
-  "remote": true,
-  "url": "https://jobs.lever.co/outreach/b7eb292a-f68f-4266-b67a-049c6cafba48",
-  "posted": "2026-11-19T17:56:41.417000+00:00",
-  "comp": "$110,000-$135,000 USD",
-  "ats": "lever",
-  "location_tag": "remote-unclear",
-  "company_tags": [
-   "saas",
-   "linkedin-follow"
-  ],
-  "connections": 0,
-  "first_seen": "2026-11-19T19:30:00.086965+00:00"
- },
- {
   "id": "ashby:attio:ecb92574-646c-4cf3-8156-f2899c540eca",
   "company": "Attio",
   "title": "Sales Development Representative",
@@ -319,91 +248,6 @@
   "first_seen": "2026-11-26T20:12:20.435719+00:00"
  },
  {
-  "id": "ashby:vitally:f74c9f35-4d7a-4082-b0fc-3a679ef5ef2a",
-  "company": "Vitally",
-  "title": "Sales Development Representative",
-  "location": "United States",
-  "remote": true,
-  "url": "https://jobs.ashbyhq.com/vitally/f74c9f35-4d7a-4082-b0fc-3a679ef5ef2a",
-  "posted": "2026-11-19T00:26:35.496000+00:00",
-  "comp": "$65,000 - $85,000",
-  "ats": "ashby",
-  "location_tag": "remote-US",
-  "company_tags": [
-   "saas"
-  ],
-  "connections": 0,
-  "first_seen": "2026-11-19T19:30:00.086965+00:00"
- },
- {
-  "id": "ashby:planhat:378dbb62-3a70-4e05-a6d7-20687b91b1dd",
-  "company": "Planhat",
-  "title": "Solutions Engineer | Americas",
-  "location": "Boston | Los Angeles | New York | Toronto | Atlanta | Indianapolis | Boston, Massachussets, United States",
-  "remote": false,
-  "url": "https://jobs.ashbyhq.com/planhat/378dbb62-3a70-4e05-a6d7-20687b91b1dd",
-  "posted": "2026-11-19T15:51:49.452000+00:00",
-  "comp": "$140,000 - $155,000",
-  "ats": "ashby",
-  "location_tag": "relocation-NYC/SF",
-  "company_tags": [
-   "saas"
-  ],
-  "connections": 0,
-  "first_seen": "2026-11-19T19:30:00.086965+00:00"
- },
- {
-  "id": "greenhouse:gleanwork:4755859005",
-  "company": "Glean",
-  "title": "Enterprise Solutions Engineer, East",
-  "location": "Remote - US",
-  "remote": null,
-  "url": "https://job-boards.greenhouse.io/gleanwork/jobs/4755859005",
-  "posted": "2026-11-18T20:34:49+00:00",
-  "comp": "$180,000 - $230,000",
-  "ats": "greenhouse",
-  "location_tag": "remote-US",
-  "company_tags": [
-   "saas"
-  ],
-  "connections": 1,
-  "first_seen": "2026-11-19T19:30:00.086965+00:00"
- },
- {
-  "id": "greenhouse:gleanwork:4755877005",
-  "company": "Glean",
-  "title": "Enterprise Solutions Engineer, Texas",
-  "location": "Remote - US",
-  "remote": null,
-  "url": "https://job-boards.greenhouse.io/gleanwork/jobs/4755877005",
-  "posted": "2026-11-18T20:50:24+00:00",
-  "comp": "$170,000 - $215,000",
-  "ats": "greenhouse",
-  "location_tag": "remote-US",
-  "company_tags": [
-   "saas"
-  ],
-  "connections": 1,
-  "first_seen": "2026-11-19T19:30:00.086965+00:00"
- },
- {
-  "id": "greenhouse:gleanwork:4755916005",
-  "company": "Glean",
-  "title": "Enterprise Solutions Engineer, West",
-  "location": "San Francisco Bay Area | Remote - US",
-  "remote": null,
-  "url": "https://job-boards.greenhouse.io/gleanwork/jobs/4755916005",
-  "posted": "2026-11-18T22:15:32+00:00",
-  "comp": "$180,000 - $230,000",
-  "ats": "greenhouse",
-  "location_tag": "remote-US",
-  "company_tags": [
-   "saas"
-  ],
-  "connections": 1,
-  "first_seen": "2026-11-19T19:30:00.086965+00:00"
- },
- {
   "id": "greenhouse:gleanwork:4757440005",
   "company": "Glean",
   "title": "Strategic Solutions Engineer, West",
@@ -418,40 +262,6 @@
    "saas"
   ],
   "connections": 1,
-  "first_seen": "2026-11-21T17:59:55.153216+00:00"
- },
- {
-  "id": "ashby:harvey:e1a075aa-509b-4b6f-b19f-269f38df5fc1",
-  "company": "Harvey",
-  "title": "GTM Onboarding Lead",
-  "location": "New York | New York, New York, USA | San Francisco | San Francisco, California, USA",
-  "remote": true,
-  "url": "https://jobs.ashbyhq.com/harvey/e1a075aa-509b-4b6f-b19f-269f38df5fc1",
-  "posted": "2026-11-18T19:11:34.229000+00:00",
-  "comp": "$180K – $247K • Offers Equity • Offers Bonus",
-  "ats": "ashby",
-  "location_tag": "remote-US",
-  "company_tags": [
-   "saas"
-  ],
-  "connections": 0,
-  "first_seen": "2026-11-18T19:25:15.990736+00:00"
- },
- {
-  "id": "ashby:harvey:16a93c5c-2e85-4d5d-9bad-3800a5d0fbcf",
-  "company": "Harvey",
-  "title": "Scaled Customer Success Manager (SMB)",
-  "location": "San Francisco | Chicago | San Francisco, California, USA | Chicago | Chicago, Illinois, United States",
-  "remote": false,
-  "url": "https://jobs.ashbyhq.com/harvey/16a93c5c-2e85-4d5d-9bad-3800a5d0fbcf",
-  "posted": "2026-11-18T21:56:27.469000+00:00",
-  "comp": "$115K – $130K • Offers Equity • OTE 80/20",
-  "ats": "ashby",
-  "location_tag": "relocation-NYC/SF",
-  "company_tags": [
-   "saas"
-  ],
-  "connections": 0,
   "first_seen": "2026-11-21T17:59:55.153216+00:00"
  },
  {
@@ -488,23 +298,6 @@
   ],
   "connections": 0,
   "first_seen": "2026-11-25T20:29:28.190999+00:00"
- },
- {
-  "id": "greenhouse:checkr:8399435",
-  "company": "Checkr",
-  "title": "Customer Success Implementation Specialist",
-  "location": "Denver, Colorado, United States; San Francisco, California, United States | San Francisco",
-  "remote": null,
-  "url": "https://job-boards.greenhouse.io/checkr/jobs/8399435",
-  "posted": "2026-11-18T22:21:38+00:00",
-  "comp": "$88,000 — $103,000",
-  "ats": "greenhouse",
-  "location_tag": "CO",
-  "company_tags": [
-   "saas"
-  ],
-  "connections": 0,
-  "first_seen": "2026-11-19T19:30:00.086965+00:00"
  },
  {
   "id": "greenhouse:twilio:8350195",
@@ -556,23 +349,6 @@
   ],
   "connections": 2,
   "first_seen": "2026-11-24T21:16:12.145976+00:00"
- },
- {
-  "id": "greenhouse:datadog:8384194",
-  "company": "Datadog",
-  "title": "National Partner Manager",
-  "location": "Atlanta, Georgia, USA; Boston, Massachusetts, USA; Chicago, Illinois, USA; Denver, Colorado, USA; New York, New York, USA; San Francisco, California, USA | Atlanta | Boston | Chicago | Denver | New York | Remote - Texas | San Francisco | Texas, USA, Remote | Atlanta | Boston | Chicago | Denver | New York | Remote - Texas | San Francisco",
-  "remote": null,
-  "url": "https://careers.datadoghq.com/detail/8384194/?gh_jid=8384194",
-  "posted": "2026-11-19T19:01:21+00:00",
-  "comp": "$113,000 — $150,000",
-  "ats": "greenhouse",
-  "location_tag": "CO",
-  "company_tags": [
-   "saas"
-  ],
-  "connections": 2,
-  "first_seen": "2026-11-20T19:07:54.875478+00:00"
  },
  {
   "id": "ashby:supabase:f035bda1-b5d3-4c5b-8736-b9c335fe1c3b",
@@ -731,58 +507,6 @@
   ],
   "connections": 0,
   "first_seen": "2026-11-25T20:29:28.190999+00:00"
- },
- {
-  "id": "ashby:talkiatry:24e615b5-c781-48f7-ad25-d6a710b47d15",
-  "company": "Talkiatry",
-  "title": "Provider Partnerships Manager - Fort Worth, TX",
-  "location": "Fort Worth, TX | Fort Worth, Texas, United States",
-  "remote": true,
-  "url": "https://jobs.ashbyhq.com/talkiatry/24e615b5-c781-48f7-ad25-d6a710b47d15",
-  "posted": "2026-11-18T20:52:35.553000+00:00",
-  "comp": "$80K – $105K • Offers Commission • Offers Bonus • Uncapped Commission",
-  "ats": "ashby",
-  "location_tag": "remote-US",
-  "company_tags": [
-   "healthtech"
-  ],
-  "connections": 0,
-  "first_seen": "2026-11-19T19:30:00.086965+00:00"
- },
- {
-  "id": "ashby:talkiatry:9d2ab9e2-972c-432b-9785-a0d0ce16af05",
-  "company": "Talkiatry",
-  "title": "Provider Partnerships Manager - Seattle, WA",
-  "location": "Seattle, WA | Seattle, Washington, United States",
-  "remote": true,
-  "url": "https://jobs.ashbyhq.com/talkiatry/9d2ab9e2-972c-432b-9785-a0d0ce16af05",
-  "posted": "2026-11-18T20:50:54.436000+00:00",
-  "comp": "$80K – $105K • Offers Commission • Offers Bonus • Uncapped Commission",
-  "ats": "ashby",
-  "location_tag": "remote-US",
-  "company_tags": [
-   "healthtech"
-  ],
-  "connections": 0,
-  "first_seen": "2026-11-19T19:30:00.086965+00:00"
- },
- {
-  "id": "greenhouse:guild:8395830",
-  "company": "Guild",
-  "title": "Implementation Manager, Employer Partners",
-  "location": "Denver, CO, United States; United States | United States",
-  "remote": null,
-  "url": "https://www.guild.com/open-positions-at-guild?gh_jid=8395830",
-  "posted": "2026-11-18T19:39:47+00:00",
-  "comp": "$97,800 - $142,050",
-  "ats": "greenhouse",
-  "location_tag": "CO",
-  "company_tags": [
-   "saas",
-   "colorado"
-  ],
-  "connections": 0,
-  "first_seen": "2026-11-19T19:30:00.086965+00:00"
  },
  {
   "id": "greenhouse:conga:5308376007",

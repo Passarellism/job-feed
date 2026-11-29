@@ -1,7 +1,7 @@
 {
  "companies": 422,
  "boards_found": 299,
- "jobs_scanned": 15882,
+ "jobs_scanned": 15886,
  "by_ats": {
   "workable": 40,
   "greenhouse": 112,
@@ -25,11 +25,11 @@
  ],
  "dropped": {
   "title": 14345,
-  "location": 738,
-  "age": 727,
-  "pay": 3
+  "location": 739,
+  "age": 751,
+  "pay": 2
  },
- "run_at": "2026-11-28T18:58:31.817042+00:00",
- "matched_open": 61,
+ "run_at": "2026-11-29T19:17:59.188381+00:00",
+ "matched_open": 45,
  "new": 0
 }
