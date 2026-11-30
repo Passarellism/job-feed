@@ -9,7 +9,7 @@
  "ashby:abridge:acdfad1e-f38e-4850-99c2-f7c9ada11d8d": {
   "company": "Abridge",
   "first_seen": "2026-11-19T12:45:31.934596+00:00",
-  "outcome": "Worth a look (5, 5+ yrs, EHR/VDI)",
+  "outcome": "Expired (no action)",
   "role": "Sales Engineer",
   "source": "Feed",
   "url": "https://jobs.ashbyhq.com/Abridge/acdfad1e-f38e-4850-99c2-f7c9ada11d8d"
@@ -599,7 +599,7 @@
  "ashby:secureframe:f7d8854b-f23b-42a7-9ac1-6d09bd885160": {
   "company": "Secureframe",
   "first_seen": "2026-11-20T12:45:36.959418+00:00",
-  "outcome": "Worth a look (5, defense/compliance gap)",
+  "outcome": "Expired (no action)",
   "role": "Presales Solutions Engineer, Defense",
   "source": "Feed",
   "url": "https://jobs.ashbyhq.com/secureframe/f7d8854b-f23b-42a7-9ac1-6d09bd885160"
@@ -670,14 +670,14 @@
  "ashby:talkiatry:24e615b5-c781-48f7-ad25-d6a710b47d15": {
   "company": "Talkiatry",
   "first_seen": "2026-11-20T12:45:36.959418+00:00",
-  "outcome": "Worth a look (5, territory TX)",
+  "outcome": "Expired (no action)",
   "role": "Provider Partnerships Manager - Fort Worth, TX",
   "source": "Feed"
  },
  "ashby:talkiatry:9d2ab9e2-972c-432b-9785-a0d0ce16af05": {
   "company": "Talkiatry",
   "first_seen": "2026-11-20T12:45:36.959418+00:00",
-  "outcome": "Worth a look (5, territory WA)",
+  "outcome": "Expired (no action)",
   "role": "Provider Partnerships Manager - Seattle, WA",
   "source": "Feed"
  },
@@ -733,7 +733,7 @@
  "ashby:zip:2f9dc460-7f0d-4ecd-b3eb-6bc350be6dd7": {
   "company": "Zip",
   "first_seen": "2026-11-19T12:45:31.934596+00:00",
-  "outcome": "Worth a look (5, Senior, 5 yrs)",
+  "outcome": "Expired (no action)",
   "role": "Senior Solutions Consultant, Intake & Orchestration",
   "source": "Feed",
   "url": "https://jobs.ashbyhq.com/zip/2f9dc460-7f0d-4ecd-b3eb-6bc350be6dd7"
@@ -859,7 +859,7 @@
  "builtin:11536612": {
   "company": "Unite Us",
   "first_seen": "2026-11-20T12:45:36.959418+00:00",
-  "outcome": "Shown (fit 6, date unclear, 20% travel, $100-125K)",
+  "outcome": "Expired (no action)",
   "role": "Enterprise Implementation Manager",
   "source": "LinkedIn alert",
   "url": "https://www.builtincolorado.com/job/enterprise-implementation-manager/11536612"
@@ -1065,7 +1065,7 @@
  "builtin:11844420": {
   "company": "GC AI",
   "first_seen": "2026-11-19T12:45:31.934596+00:00",
-  "outcome": "Worth a look (5, reposted, date unclear)",
+  "outcome": "Expired (no action)",
   "role": "SDR, Executive Sales",
   "source": "Built In",
   "url": "https://www.builtincolorado.com/job/sales-development-representative-executive-sales/11844420"
@@ -1369,7 +1369,7 @@
  "builtin:12297882": {
   "company": "Sumo Logic",
   "first_seen": "2026-11-20T12:45:36.959418+00:00",
-  "outcome": "Worth a look (5, security domain)",
+  "outcome": "Expired (no action)",
   "role": "PreSales Solutions Engineer",
   "source": "Built In",
   "url": "https://www.builtincolorado.com/job/presales-solutions-engineer/12297882"
@@ -1433,7 +1433,7 @@
  "builtin:12319092": {
   "company": "Clearstory",
   "first_seen": "2026-11-19T12:45:31.934596+00:00",
-  "outcome": "Worth a look (5, no range, not read)",
+  "outcome": "Expired (no action)",
   "role": "Enterprise CSM - Specialty Contractors",
   "source": "Built In",
   "url": "https://www.builtincolorado.com/job/enterprise-customer-success-manager-specialty-contractors/12319092"
@@ -1441,7 +1441,7 @@
  "builtin:12320479": {
   "company": "Trnsact",
   "first_seen": "2026-11-19T12:45:31.934596+00:00",
-  "outcome": "Shown (fit 6, $65-80K base + comm)",
+  "outcome": "Expired (no action)",
   "role": "SDR - B2B SaaS",
   "source": "Built In",
   "url": "https://www.builtincolorado.com/job/sales-development-representative-b2b-saas/12320479"
@@ -1449,7 +1449,7 @@
  "builtin:12320494": {
   "company": "Trnsact",
   "first_seen": "2026-11-19T12:45:31.934596+00:00",
-  "outcome": "Shown (fit 6, not read in full)",
+  "outcome": "Expired (no action)",
   "role": "Strategic SDR, OEM and Lender",
   "source": "Built In",
   "url": "https://www.builtincolorado.com/job/strategic-sales-development-representative-oem-and-lender/12320494"
@@ -1457,7 +1457,7 @@
  "builtin:12322431": {
   "company": "Expensify",
   "first_seen": "2026-11-19T12:45:31.934596+00:00",
-  "outcome": "Shown (fit 7, 3+ yrs, date per Built In)",
+  "outcome": "Expired (no action)",
   "role": "Customer Success Manager",
   "source": "Built In",
   "url": "https://www.builtincolorado.com/job/customer-success-manager/12322431"
@@ -1472,7 +1472,7 @@
  "builtin:12337397": {
   "company": "Backblaze",
   "first_seen": "2026-11-20T12:45:36.959418+00:00",
-  "outcome": "Shown (fit 6, sibling SE role already applied)",
+  "outcome": "Expired (no action)",
   "role": "Solutions Engineer ($128-144K)",
   "source": "Built In",
   "url": "https://www.builtincolorado.com/job/solutions-engineer/12337397"
@@ -1495,7 +1495,7 @@
  "builtin:12351775": {
   "company": "Zocks",
   "first_seen": "2026-11-20T12:45:36.959418+00:00",
-  "outcome": "Worth a look (5, 4+ yrs, Built In apply)",
+  "outcome": "Expired (no action)",
   "role": "Enterprise Customer Success Manager",
   "source": "Built In",
   "url": "https://www.builtincolorado.com/job/enterprise-customer-success-manager/12351775"
@@ -1645,6 +1645,14 @@
   "source": "Built In",
   "url": "https://www.builtincolorado.com/job/implementation-specialist/12442011"
  },
+ "builtin:12445611": {
+  "company": "CDW",
+  "first_seen": "2026-11-30T12:45:41.708953+00:00",
+  "outcome": "Excluded (size, Senior CS, reseller)",
+  "role": "Sr Customer Success Manager- Google",
+  "source": "Built In",
+  "url": "https://www.builtincolorado.com/job/sr-customer-success-manager-google/12445611"
+ },
  "builtin:12448415": {
   "company": "Mark43",
   "first_seen": "2026-11-27T12:45:26.667878+00:00",
@@ -1693,6 +1701,14 @@
   "source": "Built In",
   "url": "https://www.builtincolorado.com/job/customer-success-manager-broker/12467112"
  },
+ "builtin:12469792": {
+  "company": "HighLevel",
+  "first_seen": "2026-11-30T12:45:41.708953+00:00",
+  "outcome": "Low fit (4, manager title, size, tops $90K)",
+  "role": "Manager, Implementation",
+  "source": "Built In",
+  "url": "https://www.builtincolorado.com/job/manager-implementation/12469792"
+ },
  "builtin:12472370": {
   "company": "Cellebrite",
   "first_seen": "2026-11-27T12:45:26.667878+00:00",
@@ -1732,6 +1748,14 @@
   "role": "Sales Development Representative",
   "source": "Built In",
   "url": "https://www.builtincolorado.com/job/sales-development-representative/12485289"
+ },
+ "builtin:12485746": {
+  "company": "NTT Ltd.",
+  "first_seen": "2026-11-30T12:45:41.708953+00:00",
+  "outcome": "Excluded (size, not read)",
+  "role": "Client Success Manager",
+  "source": "Built In",
+  "url": "https://www.builtincolorado.com/job/client-success-manager/12485746"
  },
  "builtin:12485771": {
   "company": "Onit",
@@ -1786,6 +1810,62 @@
   "outcome": "Low fit (4, govt facial recognition, not read)",
   "role": "Customer Success Manager, State & Local NE",
   "source": "Built In"
+ },
+ "builtin:12571129": {
+  "company": "Corsearch",
+  "first_seen": "2026-11-30T12:45:41.708953+00:00",
+  "outcome": "Low fit (4, 1900 emp size exception, 3-5 yrs, IP/legal tech)",
+  "role": "Customer Success Manager (US)",
+  "source": "Built In",
+  "url": "https://www.builtincolorado.com/job/customer-success-manager-us/12571129"
+ },
+ "builtin:12572357": {
+  "company": "NRC Health",
+  "first_seen": "2026-11-30T12:45:41.708953+00:00",
+  "outcome": "Shown (fit 6, healthcare, $70-120K, 30% travel, Built In apply)",
+  "role": "Customer Success Manager",
+  "source": "Built In",
+  "url": "https://www.builtincolorado.com/job/customer-success-manager/12572357"
+ },
+ "builtin:12573184": {
+  "company": "Clearstory",
+  "first_seen": "2026-11-30T12:45:41.708953+00:00",
+  "outcome": "Low fit (4, construction experience required, no pay, not read)",
+  "role": "Customer Success Manager w/ Commercial Construction Experience",
+  "source": "Built In",
+  "url": "https://www.builtincolorado.com/job/customer-success-manager-w-commercial-construction-experience/12573184"
+ },
+ "builtin:12593389": {
+  "company": "Laravel",
+  "first_seen": "2026-11-30T12:45:41.708953+00:00",
+  "outcome": "Shown (fit 6, entry level, no pay listed, travel, Built In apply)",
+  "role": "Solutions Engineer",
+  "source": "Built In",
+  "url": "https://www.builtincolorado.com/job/solutions-engineer/12593389"
+ },
+ "builtin:12596730": {
+  "company": "DeleteMe",
+  "first_seen": "2026-11-30T12:45:41.708953+00:00",
+  "outcome": "Low fit (4, 3+ yrs pre-sales, cybersecurity domain, travel)",
+  "role": "Solutions Engineer, Cyber Security",
+  "source": "Built In",
+  "url": "https://www.builtincolorado.com/job/solutions-engineer-cyber-security/12596730"
+ },
+ "builtin:12601406": {
+  "company": "Florence Health",
+  "first_seen": "2026-11-30T12:45:41.708953+00:00",
+  "outcome": "Shown (fit 7, <24h, healthtech, entry level, no pay listed, Built In apply)",
+  "role": "Sales Development Representative (SDR) Healthcare VBC",
+  "source": "Built In",
+  "url": "https://www.builtincolorado.com/job/sales-development-representative-sdr-healthcare-vbc/12601406"
+ },
+ "builtin:12601407": {
+  "company": "Florence Health",
+  "first_seen": "2026-11-30T12:45:41.708953+00:00",
+  "outcome": "Excluded (manager title)",
+  "role": "SDR Manager - Healthcare",
+  "source": "Built In",
+  "url": "https://www.builtincolorado.com/job/sales-development-representative-sdr-manager-healthcare/12601407"
  },
  "builtin:9739501": {
   "company": "ArboStar",
@@ -2685,6 +2765,14 @@
   "role": "Implementation Program Specialist",
   "source": "LinkedIn"
  },
+ "li:4421842942": {
+  "company": "GC AI",
+  "first_seen": "2026-11-30T12:45:41.708953+00:00",
+  "outcome": "Worth a look (5, 3-7 yrs, $128-150K, remote US, date unclear)",
+  "role": "Customer Success Manager, Enterprise & Onboarding",
+  "source": "LinkedIn",
+  "url": "https://www.linkedin.com/comm/jobs/view/4421842942/"
+ },
  "li:4438118983": {
   "company": "Ramp",
   "first_seen": "2026-11-16T12:00:00+00:00",
@@ -2810,6 +2898,14 @@
   "role": "Customer Success Manager",
   "source": "LinkedIn"
  },
+ "li:4484480990": {
+  "company": "Stripe",
+  "first_seen": "2026-11-30T12:45:41.708953+00:00",
+  "outcome": "Excluded (learned: no TAM roles)",
+  "role": "Technical Account Manager",
+  "source": "LinkedIn",
+  "url": "https://www.linkedin.com/comm/jobs/view/4484480990/"
+ },
  "li:4484861927": {
   "company": "Lyra Health",
   "first_seen": "2026-11-24T12:45:28.831946+00:00",
@@ -2817,6 +2913,30 @@
   "role": "Solutions Consultant",
   "source": "LinkedIn alert",
   "url": "https://careers.lyrahealth.com/job/remote/solutions-consultant/43250/89313701648"
+ },
+ "li:4488419201": {
+  "company": "Samsara",
+  "first_seen": "2026-11-30T12:45:41.708953+00:00",
+  "outcome": "Excluded (location LA/San Diego/Chicago only)",
+  "role": "Strategic Implementation Consultant",
+  "source": "LinkedIn",
+  "url": "https://www.linkedin.com/comm/jobs/view/4488419201/"
+ },
+ "li:4488428998": {
+  "company": "Experian",
+  "first_seen": "2026-11-30T12:45:41.708953+00:00",
+  "outcome": "Excluded (size, not read)",
+  "role": "Enterprise BDR - Remote",
+  "source": "LinkedIn",
+  "url": "https://www.linkedin.com/comm/jobs/view/4488428998/"
+ },
+ "li:4488461160": {
+  "company": "Itron",
+  "first_seen": "2026-11-30T12:45:41.708953+00:00",
+  "outcome": "Excluded (location NC/Iowa, size)",
+  "role": "Implementation Consultant - Functional",
+  "source": "LinkedIn",
+  "url": "https://www.linkedin.com/comm/jobs/view/4488461160/"
  },
  "li:4488901437": {
   "company": "Oracle",
@@ -2967,6 +3087,22 @@
   "role": "Implementation Manager",
   "source": "LinkedIn alert"
  },
+ "li:4495343877": {
+  "company": "Haystack",
+  "first_seen": "2026-11-30T12:45:41.708953+00:00",
+  "outcome": "Low fit (4, not read)",
+  "role": "Sales Development Representative",
+  "source": "LinkedIn",
+  "url": "https://www.linkedin.com/comm/jobs/view/4495343877/"
+ },
+ "li:4495873742": {
+  "company": "Swooped",
+  "first_seen": "2026-11-30T12:45:41.708953+00:00",
+  "outcome": "Low fit (3, Senior, recruiter, not read)",
+  "role": "Senior Implementation Manager",
+  "source": "LinkedIn",
+  "url": "https://www.linkedin.com/comm/jobs/view/4495873742/"
+ },
  "li:anthropic-activation-bd": {
   "company": "Anthropic",
   "first_seen": "2026-11-26T12:44:58.155417+00:00",
@@ -3049,7 +3185,7 @@
  "url:camunda-adr-na": {
   "company": "Camunda",
   "first_seen": "2026-11-20T12:45:36.959418+00:00",
-  "outcome": "Shown (fit 6, LinkedIn only - date unclear, $91-181K base)",
+  "outcome": "Expired (no action)",
   "role": "Account Development Representative - North America",
   "source": "LinkedIn alert",
   "url": "https://www.linkedin.com/jobs/search/?keywords=Camunda%20Account%20Development%20Representative"
