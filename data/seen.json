@@ -346,6 +346,13 @@
   "source": "Feed",
   "url": "https://jobs.ashbyhq.com/modal/44b57790-528e-4f97-8613-03564316be8a"
  },
+ "ashby:notion:81706c75-51b2-462b-ac20-910e9c322d44": {
+  "company": "Notion",
+  "first_seen": "2026-12-01T12:45:32.161331+00:00",
+  "outcome": "Excluded (Manager title)",
+  "role": "Solutions Consultant Manager, Commercial",
+  "source": "Feed"
+ },
  "ashby:notion:f5f95c45-7a2b-4abd-9875-f64dfbc89342": {
   "company": "Notion",
   "first_seen": "2026-11-18T12:44:59.265722+00:00",
@@ -388,6 +395,13 @@
   "first_seen": "2026-11-23T12:46:06.615970+00:00",
   "outcome": "Excluded (learned: no FDE titles)",
   "role": "Forward Deployed Engineer",
+  "source": "Feed"
+ },
+ "ashby:payscale:496ed09b-385c-47bf-bbbb-ba88f9bbc0cf": {
+  "company": "Payscale",
+  "first_seen": "2026-12-01T12:45:32.161331+00:00",
+  "outcome": "Low fit (4, Senior, 4+ yrs, HR tech)",
+  "role": "Senior Customer Success Manager",
   "source": "Feed"
  },
  "ashby:payscale:65557c2b-9a94-4ae7-a636-eaa68ed71b04": {
@@ -460,6 +474,14 @@
   "role": "Solutions Engineer | Americas",
   "source": "Chat",
   "url": "https://jobs.ashbyhq.com/planhat/378dbb62-3a70-4e05-a6d7-20687b91b1dd"
+ },
+ "ashby:planhat:7f05f06e-366f-4577-97ba-7d8e4b85a213": {
+  "company": "Planhat",
+  "first_seen": "2026-12-01T12:45:32.161331+00:00",
+  "outcome": "Worth a look (5, relocation NYC/SF, CoE builder, $120-140K)",
+  "role": "GTM Engineer, Field Engineering",
+  "source": "Feed",
+  "url": "https://jobs.ashbyhq.com/planhat/7f05f06e-366f-4577-97ba-7d8e4b85a213"
  },
  "ashby:rain:3f62d2db-7df1-4ced-8899-bfef37fe2720": {
   "alias": "ab:rain:3f62d2db-7df1-4ced-8899-bfef37fe2720",
@@ -820,6 +842,13 @@
   "source": "Web search/Talentway",
   "url": "https://www.builtincolorado.com/job/customer-success-manager/10859289"
  },
+ "builtin:10993113": {
+  "company": "Vividly",
+  "first_seen": "2026-12-01T12:45:32.161331+00:00",
+  "outcome": "Low fit (3, 5+ yrs CPG trade promotion)",
+  "role": "Customer Success Manager",
+  "source": "Built In"
+ },
  "builtin:11001027": {
   "company": "Uptick Software",
   "first_seen": "2026-11-15T12:00:00+00:00",
@@ -1083,6 +1112,14 @@
   "outcome": "Excluded (posted 23 days ago)",
   "role": "Customer Success Manager",
   "source": "Built In Colorado"
+ },
+ "builtin:11939010": {
+  "company": "Sift",
+  "first_seen": "2026-12-01T12:45:32.161331+00:00",
+  "outcome": "Shown (fit 7, 3+ yrs, $110-152K, reposted date unclear, Built In apply)",
+  "role": "Customer Success Manager",
+  "source": "Built In",
+  "url": "https://www.builtincolorado.com/job/customer-success-manager/11939010"
  },
  "builtin:12120399": {
   "company": "Motive",
@@ -1867,6 +1904,77 @@
   "source": "Built In",
   "url": "https://www.builtincolorado.com/job/sales-development-representative-sdr-manager-healthcare/12601407"
  },
+ "builtin:12607352": {
+  "company": "Instructure",
+  "first_seen": "2026-12-01T12:45:32.161331+00:00",
+  "outcome": "Low fit (4, edtech/LTI, 40% travel, size)",
+  "role": "Solutions Engineer, Parchment",
+  "source": "Built In"
+ },
+ "builtin:12610770": {
+  "company": "Cato Networks",
+  "first_seen": "2026-12-01T12:45:32.161331+00:00",
+  "outcome": "Shown (fit 7, size exception, ~$110K OTE, entry level, Built In apply)",
+  "role": "Enterprise SDR",
+  "source": "Built In",
+  "url": "https://www.builtincolorado.com/job/enterprise-sdr/12610770"
+ },
+ "builtin:12611595": {
+  "company": "Ceros",
+  "first_seen": "2026-12-01T12:45:32.161331+00:00",
+  "outcome": "Excluded (pay $60-65K)",
+  "role": "Sales Development Representative",
+  "source": "Built In"
+ },
+ "builtin:12616782": {
+  "company": "Bill.com",
+  "first_seen": "2026-12-01T12:45:32.161331+00:00",
+  "outcome": "Shown (fit 6, sibling of feed)",
+  "role": "Growth Customer Success Manager",
+  "source": "Built In"
+ },
+ "builtin:12619506": {
+  "company": "anecdotes",
+  "first_seen": "2026-12-01T12:45:32.161331+00:00",
+  "outcome": "Low fit (4, GRC domain gap)",
+  "role": "Solutions Engineer",
+  "source": "Built In"
+ },
+ "builtin:12621624": {
+  "company": "Perchwell",
+  "first_seen": "2026-12-01T12:45:32.161331+00:00",
+  "outcome": "Low fit (4, Senior CSM)",
+  "role": "Senior Customer Success Manager",
+  "source": "Built In"
+ },
+ "builtin:12622972": {
+  "company": "Merative",
+  "first_seen": "2026-12-01T12:45:32.161331+00:00",
+  "outcome": "Excluded (size >1000, fit 6)",
+  "role": "Sales Development Representative, Zelta",
+  "source": "Built In"
+ },
+ "builtin:12625158": {
+  "company": "PointClickCare",
+  "first_seen": "2026-12-01T12:45:32.161331+00:00",
+  "outcome": "Excluded (IL/KY region, travel, size)",
+  "role": "Customer Success Manager - Great Lakes",
+  "source": "Built In"
+ },
+ "builtin:12627278": {
+  "company": "Seso Inc.",
+  "first_seen": "2026-12-01T12:45:32.161331+00:00",
+  "outcome": "Low fit (4, no pay, not read)",
+  "role": "Customer Success Manager",
+  "source": "Built In"
+ },
+ "builtin:12641485": {
+  "company": "Conversica",
+  "first_seen": "2026-12-01T12:45:32.161331+00:00",
+  "outcome": "Excluded (pay tops $70K)",
+  "role": "BDR/SDR Automotive",
+  "source": "Built In"
+ },
  "builtin:9739501": {
   "company": "ArboStar",
   "first_seen": "2026-11-15T12:00:00+00:00",
@@ -1882,6 +1990,14 @@
   "source": "Google careers",
   "url": "https://www.google.com/about/careers/applications/jobs/results/80691079921181382",
   "url_note": "unverified - aggregator/board link, confirm on employer site"
+ },
+ "greenhouse:affirm:8219412003": {
+  "company": "Affirm",
+  "first_seen": "2026-12-01T12:45:32.161331+00:00",
+  "outcome": "Shown (fit 6, fintech, size exception, $112-137K)",
+  "role": "Client Success Specialist II",
+  "source": "Feed",
+  "url": "https://job-boards.greenhouse.io/affirm/jobs/8219412003"
  },
  "greenhouse:airtable:8936208002": {
   "company": "Airtable",
@@ -1937,6 +2053,14 @@
   "role": "Growth Customer Success Manager",
   "source": "Feed",
   "url": "https://www.bill.com/job?6266920004&gh_jid=6266920004"
+ },
+ "greenhouse:billcom:6268574004": {
+  "company": "Bill.com",
+  "first_seen": "2026-12-01T12:45:32.161331+00:00",
+  "outcome": "Shown (fit 6, 3+ yrs quota/renewals gap, fintech, $115-138K)",
+  "role": "Growth Customer Success Manager",
+  "source": "Feed",
+  "url": "https://www.bill.com/job?6268574004&gh_jid=6268574004"
  },
  "greenhouse:boulevard:4726990006": {
   "company": "Boulevard",
@@ -2269,6 +2393,14 @@
   "source": "Feed",
   "url": "https://careers.datadoghq.com/detail/8384194/?gh_jid=8384194"
  },
+ "greenhouse:datadog:8386438": {
+  "company": "Datadog",
+  "first_seen": "2026-12-01T12:45:32.161331+00:00",
+  "outcome": "Referral - apply via referral (fit 5, 4+ yrs observability gap, Denver)",
+  "role": "Sales Engineer 3 (Customer Success)",
+  "source": "Feed",
+  "url": "https://careers.datadoghq.com/detail/8386438/?gh_jid=8386438"
+ },
  "greenhouse:datadog:8402937": {
   "company": "Datadog",
   "first_seen": "2026-11-20T12:45:36.959418+00:00",
@@ -2279,9 +2411,9 @@
  "greenhouse:fleetio:5308609007": {
   "company": "Fleetio",
   "first_seen": "2026-11-25T12:45:36.352170+00:00",
-  "outcome": "Worth a look (5, 5+ yrs, no range)",
+  "outcome": "Closed",
   "role": "Implementation Manager - Enterprise",
-  "source": "feed",
+  "source": "Feed",
   "url": "https://job-boards.greenhouse.io/fleetio/jobs/5308609007"
  },
  "greenhouse:garnerhealth:6226746004": {
@@ -2398,6 +2530,13 @@
   "role": "Partner Manager, Gusto Pro",
   "source": "LinkedIn"
  },
+ "greenhouse:honeycomb:5492289008": {
+  "company": "Honeycomb",
+  "first_seen": "2026-12-01T12:45:32.161331+00:00",
+  "outcome": "Excluded (learned: never FDE)",
+  "role": "Forward Deployed Engineer",
+  "source": "Feed"
+ },
  "greenhouse:huntress:7974374003": {
   "alias": "gh:huntress:7974374003",
   "company": "Huntress",
@@ -2507,6 +2646,20 @@
   "role": "Sales Development Representative - Federal - East Coast",
   "source": "Company board"
  },
+ "greenhouse:pingidentity:8950796002": {
+  "company": "Ping Identity",
+  "first_seen": "2026-12-01T12:45:32.161331+00:00",
+  "outcome": "Low fit (4, Senior, 4+ yrs identity, size)",
+  "role": "Senior Customer Success Manager",
+  "source": "Feed"
+ },
+ "greenhouse:pingidentity:8958711002": {
+  "company": "Ping Identity",
+  "first_seen": "2026-12-01T12:45:32.161331+00:00",
+  "outcome": "Excluded (10 yrs, executive)",
+  "role": "Customer Success Executive",
+  "source": "Feed"
+ },
  "greenhouse:ripple:8328916": {
   "company": "Ripple",
   "first_seen": "2026-11-15T12:00:00+00:00",
@@ -2537,6 +2690,13 @@
   "role": "Senior Customer Success Manager",
   "source": "Feed",
   "url": "https://www.salesloft.com/company/careers?gh_jid=8403492"
+ },
+ "greenhouse:samsara:7985041": {
+  "company": "Samsara",
+  "first_seen": "2026-12-01T12:45:32.161331+00:00",
+  "outcome": "Excluded (location unclear, enterprise, size)",
+  "role": "Enterprise Sales Engineer - TOLA",
+  "source": "Feed"
  },
  "greenhouse:samsara:8372624": {
   "company": "Samsara",
@@ -3147,12 +3307,33 @@
   "source": "LinkedIn",
   "url": "https://www.builtincolorado.com/job/business-development-representative/8529389"
  },
+ "li:ramp-sdr-strategic": {
+  "company": "Ramp",
+  "first_seen": "2026-12-01T12:45:32.161331+00:00",
+  "outcome": "Excluded (employer posting dated Sep 26, 7+ days)",
+  "role": "Sales Development Representative, Strategic Accounts",
+  "source": "LinkedIn"
+ },
  "psc:66836": {
   "company": "Atlassian",
   "first_seen": "2026-11-16T12:00:00+00:00",
   "outcome": "Excluded (size exception, evergreen repost)",
   "role": "Solutions Engineer, DX",
   "source": "PreSales Collective"
+ },
+ "rippling:atscale:53f240ad-f1cd-4664-af8b-08c7f7cb6a54": {
+  "company": "AtScale",
+  "first_seen": "2026-12-01T12:45:32.161331+00:00",
+  "outcome": "Excluded (Senior SE, relocation, low fit 4)",
+  "role": "Senior Solutions Engineer",
+  "source": "Feed"
+ },
+ "rippling:atscale:b67677fe-eb38-413e-936d-143913c4e63b": {
+  "company": "AtScale",
+  "first_seen": "2026-12-01T12:45:32.161331+00:00",
+  "outcome": "Excluded (learned: no TAM)",
+  "role": "Technical Account Manager (TAM)",
+  "source": "Feed"
  },
  "talentway:hypori-csm-federal-accounts": {
   "company": "Hypori",
