@@ -1,7 +1,7 @@
 {
  "companies": 422,
  "boards_found": 270,
- "jobs_scanned": 15558,
+ "jobs_scanned": 15539,
  "by_ats": {
   "workable": 11,
   "greenhouse": 112,
@@ -11,58 +11,6 @@
   "smartrecruiters": 2
  },
  "failures": [
-  {
-   "company": "Moov",
-   "error": "workable/moov: HTTP Error 429: Too Many Requests"
-  },
-  {
-   "company": "Argyle",
-   "error": "workable/argyle: HTTP Error 429: Too Many Requests"
-  },
-  {
-   "company": "Census",
-   "error": "workable/census: HTTP Error 429: Too Many Requests"
-  },
-  {
-   "company": "Consensus",
-   "error": "workable/consensus: HTTP Error 429: Too Many Requests"
-  },
-  {
-   "company": "Rocketlane",
-   "error": "workable/rocketlane: HTTP Error 429: Too Many Requests"
-  },
-  {
-   "company": "Front",
-   "error": "workable/front: HTTP Error 429: Too Many Requests"
-  },
-  {
-   "company": "Intercom",
-   "error": "workable/intercom: HTTP Error 429: Too Many Requests"
-  },
-  {
-   "company": "Ada",
-   "error": "workable/ada: HTTP Error 429: Too Many Requests"
-  },
-  {
-   "company": "Jasper",
-   "error": "workable/jasper: HTTP Error 429: Too Many Requests"
-  },
-  {
-   "company": "Gem",
-   "error": "workable/gem: HTTP Error 429: Too Many Requests"
-  },
-  {
-   "company": "Canva",
-   "error": "workable/canva: HTTP Error 429: Too Many Requests"
-  },
-  {
-   "company": "Postman",
-   "error": "workable/postman: HTTP Error 429: Too Many Requests"
-  },
-  {
-   "company": "Polimorphic",
-   "error": "no board found (all 404)"
-  },
   {
    "company": "Paytronix",
    "error": "no board found (all 404)"
@@ -77,12 +25,12 @@
   }
  ],
  "dropped": {
-  "title": 14039,
-  "location": 722,
-  "age": 729,
+  "title": 14033,
+  "location": 721,
+  "age": 714,
   "pay": 1
  },
- "run_at": "2026-12-02T09:04:39.948638+00:00",
- "matched_open": 61,
- "new": 20
+ "run_at": "2026-12-03T13:31:15.288472+00:00",
+ "matched_open": 64,
+ "new": 8
 }

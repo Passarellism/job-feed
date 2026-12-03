@@ -56,7 +56,7 @@
  {
   "id": "ashby:ramp:220e674a-fc70-439f-bacf-687553ca59c9",
   "company": "Ramp",
-  "title": "Solutions Consultant, Commercial",
+  "title": "Solutions Consultant | Commercial",
   "location": "Remote (US) | Remote (Canada) | San Francisco, CA | New York, NY (HQ) | Toronto, ON | Miami, FL | United States",
   "remote": true,
   "url": "https://jobs.ashbyhq.com/ramp/220e674a-fc70-439f-bacf-687553ca59c9",
@@ -90,14 +90,14 @@
   "first_seen": "2026-11-23T22:41:34.124912+00:00"
  },
  {
-  "id": "greenhouse:brex:8962401002",
+  "id": "greenhouse:brex:8968805002",
   "company": "Brex",
-  "title": "Embedded Implementation Consultant",
-  "location": "Vancouver, British Columbia, Canada | New York, NY | Salt Lake City, UT | San Francisco, CA | Seattle, WA | Vancouver | San Francisco, California, United States | New York, NY | Salt Lake City, UT | San Francisco, CA | Seattle, WA | Vancouver | Salt Lake City, Utah, United States | New York, NY | Salt Lake City, UT | San Francisco, CA | Seattle, WA | Vancouver | Seattle, Washington, United States | New York, NY | Salt Lake City, UT | San Francisco, CA | Seattle, WA | Vancouver | New York, New York, United States | New York, NY | Salt Lake City, UT | San Francisco, CA | Seattle, WA | Vancouver",
+  "title": "Solutions Consultant, Banking",
+  "location": "Seattle, Washington, United States | New York, NY | Salt Lake City, UT | San Francisco, CA | Seattle, WA | Vancouver | Vancouver, British Columbia, Canada | New York, NY | Salt Lake City, UT | San Francisco, CA | Seattle, WA | Vancouver | San Francisco, California, United States | New York, NY | Salt Lake City, UT | San Francisco, CA | Seattle, WA | Vancouver | Salt Lake City, Utah, United States | New York, NY | Salt Lake City, UT | San Francisco, CA | Seattle, WA | Vancouver | New York, New York, United States | New York, NY | Salt Lake City, UT | San Francisco, CA | Seattle, WA | Vancouver",
   "remote": null,
-  "url": "https://www.brex.com/careers/8962401002?gh_jid=8962401002",
-  "posted": "2026-11-25T16:53:36+00:00",
-  "comp": "$105,600 - $161,000",
+  "url": "https://www.brex.com/careers/8968805002?gh_jid=8968805002",
+  "posted": "2026-12-02T16:10:53+00:00",
+  "comp": "$155,488 to $194,360",
   "ats": "greenhouse",
   "location_tag": "relocation-NYC/SF",
   "company_tags": [
@@ -105,7 +105,7 @@
    "linkedin-follow"
   ],
   "connections": 0,
-  "first_seen": "2026-11-27T20:00:09.558272+00:00"
+  "first_seen": "2026-12-03T13:31:15.288472+00:00"
  },
  {
   "id": "greenhouse:mercury:6268832004",
@@ -161,6 +161,23 @@
   "first_seen": "2026-12-01T00:07:39.227994+00:00"
  },
  {
+  "id": "ashby:airwallex:9db703cc-e135-4760-ad3a-d1e11d9b4723",
+  "company": "Airwallex",
+  "title": "Sales Development Representative, SME & Growth",
+  "location": "LT - Vilnius | Vilnius, Vilnius, Lithuania",
+  "remote": true,
+  "url": "https://jobs.ashbyhq.com/airwallex/9db703cc-e135-4760-ad3a-d1e11d9b4723",
+  "posted": "2026-12-02T16:53:45.076000+00:00",
+  "comp": "€34,080 – €49,256 • Offers Equity • Offers Commission",
+  "ats": "ashby",
+  "location_tag": "remote-unclear",
+  "company_tags": [
+   "fintech"
+  ],
+  "connections": 0,
+  "first_seen": "2026-12-03T13:31:15.288472+00:00"
+ },
+ {
   "id": "greenhouse:affirm:8219412003",
   "company": "Affirm",
   "title": "Client Success Specialist II",
@@ -184,7 +201,7 @@
   "location": "Remote - US | San Francisco | New York | United States",
   "remote": true,
   "url": "https://jobs.ashbyhq.com/hex/42ef0c8c-6ba4-4510-9e65-dc624f78044d",
-  "posted": "2026-12-02T02:03:59.287000+00:00",
+  "posted": "2026-12-02T16:16:27.587000+00:00",
   "comp": "$177,375 – $236,500 • Offers Equity • Offers Commission",
   "ats": "ashby",
   "location_tag": "remote-US",
@@ -219,7 +236,7 @@
   "remote": null,
   "url": "https://www.fivetran.com/careers/job?gh_jid=8220686003",
   "posted": "2026-12-01T16:45:01+00:00",
-  "comp": "",
+  "comp": "$125,000 — $145,000",
   "ats": "greenhouse",
   "location_tag": "CO",
   "company_tags": [
@@ -227,6 +244,24 @@
   ],
   "connections": 0,
   "first_seen": "2026-12-02T09:04:39.948638+00:00"
+ },
+ {
+  "id": "ashby:claylabs:d61ac668-999b-4a64-81d1-0d6a599cb3bc",
+  "company": "Clay",
+  "title": "GTM Engineer (Sales Assist)",
+  "location": "New York | New York, NY, United States",
+  "remote": true,
+  "url": "https://jobs.ashbyhq.com/claylabs/d61ac668-999b-4a64-81d1-0d6a599cb3bc",
+  "posted": "2026-12-02T16:29:52.436000+00:00",
+  "comp": "$140K – $160K • Offers Equity • Offers Commission",
+  "ats": "ashby",
+  "location_tag": "remote-US",
+  "company_tags": [
+   "saas",
+   "linkedin-follow"
+  ],
+  "connections": 0,
+  "first_seen": "2026-12-03T13:31:15.288472+00:00"
  },
  {
   "id": "ashby:claylabs:1a9bd842-0804-470d-9450-063fd181fcfa",
@@ -272,7 +307,7 @@
   "remote": true,
   "url": "https://jobs.ashbyhq.com/attio/ecb92574-646c-4cf3-8156-f2899c540eca",
   "posted": "2026-11-26T00:53:34.562000+00:00",
-  "comp": "",
+  "comp": "$80K – $100K • Offers Equity",
   "ats": "ashby",
   "location_tag": "remote-US",
   "company_tags": [
@@ -454,6 +489,23 @@
   "first_seen": "2026-11-24T21:16:12.145976+00:00"
  },
  {
+  "id": "greenhouse:datadog:8414272",
+  "company": "Datadog",
+  "title": "Enterprise Sales Engineer - NorthCentral",
+  "location": "Illinois, USA, Remote; Minnesota, USA, Remote; Missouri, USA, Remote; Wisconsin, USA, Remote | Remote - Minnesota",
+  "remote": null,
+  "url": "https://careers.datadoghq.com/detail/8414272/?gh_jid=8414272",
+  "posted": "2026-12-02T22:42:15+00:00",
+  "comp": "$149,000 — $198,000",
+  "ats": "greenhouse",
+  "location_tag": "remote-US",
+  "company_tags": [
+   "saas"
+  ],
+  "connections": 2,
+  "first_seen": "2026-12-03T13:31:15.288472+00:00"
+ },
+ {
   "id": "greenhouse:datadog:8413903",
   "company": "Datadog",
   "title": "Enterprise Sales Engineer - SLED",
@@ -522,6 +574,24 @@
   "first_seen": "2026-12-01T00:07:39.227994+00:00"
  },
  {
+  "id": "greenhouse:cribl:6274174004",
+  "company": "Cribl",
+  "title": "Customer Success Engineer, Northeast",
+  "location": "Remote - United States | US - Pennsylvania",
+  "remote": null,
+  "url": "https://cribl.io/job-detail/?gh_jid=6274174004",
+  "posted": "2026-12-02T15:20:41+00:00",
+  "comp": "$110,000 — $160,000",
+  "ats": "greenhouse",
+  "location_tag": "remote-US",
+  "company_tags": [
+   "saas",
+   "linkedin-follow"
+  ],
+  "connections": 2,
+  "first_seen": "2026-12-03T13:31:15.288472+00:00"
+ },
+ {
   "id": "greenhouse:cribl:6274173004",
   "company": "Cribl",
   "title": "Customer Success Engineer, West",
@@ -574,6 +644,23 @@
   "first_seen": "2026-11-18T19:25:15.990736+00:00"
  },
  {
+  "id": "ashby:elevenlabs:24710bb7-62de-48d4-82c5-748c0d8aade2",
+  "company": "ElevenLabs",
+  "title": "GTM Enablement - Onboarding & Operations",
+  "location": "Remote",
+  "remote": false,
+  "url": "https://jobs.ashbyhq.com/ElevenLabs/24710bb7-62de-48d4-82c5-748c0d8aade2",
+  "posted": "2026-12-03T02:13:58.380000+00:00",
+  "comp": "",
+  "ats": "ashby",
+  "location_tag": "remote-unclear",
+  "company_tags": [
+   "saas"
+  ],
+  "connections": 0,
+  "first_seen": "2026-12-03T13:31:15.288472+00:00"
+ },
+ {
   "id": "ashby:elevenlabs:27e92957-374f-409a-b787-166b10e0f042",
   "company": "ElevenLabs",
   "title": "Hyperscaler & Systems Integrator Partner Manager (North America)",
@@ -591,27 +678,10 @@
   "first_seen": "2026-11-18T19:25:15.990736+00:00"
  },
  {
-  "id": "ashby:elevenlabs:7758cdc5-b5c9-4a5c-8c80-11678f7cba9d",
-  "company": "ElevenLabs",
-  "title": "Deployment Strategist, Public Sector (Federal & SLED) - North America",
-  "location": "United States | Washington, D.C.",
-  "remote": true,
-  "url": "https://jobs.ashbyhq.com/ElevenLabs/7758cdc5-b5c9-4a5c-8c80-11678f7cba9d",
-  "posted": "2026-11-22T20:50:48.868000+00:00",
-  "comp": "",
-  "ats": "ashby",
-  "location_tag": "remote-US",
-  "company_tags": [
-   "saas"
-  ],
-  "connections": 0,
-  "first_seen": "2026-11-15T20:19:26.903438+00:00"
- },
- {
   "id": "greenhouse:anthropic:5443897008",
   "company": "Anthropic",
   "title": "New Hire Onboarding Operations Coordinator",
-  "location": "San Francisco, CA | New York City, NY | San Francisco, CA",
+  "location": "San Francisco, CA",
   "remote": null,
   "url": "https://job-boards.greenhouse.io/anthropic/jobs/5443897008",
   "posted": "2026-12-01T00:44:02+00:00",
@@ -623,6 +693,24 @@
   ],
   "connections": 0,
   "first_seen": "2026-12-02T09:04:39.948638+00:00"
+ },
+ {
+  "id": "ashby:openai:7472e486-0aa6-4f9d-86da-2105a42b2dce",
+  "company": "OpenAI",
+  "title": "Forward Deployed Engineer (FDE) - AI Infra - SF",
+  "location": "San Francisco | San Francisco, California, United States",
+  "remote": true,
+  "url": "https://jobs.ashbyhq.com/openai/7472e486-0aa6-4f9d-86da-2105a42b2dce",
+  "posted": "2026-12-02T23:26:19.991000+00:00",
+  "comp": "$185K – $300K • Offers Equity",
+  "ats": "ashby",
+  "location_tag": "remote-US",
+  "company_tags": [
+   "saas",
+   "linkedin-follow"
+  ],
+  "connections": 0,
+  "first_seen": "2026-11-15T20:19:26.903438+00:00"
  },
  {
   "id": "ashby:openai:eb3b695e-6c60-4875-b8bc-8f4d5d8a9bbb",
@@ -676,6 +764,24 @@
   ],
   "connections": 1,
   "first_seen": "2026-11-23T22:41:34.124912+00:00"
+ },
+ {
+  "id": "greenhouse:okta:8430603",
+  "company": "Okta",
+  "title": "VC Partner Manager, Startups (Auth0)",
+  "location": "San Francisco, CA, United States | San Francisco",
+  "remote": null,
+  "url": "https://www.okta.com/company/careers/opportunity/8430603?gh_jid=8430603",
+  "posted": "2026-12-02T22:06:19+00:00",
+  "comp": "$170,000 — $234,300",
+  "ats": "greenhouse",
+  "location_tag": "relocation-NYC/SF",
+  "company_tags": [
+   "saas",
+   "linkedin-follow"
+  ],
+  "connections": 0,
+  "first_seen": "2026-12-03T13:31:15.288472+00:00"
  },
  {
   "id": "greenhouse:tines:6276371004",
@@ -871,23 +977,6 @@
   "first_seen": "2026-12-01T00:07:39.227994+00:00"
  },
  {
-  "id": "greenhouse:upstart:8433725",
-  "company": "Upstart",
-  "title": "Senior Lifecycle Marketing Manager, Activation",
-  "location": "United States | Remote | Remote - United States",
-  "remote": null,
-  "url": "https://careers.upstart.com/jobs?gh_jid=8433725",
-  "posted": "2026-12-01T16:17:50+00:00",
-  "comp": "$138,000 — $200,000",
-  "ats": "greenhouse",
-  "location_tag": "remote-US",
-  "company_tags": [
-   "linkedin-follow"
-  ],
-  "connections": 0,
-  "first_seen": "2026-12-02T09:04:39.948638+00:00"
- },
- {
   "id": "ashby:braintrust:2fd567c7-e7b6-411e-a9e5-0dbbb70c7bb0",
   "company": "Braintrust",
   "title": "Forward Deployed Engineer",
@@ -903,23 +992,6 @@
   ],
   "connections": 0,
   "first_seen": "2026-11-25T20:29:28.190999+00:00"
- },
- {
-  "id": "ashby:dailypay:ef221487-9763-4b54-89ee-14ec3cebad70",
-  "company": "DailyPay",
-  "title": "BDR Manager",
-  "location": "NYC Headquarters | New York, New York, United States",
-  "remote": true,
-  "url": "https://jobs.ashbyhq.com/dailypay/ef221487-9763-4b54-89ee-14ec3cebad70",
-  "posted": "2026-11-23T11:53:13.896000+00:00",
-  "comp": "$100K – $140K • Offers Equity • Offers Commission",
-  "ats": "ashby",
-  "location_tag": "remote-US",
-  "company_tags": [
-   "linkedin-follow"
-  ],
-  "connections": 0,
-  "first_seen": "2026-11-23T22:41:34.124912+00:00"
  },
  {
   "id": "ashby:dailypay:87d4897f-98fd-4c83-b050-dd3ad8ea2c2f",
@@ -1022,23 +1094,6 @@
   ],
   "connections": 0,
   "first_seen": "2026-12-01T00:07:39.227994+00:00"
- },
- {
-  "id": "greenhouse:zscaler:5308657007",
-  "company": "Zscaler",
-  "title": "Commercial Sales Engineer - South",
-  "location": "Remote - Alabama, USA; Remote - Florida, USA; Remote - Georgia, USA; Remote - North Carolina, USA; Remote - South Carolina, USA | Remote - Alabama, USA | Remote - Florida, USA | Remote - Georgia, USA | Remote - North Carolina, USA | Remote - South Carolina, USA",
-  "remote": null,
-  "url": "https://job-boards.greenhouse.io/zscaler/jobs/5308657007",
-  "posted": "2026-12-01T18:45:34+00:00",
-  "comp": "$128,625 — $183,750",
-  "ats": "greenhouse",
-  "location_tag": "remote-US",
-  "company_tags": [
-   "connection"
-  ],
-  "connections": 2,
-  "first_seen": "2026-12-02T09:04:39.948638+00:00"
  },
  {
   "id": "greenhouse:zscaler:5297257007",

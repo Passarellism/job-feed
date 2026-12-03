@@ -1,201 +1,134 @@
 [
  {
-  "id": "greenhouse:gleanwork:4759908005",
-  "company": "Glean",
-  "title": "Strategic Solutions Engineer, West",
-  "location": "Remote - US | Mountain View, CA",
-  "url": "https://job-boards.greenhouse.io/gleanwork/jobs/4759908005",
-  "posted": "2026-12-02T06:24:28+00:00",
-  "comp": "$230,000 - $275,000",
-  "location_tag": "remote-US",
-  "company_tags": [
-   "saas"
-  ],
-  "connections": 1,
-  "first_seen": "2026-12-02T09:04:39.948638+00:00",
-  "years": 8,
-  "excerpt": "About Glean: \n Glean is the Work AI platform that helps everyone work smarter with AI. What began as the industry’s most advanced enterprise search has evolved into a full-scale Work AI ecosystem, powering intelligent Search, an AI Assistant, and scalable AI agents on one secure, open platform. With over 100 enterprise SaaS connectors, flexible LLM choice, and robust APIs, Glean gives organization\n...\nAbout you: \n 8+ years of sales engineering or solution consulting experience in a SaaS organization \n Bachelor's degree in CS or a related field \n Excellent written and verbal communication skills \n Highly motivated, driven and self-starting individual \n Ability to work in a fast paced, team environment \n Clear examples of partnering with AEs to run technical deal cycles with Enterprise customers \n A consultative approach with solving your customer’s business challenges and having a track record of successfully overcoming technical and security objections \n Familiarity with any cloud environment (GCP, AWS, Azure) \n Proficiency in Python or Java \n Ability to configure, monitor, and maintain API based integrations \n Location: \n This role is remote based anywhere in the West or Mountain West Regions \n Compensation & Benefits: \n The standard OTE range for this po"
- },
- {
-  "id": "ashby:hex:42ef0c8c-6ba4-4510-9e65-dc624f78044d",
-  "company": "Hex",
-  "title": "Customer Engineering Lead, Enterprise",
-  "location": "Remote - US | San Francisco | New York | United States",
-  "url": "https://jobs.ashbyhq.com/hex/42ef0c8c-6ba4-4510-9e65-dc624f78044d",
-  "posted": "2026-12-02T02:03:59.287000+00:00",
-  "comp": "$177,375 – $236,500 • Offers Equity • Offers Commission",
-  "location_tag": "remote-US",
-  "company_tags": [
-   "saas"
-  ],
-  "connections": 0,
-  "first_seen": "2026-12-02T09:04:39.948638+00:00",
-  "years": 5,
-  "excerpt": "ABOUT HEX\nHex is growing our team of builders on a mission to make everyone a data person. Our platform solves key pain points with today’s data and analytics tooling, and empowers anyone to explore data using natural language, with or without code, on trusted context. Thousands of customers like Ramp https://hex.tech/customers/ramp/, Figma https://hex.tech/customers/figma/, Stubhub https://hex.te\n...\nWHAT WE’RE LOOKING FOR\n - You take pride in being a great functional leader. You have 5+ years of people management experience, plus strong prior IC experience in a technical, customer-facin"
- },
- {
-  "id": "ashby:hex:bcd46902-43ff-4e40-ab1e-78acfedde639",
-  "company": "Hex",
-  "title": "Customer Engineering Lead, Commercial",
-  "location": "Remote - US | San Francisco | New York | United States",
-  "url": "https://jobs.ashbyhq.com/hex/bcd46902-43ff-4e40-ab1e-78acfedde639",
-  "posted": "2026-12-02T02:02:08.514000+00:00",
-  "comp": "$156K – $208K • Offers Equity • Offers Commission",
-  "location_tag": "remote-US",
-  "company_tags": [
-   "saas"
-  ],
-  "connections": 0,
-  "first_seen": "2026-12-02T09:04:39.948638+00:00",
-  "years": null,
-  "excerpt": "ABOUT HEX\nHex is growing our team of builders on a mission to make everyone a data person. Our platform solves key pain points with today’s data and analytics tooling, and empowers anyone to explore data using natural language, with or without code, on trusted context. Thousands of customers like Ramp https://hex.tech/customers/ramp/, Figma https://hex.tech/customers/figma/, Stubhub https://hex.te\n...\nWHAT WE’RE LOOKING FOR\n - You take pride in being a great functional leader"
- },
- {
-  "id": "ashby:sierra:684fe45e-e8ab-40bc-8faa-c291646a48bb",
-  "company": "Sierra",
-  "title": "Sales Engineering Manager",
-  "location": "San Francisco, CA | San Francisco, CA, United States",
-  "url": "https://jobs.ashbyhq.com/Sierra/684fe45e-e8ab-40bc-8faa-c291646a48bb",
-  "posted": "2026-12-01T22:07:20.456000+00:00",
-  "comp": "$260K – $330K • Offers Equity • Offers Commission",
-  "location_tag": "relocation-NYC/SF",
-  "company_tags": [
-   "saas",
-   "linkedin-follow"
-  ],
-  "connections": 0,
-  "first_seen": "2026-12-02T09:04:39.948638+00:00",
-  "years": 5,
-  "excerpt": "ABOUT US\nSierra is the leading platform for customer-facing AI agents, working with many of the world's biggest brands — including The GAP, Rocket Mortgage, SoFi, Sutter Health, and SoftBank — to transform how they serve customers and grow their businesses. We are primarily an in-person company based in San Francisco, with growing offices across North America, Europe, and Asia.\nWe are guided by a \n...\nWHAT YOU'LL BRING\n - 7-9+ years of experience in Sales Engineering, Solutions Engineering, or customer-facing technical sales, with at least 5+ years in a leadership capacity.\n - Experience developing frameworks for how SEs partner with Sales, Product, and Engineering to deliver impact efficiently across accounts.\n - History of establishing metrics and systems that measure SE impact on pipeline health, win rates, and customer adoption.\n - Track record of leading presales processes and supporting enterprise and strategic sales cycles from discovery through close.\n - Ability to translate customer business problems into Sierra’s technical solutions and clearly communicate to both technical and non-technical stakeholders across complex organizations.\nEVEN BETTER\n - Experience building Sales Engineering orgs in emerging categories (e.g., AI, data, security).\n - Comfort with workflows, AI and ML concepts, APIs/webhooks, and JSON.\nOUR VALUES\n - Trust: We do the right thing, even when no one is looking, and even when it’s hard. When we screw up, we take accountability, fully and complet"
- },
- {
-  "id": "ashby:planhat:5005200d-5070-478f-871b-52bda7fbb246",
-  "company": "Planhat",
-  "title": "Technical Deployment Lead | Americas",
-  "location": "Los Angeles | New York | Pacific Palisades, California, USA",
-  "url": "https://jobs.ashbyhq.com/planhat/5005200d-5070-478f-871b-52bda7fbb246",
-  "posted": "2026-12-01T21:27:37.780000+00:00",
-  "comp": "$130,000 - $160,000",
-  "location_tag": "relocation-NYC/SF",
-  "company_tags": [
-   "saas"
-  ],
-  "connections": 0,
-  "first_seen": "2026-11-15T20:41:38.452073+00:00",
-  "years": 1,
-  "excerpt": "COMPETENCIES\nYou've spent 5–7 years in high-performance environments like management consulting, implementation, RevOps, or a fast-growth SaaS company, where clear thinking and technical problem-solving were the norm. Along the way, you've managed at least one direct report for 1–2 years. What matters most is business acumen combined with technical aptitude, especially in automation and AI. You turn business requirements into results, and people keep sending things your way because you get it.\n - Self-starter: You're curious, you enjoy learning, and you like a fast pace. You jump on business and technical calls, quickly understand what people are trying to achieve, and find an efficient way to build it.\n - Technical depth meets business acumen: You're comfortable with APIs, webhooks, and data migrations, and just as comfortable with customer objectives and deadlines. Salesforce Admin experience is a plus.\n - Problem solver: You're structured and enjoy logical challenges, and you know when you're heading down a rabbit hole.\n - People leader: You've managed or mentored others. You know how to set clear expectations, give useful feedback, and help people grow while still delivering results.\nTRAJECTORY\nWe are one of the most versatile teams at Planhat. We work with clients across different industries and team up with colleagues across sales and product. We work alongside our customers at every stage of the client lifecycle. Imagine:\n - Helping a FinTech startup struggling with da"
- },
- {
-  "id": "greenhouse:gusto:8396208",
-  "company": "Gusto",
-  "title": "Senior Partner Manager",
-  "location": "Atlanta, GA - Hybrid; Denver, CO - Hybrid; New York, NY - Hybrid; San Francisco, CA - Hybrid | Denver, CO - Hybrid",
-  "url": "https://job-boards.greenhouse.io/gusto/jobs/8396208",
-  "posted": "2026-12-01T21:26:18+00:00",
-  "comp": "$166,175",
-  "location_tag": "CO",
-  "company_tags": [
-   "saas",
-   "linkedin-follow"
-  ],
-  "connections": 1,
-  "first_seen": "2026-12-02T09:04:39.948638+00:00",
-  "years": null,
-  "excerpt": "About Gusto \n At Gusto, we're on a mission to grow the small business economy. We handle the hard stuff — payroll, health insurance, 401(k)s, and HR — so owners can focus on their craft and their customers. With teams in Denver, San Francisco, and New York, we support more than 500,000 small businesses nationwide and are building a workplace that reflects the people we serve.\n All full-time employees receive competitive base pay, benefits, and equity (RSUs) — because everyone who helps build Gusto should share in its success. Offer amounts are determined by role, level, and location. Learn more about our Total Rewards philosophy .\n AI is a fundamental part of how work gets done at Gusto. We expect all team members to actively engage with AI tools relevant to their role and grow their fluency as the technology evolves. AI experience requirements vary by role and will be assessed during the interview process.\n About the Role: \n As a Senior Partner Manager at Gusto, you will be responsible for driving the strategy, retention, and growth of a portfolio of GustoPro’s largest and most strategic accounting firm partners. Building on the foundation of the Partner Manager role, you will take on greater ownership of complex partner relationships, lead high-impact strategic initiatives, and serve as a trusted advisor to senior decision-makers within your assigned firms. In this role, you will be responsible for maintaining and expanding current revenue and usage within these firms, as w"
- },
- {
-  "id": "greenhouse:tines:6276371004",
-  "company": "Tines",
-  "title": "Senior Solutions Engineer - NYC",
-  "location": "United States",
-  "url": "https://job-boards.greenhouse.io/tines/jobs/6276371004",
-  "posted": "2026-12-01T20:38:09+00:00",
+  "id": "ashby:elevenlabs:24710bb7-62de-48d4-82c5-748c0d8aade2",
+  "company": "ElevenLabs",
+  "title": "GTM Enablement - Onboarding & Operations",
+  "location": "Remote",
+  "url": "https://jobs.ashbyhq.com/ElevenLabs/24710bb7-62de-48d4-82c5-748c0d8aade2",
+  "posted": "2026-12-03T02:13:58.380000+00:00",
   "comp": "",
-  "location_tag": "US",
+  "location_tag": "remote-unclear",
+  "company_tags": [
+   "saas"
+  ],
+  "connections": 0,
+  "first_seen": "2026-12-03T13:31:15.288472+00:00",
+  "years": null,
+  "excerpt": "ABOUT ELEVENLABS\nElevenLabs is an AI research and product company transforming how we interact with technology.\nWe launched in January 2023 with the first human-like AI voice model. Today, we serve millions of users and thousands of businesses - from fast-growing startups to large enterprises like Deutsche Telekom and Meta. Our investors are some of the world's most prominent, including Andreessen Horowitz, ICONIQ Growth and Sequoia. We've raised $781M in funding and our last valuation was $22B - multiples of 11, always.\nWe have expanded from voice into three main platforms:\n - ElevenAgents enables businesses to deliver seamless and intelligent customer experiences, with the integrations, testing, monitoring, and reliability necessary to deploy voice and chat agents at scale.\n - ElevenCreative empowers creators and marketers to generate and edit speech, music, image, and video across 70+ languages.\n - ElevenAPI gives developers access to our leading AI audio foundational models.\nEverything we do is the result of the creativity and commitment of our team - builders doing the best work of their lives. We are researchers, engineers, and operators. IOI medalists and ex-founders. If you want to work hard and create lasting positive impact, we want to hear from you.\nHOW WE WORK\n - High-velocity: Rapid experimentation, lean autonomous teams, and minimal bureaucracy.\n - Impact not job titles: We don’t have job titles. Instead, it’s about the impact you have. No task is above or benea"
+ },
+ {
+  "id": "ashby:openai:7472e486-0aa6-4f9d-86da-2105a42b2dce",
+  "company": "OpenAI",
+  "title": "Forward Deployed Engineer (FDE) - AI Infra - SF",
+  "location": "San Francisco | San Francisco, California, United States",
+  "url": "https://jobs.ashbyhq.com/openai/7472e486-0aa6-4f9d-86da-2105a42b2dce",
+  "posted": "2026-12-02T23:26:19.991000+00:00",
+  "comp": "$185K – $300K • Offers Equity",
+  "location_tag": "remote-US",
   "company_tags": [
    "saas",
    "linkedin-follow"
   ],
   "connections": 0,
-  "first_seen": "2026-12-02T09:04:39.948638+00:00",
-  "years": null,
-  "excerpt": "Tines is the complete environment for enterprise AI, trusted by organizations like Reddit, SAP, Mars, Fin, and Headspace. Tines gives all teams a safe, scalable way to turn their expertise into software, whatever their technical background.\n Since its founding in 2018, Tines has enabled over 600 enterprise customers to run their most important work, where reliability and security aren't optional. From IT and business operations to security and beyond, Tines empowers teams to build apps, agents and automations to solve complex problems and bring their ideas to life.\n Founded by Eoin Hinchy and Thomas Kinsella and co-headquartered in Dublin and Boston, Tines is truly agnostic and helps organizations bring their entire technology stack – any model, any tool, any system, any infrastructure – together.\n At Tines, we're driven by our values of Simplicity, Speed, and Soundness. We're committed to delivering exceptional customer experiences while fostering a company culture that nurtures individual curiosity, growth, and integrity. We’re excited about what’s next, and we’re looking for others to join us on our journey.\n This is a remote role that must be based in the New York metro region. \n We are looking for a Senior Solutions Engineer to join our pre-sales team at Tines and win new customers. You will partner closely with our Account Executives & sales leadership to evangelize Tines' SaaS solutions and educate customers on the business value that they gain with no-code automation."
- },
- {
-  "id": "greenhouse:datadog:8413903",
-  "company": "Datadog",
-  "title": "Enterprise Sales Engineer - SLED",
-  "location": "California, USA, Remote; Colorado, USA, Remote; Oregon, USA, Remote; Texas, USA, Remote; Washington, USA, Remote | Remote - California | Remote - Colorado | Remote - Texas | Remote - Washington",
-  "url": "https://careers.datadoghq.com/detail/8413903/?gh_jid=8413903",
-  "posted": "2026-12-01T20:23:44+00:00",
-  "comp": "$118,000 — $157,000",
-  "location_tag": "CO",
-  "company_tags": [
-   "saas"
-  ],
-  "connections": 2,
-  "first_seen": "2026-12-02T09:04:39.948638+00:00",
+  "first_seen": "2026-11-15T20:19:26.903438+00:00",
   "years": 5,
-  "excerpt": "As an Enterprise Sales Engineer, you'll partner with Sales to help customers understand the value of Datadog and how it solves their most important technical and business challenges. You'll lead technical evaluations, deliver compelling demos, and guide customers through the journey from discovery to successful adoption.\n You'll act as a trusted advisor, bridging business goals with technical solu\n...\nWho You Are: \n 5+ years of experience in Sales Engineering, Solutions Engineering, or a technical customer-facing role within an enterprise environment\n Skilled at navigating multi-stakeholder environments and adapting communication style to technical, business, and executive audiences\n Proficient background in public cloud (AWS, Azure, GCP), Kubernetes, APM/tracing, security, developer experience, observability\n Strong communication skills, with the ability to explain technical concepts to a range of audiences\n A consultative approach to problem-solving and customer engagement\n Ability to manage multiple opportunities and priorities in a fast-paced environment\n Growth mindset by embracing change and AI tools\n Willingness to travel as needed to support customer engagements\n Datadog values people from all walks of life. We understand not everyone will meet all the above qualifications on day one. That's okay. If you’re passionate about technology and want to grow your skills, we encourage you to apply. \n Benefits and Growth: \n Best-in-breed onboarding\n Generous global benefits\n I"
+  "excerpt": "ABOUT THE TEAM\nOpenAI’s Forward Deployed Engineering team partners with customers to turn research breakthroughs into production systems. We embed deeply with users to solve high-leverage problems. We move quickly from prototype to deployment and surface patterns that shape the platform. We operate at the intersection of customer delivery and core development. We work closely with Product, Research, and Go-To-Market (GTM).\nABOUT THE ROLE\nForward Deployed Engineers lead complex deployments of frontier models in production. You will embed with customers where model performance matters, delivery is urgent, and ambiguity is the default. You will use this to map their problems, structure delivery, and ship fast.\nAs a Forward Deployed Engineer for Infra Optimize, you will work directly with customer engineers, researchers and product engineers on optimization problems across semiconductors and Infra Optimizestructure. You will write and debug software, run experiments against real workloads and hardware, and improve the tools and product used across engagements.\nYou will help define the problem and success criteria, build the software needed to test an approach, and stay with the work through validation and deployment. Work may include inference performance and chip-design optimization. Success means producing results that stand up to correctness and performance checks, and contributing improvements that other engagements can use.\nSuccess in this role means owning the delivery stat"
  },
  {
-  "id": "ashby:fullstory:97ef26eb-9576-4017-9e10-2a2f459a0cf8",
-  "company": "FullStory",
-  "title": "Senior Customer Solutions Engineer",
-  "location": "Atlanta | Atlanta, GA, USA",
-  "url": "https://jobs.ashbyhq.com/fullstory/97ef26eb-9576-4017-9e10-2a2f459a0cf8",
-  "posted": "2026-12-01T20:13:50.683000+00:00",
-  "comp": "$93,400 - $113,400",
+  "id": "greenhouse:datadog:8414272",
+  "company": "Datadog",
+  "title": "Enterprise Sales Engineer - NorthCentral",
+  "location": "Illinois, USA, Remote; Minnesota, USA, Remote; Missouri, USA, Remote; Wisconsin, USA, Remote | Remote - Minnesota",
+  "url": "https://careers.datadoghq.com/detail/8414272/?gh_jid=8414272",
+  "posted": "2026-12-02T22:42:15+00:00",
+  "comp": "$149,000 — $198,000",
   "location_tag": "remote-US",
   "company_tags": [
    "saas"
   ],
-  "connections": 1,
-  "first_seen": "2026-12-02T09:04:39.948638+00:00",
-  "years": 3,
-  "excerpt": "This is a hybrid position requiring in-office attendance 1 day per week at our Atlanta office. Candidates must reside within a commutable distance to be considered.\nAs a Customer Solutions Engineer, you'll be the technical partner to our Account Executives on expansion deals across North American customers. When an AE spots a chance to grow an account, you step in. You run the demo, scope and run \n...\nwhat we're looking for:\n - 3–5 years of customer-facing technical sales experience in a technical SaaS environment, such as solutions or sales engineering. Technical-minded success managers and technical account managers who want to move into technical sales are also welcome.\n - Comfort with browser developer tools, HTML, JavaScript, JSON, APIs and SDKs, and a working knowledge of how websites are built. You won't write production code.\n - Strong presentation skills, and the ability to earn the trust of both technical and non-technical audiences.\n - The organization to work on several deals at once and decide where your time matters most, and the flexibility to work with different AEs across the company.\n - Curiosity, scrappiness and creativity when solving customer problems, and the ability to learn the Fullstory platform and start working with customers within about two months.\n - Bonus points: mobile app experience, hands-on use of AI tools or MCP, or familiarity with analytics platforms or data warehouses (BigQuery, Snowflake).\nThe base salary for this position ranges from $"
+  "connections": 2,
+  "first_seen": "2026-12-03T13:31:15.288472+00:00",
+  "years": 7,
+  "excerpt": "As a Senior Enterprise Sales Engineer, you’ll serve as a trusted technical advisor and strategic partner to both customers and Sales. You’ll lead complex technical evaluations, align solutions to business outcomes, and help shape deal strategy in high-impact opportunities.\n This role goes beyond delivering demos - you’ll own the evaluation experience end-to-end, influence key stakeholders, and hel\n...\nWho You Are: \n 7+ years of experience in Sales Engineering, Solutions Engineering, or a technical customer-facing role within an enterprise environment\n Skilled at influencing and adapting communication across technical, business, and executive audiences \n Advanced background in public cloud (AWS, Azure, GCP), Kubernetes, APM/tracing, security, developer experience, observability\n Strong communication skills, with the ability to explain technical concepts to a range of audiences\n A consultative, outcome - oriented approach to problem-solving and customer engagement\n Demonstrated ability to manage multiple opportunities and priorities in a fast-paced environment\n Experience mentoring peers or contributing to team enablement initiatives\n Demonstrated capability of utilizing AI tooling and scaling it \n Growth mindset of embracing change and being curious \n Willingness to travel as needed to support customer engagements\n Datadog values people from all walks of life. We understand not everyone will meet all the above qualifications on day one. That's okay. If you’re passionate about "
  },
  {
-  "id": "greenhouse:cultureamp:8434765",
-  "company": "Culture Amp",
-  "title": "Strategic Partner Manager",
-  "location": "New York City | Chicago",
-  "url": "https://job-boards.greenhouse.io/cultureamp/jobs/8434765",
-  "posted": "2026-12-01T19:15:01+00:00",
-  "comp": "$120,000 — $140,000",
+  "id": "greenhouse:okta:8430603",
+  "company": "Okta",
+  "title": "VC Partner Manager, Startups (Auth0)",
+  "location": "San Francisco, CA, United States | San Francisco",
+  "url": "https://www.okta.com/company/careers/opportunity/8430603?gh_jid=8430603",
+  "posted": "2026-12-02T22:06:19+00:00",
+  "comp": "$170,000 — $234,300",
   "location_tag": "relocation-NYC/SF",
   "company_tags": [
-   "saas"
+   "saas",
+   "linkedin-follow"
   ],
   "connections": 0,
-  "first_seen": "2026-12-02T09:04:39.948638+00:00",
-  "years": 5,
-  "excerpt": "We’re big believers in the power of IRL, so for most roles we ask Campers to work from their local Culture Amp office an average of 2 days a week to unlock connection, pace and culture together. \n Join us on our mission to make a better world of work. \n Culture Amp is the world’s leading employee experience platform, revolutionizing how 25 million employees across more than 6,000 companies create \n...\nWhat you'll bring \n 5+ years in partner management, channel sales or alliances, ideally in B2B SaaS or HR tech.\n Experience running a referral partner program or portfolio.\n A track record of retaining and growing revenue across an existing partner portfolio.\n Proven success finding and signing new partners, from first outreach to close.\n Confidence building relationships at every level, from day-to-day contacts to executives, and a clear way of explaining why a partner should work with Culture Amp.\n Strong commercial skills: joint business planning, negotiation, pipeline management and forecasting, with Salesforce or a similar CRM.\n Comfort juggling many partners at different stages and deciding where your time goes.\n Comfort working across teams and influencing progress without direct authority.\n Desire to work with partners across regions and ability to coordinate your schedule to accommodate work in NA, EMEA and APAC. \n Nice to have \n Experience partnering with private equity and venture ca"
+  "first_seen": "2026-12-03T13:31:15.288472+00:00",
+  "years": 3,
+  "excerpt": "Secure Every Identity, from AI to Human\n Identity is the key to unlocking the potential of AI. Okta secures AI by building the trusted, neutral infrastructure that enables organizations to safely embrace this new era. This work requires a relentless drive to solve complex challenges with real-world stakes. We are looking for builders and owners who operate with speed and urgency and execute with excellence.\nThis is an opportunity to do career-defining work. We're all in on this mission. If you are too, let's talk.\n The Developer Led Growth (DLG) Team \n At the heart of our mission is a simple goal: to make choosing and integrating authentication a delightful experience for every developer.\n We're the DLG team, essentially Product Led Growth (PLG), but for developers (and agents) using Auth0. We are a high-impact, multidisciplinary engine that includes Developer Relations, Developer Marketing, our Startup Program, and Product Activation and Monetization. We build the journey that turns curious developers into lifelong advocates.\n The Auth0 Startup Program sits at the core of this motion. We partner with thousands of early-stage companies building on Auth0, help them grow, and graduate the ones that become our next generation of enterprise customers. We are also the team closest to the AI startup wave; the founders building the next generation of agents, copilots, and AI-native products are our people.\n The VC Partner Manager, Startups Opportunity \n We are looking for a VC Partn"
  },
  {
-  "id": "greenhouse:zscaler:5308657007",
-  "company": "Zscaler",
-  "title": "Commercial Sales Engineer - South",
-  "location": "Remote - Alabama, USA; Remote - Florida, USA; Remote - Georgia, USA; Remote - North Carolina, USA; Remote - South Carolina, USA | Remote - Alabama, USA | Remote - Florida, USA | Remote - Georgia, USA ",
-  "url": "https://job-boards.greenhouse.io/zscaler/jobs/5308657007",
-  "posted": "2026-12-01T18:45:34+00:00",
-  "comp": "$128,625 — $183,750",
+  "id": "ashby:airwallex:9db703cc-e135-4760-ad3a-d1e11d9b4723",
+  "company": "Airwallex",
+  "title": "Sales Development Representative, SME & Growth",
+  "location": "LT - Vilnius | Vilnius, Vilnius, Lithuania",
+  "url": "https://jobs.ashbyhq.com/airwallex/9db703cc-e135-4760-ad3a-d1e11d9b4723",
+  "posted": "2026-12-02T16:53:45.076000+00:00",
+  "comp": "€34,080 – €49,256 • Offers Equity • Offers Commission",
+  "location_tag": "remote-unclear",
+  "company_tags": [
+   "fintech"
+  ],
+  "connections": 0,
+  "first_seen": "2026-12-03T13:31:15.288472+00:00",
+  "years": null,
+  "excerpt": "ABOUT AIRWALLEX\nAirwallex is the AI-native financial operating system for a real-time, intelligent economy. More than 675,000 businesses, including McLaren Racing, Qantas, SHEIN, and TikTok, use us, directly or through our platform partners, to run their financial operations or build and monetize financial products of their own.\nWe started in Melbourne in 2015 to build the infrastructure global co\n...\nWHAT WE'RE LOOKING FOR\nESSENTIALS\n - A track record of top performance or prior success in an SDR-related role, with a minimum of one year of experience.\n - Superior verbal and written communication skills.\n - A strong interest in technology.\n - A self-starter who can operate in a hyper-growth environment.\n - The ability to qualify customer needs through effective questioning and prepare high-quality hand-offs to sales.\n - The ability to present product information clearly once you’ve identified a customer’s needs.\n - A willingness to learn about new and existing products and deliver value in complex situations.\n - Strong verbal and written communication skills in English.\nPREFERRED\n - Experience working with Marketing teams on outreach strategies, messaging or demand generation.\n - Experience using CRM systems to manage lead activity, contact information and reporting.\n - Experience engaging prospects through multiple channels, including cold calls, email, chat and social media.\nYOU'LL THRIVE HERE IF\n - You have a track record of hitting your numbers, and you’re motivated by st"
+ },
+ {
+  "id": "ashby:claylabs:d61ac668-999b-4a64-81d1-0d6a599cb3bc",
+  "company": "Clay",
+  "title": "GTM Engineer (Sales Assist)",
+  "location": "New York | New York, NY, United States",
+  "url": "https://jobs.ashbyhq.com/claylabs/d61ac668-999b-4a64-81d1-0d6a599cb3bc",
+  "posted": "2026-12-02T16:29:52.436000+00:00",
+  "comp": "$140K – $160K • Offers Equity • Offers Commission",
   "location_tag": "remote-US",
   "company_tags": [
-   "connection"
+   "saas",
+   "linkedin-follow"
   ],
-  "connections": 2,
-  "first_seen": "2026-12-02T09:04:39.948638+00:00",
+  "connections": 0,
+  "first_seen": "2026-12-03T13:31:15.288472+00:00",
   "years": 2,
-  "excerpt": "Zscaler (NASDAQ: ZS) accelerates digital transformation so customers can be more agile, efficient, resilient, and secure. The Zscaler Zero Trust Exchange platform protects thousands of customers from cyberattacks and data loss by securely connecting users, devices, and applications in any location. Distributed across 200+ public data centers globally and thousands of private sites at the edge, the\n...\nexperience\n Foundational understanding of AI/ML technologies and experience leveraging, securing, or positioning AI-driven solutions to optimize outcomes within your functional domain\n W"
+  "excerpt": "ABOUT CLAY\nAI is unleashing the biggest wave of company creation in history. Clay's mission is to be the engine those companies use to grow to their full potential.\nClay predicts the next best action for your business and then helps you take it. We started by aggregating the best data for B2B companies. Then, we built the infrastructure to run any personalized campaign on top of it, including emai\n...\nWHAT YOU'LL BRING\n - 2+ years of GTM experience ("
  },
  {
-  "id": "greenhouse:cribl:6274173004",
+  "id": "greenhouse:brex:8968805002",
+  "company": "Brex",
+  "title": "Solutions Consultant, Banking",
+  "location": "Seattle, Washington, United States | New York, NY | Salt Lake City, UT | San Francisco, CA | Seattle, WA | Vancouver | Vancouver, British Columbia, Canada | New York, NY | Salt Lake City, UT | San Fra",
+  "url": "https://www.brex.com/careers/8968805002?gh_jid=8968805002",
+  "posted": "2026-12-02T16:10:53+00:00",
+  "comp": "$155,488 to $194,360",
+  "location_tag": "relocation-NYC/SF",
+  "company_tags": [
+   "fintech",
+   "linkedin-follow"
+  ],
+  "connections": 0,
+  "first_seen": "2026-12-03T13:31:15.288472+00:00",
+  "years": null,
+  "excerpt": "Why join us \n Brex is the intelligent finance platform that enables companies to spend smarter and move faster in more than 200 markets. By combining global corporate cards and banking with intuitive spend management, bill pay, and travel software, Brex enables founders and finance teams to accelerate operations, gain real-time visibility, and control spend effortlessly. Brex’s AI-native automatio\n...\nWhat we're looking for \n Experience in Solutions Consulting, Sales Engineering, consultati"
+ },
+ {
+  "id": "greenhouse:cribl:6274174004",
   "company": "Cribl",
-  "title": "Customer Success Engineer, West",
-  "location": "Remote - United States | US - Nevada",
-  "url": "https://cribl.io/job-detail/?gh_jid=6274173004",
-  "posted": "2026-12-01T18:00:20+00:00",
+  "title": "Customer Success Engineer, Northeast",
+  "location": "Remote - United States | US - Pennsylvania",
+  "url": "https://cribl.io/job-detail/?gh_jid=6274174004",
+  "posted": "2026-12-02T15:20:41+00:00",
   "comp": "$110,000 — $160,000",
   "location_tag": "remote-US",
   "company_tags": [
@@ -203,146 +136,8 @@
    "linkedin-follow"
   ],
   "connections": 2,
-  "first_seen": "2026-12-02T09:04:39.948638+00:00",
+  "first_seen": "2026-12-03T13:31:15.288472+00:00",
   "years": 5,
-  "excerpt": "Join the company that’s building the telemetry infrastructure for the AI era. At Cribl, we partner with IT and Security teams at many of the world’s biggest enterprises, including half of the Fortune 100, to bridge the gap between AI ambition and infrastructure reality. As the AI Platform for Telemetry, we give customers the choice, control, and flexibility to manage and analyze telemetry for both humans and agents, so they can build what’s next.\n We’re one of the fastest‑growing private companies and a leading player in a massive, fast‑moving market. With a global workforce, we’re remote‑first and grounded in a simple idea: software is a people business. Cribl is the place where curious, collaborative people can do their best work, grow fast, and bring their full selves to the herd.\n Location: West (California, Nevada, Arizona, Utah, Oregon, or Washington) \n Why You'll Love This Role \n The Customer Success Engineer (CSE) is the primary post-sales customer advocate. As a CSE you are hyper-focused on ensuring adoption is achieved and value is realized for the customer. You act as a highly technical, trusted advisor to ensure the customer achieves their use cases and business outcomes using Cribl solutions. Your role often involves collaboration within Cribl, with partners, and certainly with the customer. \n The CSE must be ready to engage with both technical and management functions within an organization and demonstrate the value of Cribl in business discussions with company "
- },
- {
-  "id": "ashby:pylon:1abdd1ef-00da-48fd-ae35-8a30fb98ca00",
-  "company": "Pylon",
-  "title": "Technical Account Manager",
-  "location": "Palo Alto | New York, NY | San Francisco, California, United States",
-  "url": "https://jobs.ashbyhq.com/pylon/1abdd1ef-00da-48fd-ae35-8a30fb98ca00",
-  "posted": "2026-12-01T17:53:44.366000+00:00",
-  "comp": "$150K – $180K • Offers Equity",
-  "location_tag": "remote-US",
-  "company_tags": [
-   "linkedin-follow"
-  ],
-  "connections": 0,
-  "first_seen": "2026-12-02T09:04:39.948638+00:00",
-  "years": 4,
-  "excerpt": "About Pylon\nAmerica’s $13T mortgage market is one of the most important financial systems in the world. It underwrites the middle class and is the mechanism through which millions of families build wealth. But while every other financial instrument has been simplified to an API call, mortgages are still assembled by hand.\nWe started from zero and created the first vertically integrated mortgage platform that turns origination into a single API.\nPublicly traded companies and the country’s largest originators are already building on Pylon. Revenue is compounding monthly. We’re backed by Peter Thiel, Conversion Capital, QED, Citi, Fifth Wall, and the founders of Ramp, Blend, and Mercury.\nWorking at Pylon isn’t for those seeking comfort. The people who thrive here have high agency, strong opinions, and a track record of delivering outcomes without direction. Many of us are former founders. We move quickly, challenge each other directly, and take full ownership of results. It’s hard work, but it will be worth it.\nJoin us in building America’s mortgage rails.\nAbout the role\nAs Pylon’s first Technical Account Manager, you will own client integrations end-to-end, from onboarding to production stability, and take ownership of and scale how we onboard, support, and manage integrations. You will work directly with product & engineering, debug issues in real time, and ensure customers can reliably build on our APIs.\nThis is not a traditional support role. You are expected to diagnose pro"
- },
- {
-  "id": "greenhouse:fivetran:8220686003",
-  "company": "Fivetran",
-  "title": "Customer Success Manager (Denver)",
-  "location": "Denver, Colorado, United States, AMER | USA - Denver",
-  "url": "https://www.fivetran.com/careers/job?gh_jid=8220686003",
-  "posted": "2026-12-01T16:45:01+00:00",
-  "comp": "",
-  "location_tag": "CO",
-  "company_tags": [
-   "saas"
-  ],
-  "connections": 0,
-  "first_seen": "2026-12-02T09:04:39.948638+00:00",
-  "years": null,
-  "excerpt": "From Fivetran’s founding until now, our mission has remained the same: to make access to data as simple and reliable as electricity. With Fivetran, customer data arrives in their warehouses, canonical and ready to query, with no engineering or maintenance required. We’re proud that more organizations continue to leverage our technology every day to become truly data-driven.\n Customer Success Manager (Denver) \n About the role \n To support our growth, our Customer Success team has a mission to retain, expand, and delight our customers. We’re looking for a Customer Success Manager to join our team and own retention and expansion of customers. The key component of success for this role is to increase each customer's usage of dbt Labs + Fivetran while maintaining customer happiness, referenceability, and retention. \n Location: Denver, CO (hybrid). This is a full-time position, and candidates must be located in Denver and able to work in the office two days a week (Tuesday and Wednesday).\n What you'll do \n Manage a portfolio of approximately 250–350 accounts, in partnership with your Account Manager.\n Drive Net Retention Rate (NRR) across your assigned book of business by proactively executing retention and expansion strategies.\n Conduct strategic business reviews and customer consultations to promote feature adoption, mitigate churn risks, and drive plan upgrades.\n Execute scaled customer engagement initiatives, including targeted campaigns, to maximize platform utilization and cu"
- },
- {
-  "id": "greenhouse:upstart:8433725",
-  "company": "Upstart",
-  "title": "Senior Lifecycle Marketing Manager, Activation",
-  "location": "United States | Remote | Remote - United States",
-  "url": "https://careers.upstart.com/jobs?gh_jid=8433725",
-  "posted": "2026-12-01T16:17:50+00:00",
-  "comp": "$138,000 — $200,000",
-  "location_tag": "remote-US",
-  "company_tags": [
-   "linkedin-follow"
-  ],
-  "connections": 0,
-  "first_seen": "2026-12-02T09:04:39.948638+00:00",
-  "years": 5,
-  "excerpt": "About Upstart \n At Upstart, we’re united by a mission that matters: to radically reduce the cost and complexity of borrowing for all Americans. Every day, we bring creativity, experimentation, and advanced AI to reshape access to credit, helping millions move forward financially with clarity and confidence.\n As the leading AI lending marketplace, we partner with banks and credit unions to expand a\n...\nQualifications \n 5+ years of experience in lifecycle marketing or customer relationship management (CRM) marketing.\n Hands-on experience building, launching, and optimizing automated customer journeys in Iterable.\n Experience managing lifecycle marketing programs with measurable outcomes tied to conversion, activation, or revenue.\n Experience designing and analyzing A/B tests to measure lifecycle marketing performance.\n Experience leading cross-functional marketing initiatives involving technical, product, and creative stakeholders.\n Preferred Qualifications \n Experience developing and optimizing SMS or mobile push notification campaigns.\n Advanced skills in spreadsheet tools and experience with business intelligence tools "
- },
- {
-  "id": "ashby:dailypay:87d4897f-98fd-4c83-b050-dd3ad8ea2c2f",
-  "company": "DailyPay",
-  "title": "BDR Manager - Relocation to NYC available",
-  "location": "NYC Headquarters | US-Remote | New York, New York, United States",
-  "url": "https://jobs.ashbyhq.com/dailypay/87d4897f-98fd-4c83-b050-dd3ad8ea2c2f",
-  "posted": "2026-12-01T15:50:55.893000+00:00",
-  "comp": "$100K – $140K • Offers Equity • Offers Commission",
-  "location_tag": "remote-US",
-  "company_tags": [
-   "linkedin-follow"
-  ],
-  "connections": 0,
-  "first_seen": "2026-12-02T09:04:39.948638+00:00",
-  "years": 2,
-  "excerpt": "About Us:\nDailyPay is the leader in On-Demand Pay, helping employers modernize how people get their pay. DailyPay serves more than 1,900 employers and over 6 million employees, including many of the world's most recognized brands. By providing real-time access to earned pay and financial wellness tools, DailyPay helps employees manage their finances and helps employers attract and retain talent. D\n...\nskills\n - Proficiency in CRM and sales automation tools (e.g., Salesforce, Salesloft)\n - Ability to excel in a fast-paced, high-pressure environment\n - Bachelor's degree in business, marketing, or a related field\nWHAT WE OFFER:\n - Exceptional health, vision, and dental care\n - Opportunity for equity ownership\n - Life and AD&D, short- and long-term disability\n - Employee Assistance Program\n - Employee Resource Groups\n - Fun company outings and events\n - Unlimited PTO\n - 401K with company match\nDailyPay is committed to fostering an inclusive, equitable culture of belonging, grounded in empathy and respect, which values openness to opinions, awareness of lived experiences, fair treatment and access for all. We strive to build and develop diverse teams to create an organization where innovation thrives, where the full potential of each person is engaged, and their views, beliefs and values are integrated into our ways of working.\nWe encourage people of all backgrounds to join us on our mission. If you require reasonable accommodation for any aspect of the recruitment process, please"
- },
- {
-  "id": "ashby:claylabs:1a9bd842-0804-470d-9450-063fd181fcfa",
-  "company": "Clay",
-  "title": "ClayDR Manager (SDR Manager)",
-  "location": "New York | New York, NY, United States",
-  "url": "https://jobs.ashbyhq.com/claylabs/1a9bd842-0804-470d-9450-063fd181fcfa",
-  "posted": "2026-12-01T15:35:14.341000+00:00",
-  "comp": "$160K – $190K • Offers Equity",
-  "location_tag": "relocation-NYC/SF",
-  "company_tags": [
-   "saas",
-   "linkedin-follow"
-  ],
-  "connections": 0,
-  "first_seen": "2026-12-02T09:04:39.948638+00:00",
-  "years": null,
-  "excerpt": "ABOUT CLAY\nAI is unleashing the biggest wave of company creation in history. Clay's mission is to be the engine those companies use to grow to their full potential.\nClay predicts the next best action for your business and then helps you take it. We started by aggregating the best data for B2B companies. Then, we built the infrastructure to run any personalized campaign on top of it, including emails, ads, landing pages, and workflows that make reps more productive. Now, we're building agents that can help grow your company for you. We're already helping thousands of customers — including Anthropic, OpenAI, Google, and Visa — go to market with unique data, signals, and AI research.\nIn 2026, we raised a $115M Series D https://www.linkedin.com/safety/go/?url=https%3A%2F%2Fwww.nytimes.com%2F2026%2F09%2F09%2Fbusiness%2Fdealbook%2Fclay-ai-fundraising.html%3Fsmid%3Durl-share%26unlocked_article_code%3D1._1A.E5rN.MeYsbgEsUKbB&urlhash=XS4q&mt=4bpSf4a8omAKuAHqAqZx6C11QpbLK_QwIhSV7gSf4Wf9aywPF_KBSiX9IkWE1AhXBEjPH8mK6fAEN7CMFlpvo0lPAtKRjs-dhgzYqHiVKUMCRtw0jScFgxWCRRfYs4HCX0YL9L6PCQz-edBLinvRdU_TaVUL2dA3&isSdui=true&lipi=urn%3Ali%3Apage%3Ad_flagship3_feed%3BoQmIsufoRJm7X2HC5Rqd%2Fw%3D%3D at $7.1B Valuation led by Wellington — and are on track to cross $200M in revenue this quarter. We also launched a $1M Scholarship fund for GTME Education.\nSome things to know about us:\n - Our community http://community.clay.com includes 17,000+ customers, 200+ integration partners, 125+ agencies, 50+ Clay"
- },
- {
-  "id": "ashby:exa:292c2d1b-5aa0-4c80-acf7-c80b5d5a7e1a",
-  "company": "Exa",
-  "title": "Sales Onboarding Manager",
-  "location": "San Francisco, California | San Francisco, California, United States",
-  "url": "https://jobs.ashbyhq.com/exa/292c2d1b-5aa0-4c80-acf7-c80b5d5a7e1a",
-  "posted": "2026-12-01T07:34:31.180000+00:00",
-  "comp": "$165K – $225K • Offers Equity",
-  "location_tag": "relocation-NYC/SF",
-  "company_tags": [
-   "linkedin-follow"
-  ],
-  "connections": 0,
-  "first_seen": "2026-12-02T09:04:39.948638+00:00",
-  "years": 4,
-  "excerpt": "ABOUT EXA\nWe raised a $250M Series C to build the search engine for AIs. Led by a16z, with existing investors Benchmark, Lightspeed, and YC doubling down, the round brings Exa's valuation to $2.2 billion.\nExa is building a search engine for the AI era. Our Search API currently powers Agents, Fortune 500s, and AI labs as we transform an industry that hasn't been disrupted since the 90s. We're a lar\n...\nWHAT WE'RE LOOKING FOR\n - 4 to 7 years in sales onboarding, sales enablement or sales leadership, with at least one program you owned end to end at a fast-growing company\n - Former quota-carrying seller or sales manager strongly preferred\n - Strong in pipeline generation and sales process: you can teach a rep how to build, prioritize and work a book\n - Data-driven: you've defined ramp metrics, tied them to revenue and used them to change a program\n - Strong facilitator, from a 10-person cohort to a 100-person bootcamp\n - Builds with AI: you've built agents or AI workflows that people actually use, and you can maintain them yourself\nNICE TO HAVE\n - Experience onboarding sellers into a technical, usage-based or developer-focused product\n - Experience onboarding through hypergrowth, with hiring doubling or more in a year\nLOGISTICS\n - San Francisco (HQ), required\nExa is an equal opportunity employer. All qualified applicants will receive consideration for employment without regard to race, creed, color, religion, sex, sexual orientation, gender identity or expression, national origi"
- },
- {
-  "id": "greenhouse:anthropic:5443897008",
-  "company": "Anthropic",
-  "title": "New Hire Onboarding Operations Coordinator",
-  "location": "San Francisco, CA | New York City, NY | San Francisco, CA",
-  "url": "https://job-boards.greenhouse.io/anthropic/jobs/5443897008",
-  "posted": "2026-12-01T00:44:02+00:00",
-  "comp": "$140,000 — $175,000",
-  "location_tag": "relocation-NYC/SF",
-  "company_tags": [
-   "saas"
-  ],
-  "connections": 0,
-  "first_seen": "2026-12-02T09:04:39.948638+00:00",
-  "years": null,
-  "excerpt": "About Anthropic \n Anthropic’s mission is to create reliable, interpretable, and steerable AI systems. We want AI to be safe and beneficial for our users and for society as a whole. Our team is a quickly growing group of committed researchers, engineers, policy experts, and business leaders working together to build beneficial AI systems.\n About the role \n New hires join Anthropic every week, and b\n...\nqualifications \n Experience coordinating programs, events, or logistics with many moving pieces and fixed deadlines\n Exceptional organizational skills and attention to detail, including managing trackers, shared calendars, and checklists\n Proficiency with Google Workspace (Calendar, Sheets, Docs, Gmail) and Slack\n Exceptional written and verbal communication, and comfort working with people at all levels, including senior leaders\n Ability to adapt as priorities shift while keeping commitments on track\n Preferred qualifications \n Experience supporting onboarding, learning and development, people operations, HR, or employee experience programs\n Experience running AV, hybrid meetings, or live events with in-person and virtual attendees\n Experience using AI tools like Claude, or no-code automation tools, to streamline recurring workflows\n Experience working with external vendors or partners, such as catering or AV\n Experience with survey tools such as Qualtrics\n Experience "
- },
- {
-  "id": "greenhouse:brex:8962401002",
-  "company": "Brex",
-  "title": "Embedded Implementation Consultant",
-  "location": "Vancouver, British Columbia, Canada | New York, NY | Salt Lake City, UT | San Francisco, CA | Seattle, WA | Vancouver | San Francisco, California, United States | New York, NY | Salt Lake City, UT | S",
-  "url": "https://www.brex.com/careers/8962401002?gh_jid=8962401002",
-  "posted": "2026-11-25T16:53:36+00:00",
-  "comp": "$105,600 - $161,000",
-  "location_tag": "relocation-NYC/SF",
-  "company_tags": [
-   "fintech",
-   "linkedin-follow"
-  ],
-  "connections": 0,
-  "first_seen": "2026-11-27T20:00:09.558272+00:00",
-  "years": 2,
-  "excerpt": "Why join us \n Brex is the intelligent finance platform that enables companies to spend smarter and move faster in more than 200 markets. By combining global corporate cards and banking with intuitive spend management, bill pay, and travel software, Brex enables founders and finance teams to accelerate operations, gain real-time visibility, and control spend effortlessly. Brex’s AI-native automatio\n...\nRequirements \n Experience: 2-4+ years in a SaaS customer facing role \n Domain Knowledge: Familiarity with embedded finance or third-party SaaS integrations you understand how these ecosystems fit together and where friction hides.\n Communication: A natural communicator who can translate technical complexity into clear, confident guidance for Brex customers, partners, and internal stakeholders.\n Execution: Highly organized and comfortable managing multiple concurrent projects in a fast-moving environment where no two implementations look the same.\n Mindset: Energized by ambiguity. You thrive when the product is evolving and the partnership landscape is expanding.\n Bonus points \n Experience in Financial, Expense Ma"
+  "excerpt": "Join the company that’s building the telemetry infrastructure for the AI era. At Cribl, we partner with IT and Security teams at many of the world’s biggest enterprises, including half of the Fortune 100, to bridge the gap between AI ambition and infrastructure reality. As the AI Platform for Telemetry, we give customers the choice, control, and flexibility to manage and analyze telemetry for both humans and agents, so they can build what’s next.\n We’re one of the fastest‑growing private companies and a leading player in a massive, fast‑moving market. With a global workforce, we’re remote‑first and grounded in a simple idea: software is a people business. Cribl is the place where curious, collaborative people can do their best work, grow fast, and bring their full selves to the herd.\n Location: Northeast (NY, NJ, CT, Philly, DC, MD, or New England) \n Why You'll Love This Role \n The Customer Success Engineer (CSE) is the primary post-sales customer advocate. As a CSE you are hyper-focused on ensuring adoption is achieved and value is realized for the customer. You act as a highly technical, trusted advisor to ensure the customer achieves their use cases and business outcomes using Cribl solutions. Your role often involves collaboration within Cribl, with partners, and certainly with the customer. \n The CSE must be ready to engage with both technical and management functions within an organization and demonstrate the value of Cribl in business discussions with company executive"
  }
 ]
