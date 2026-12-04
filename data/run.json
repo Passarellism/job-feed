@@ -1,16 +1,20 @@
 {
  "companies": 422,
- "boards_found": 270,
- "jobs_scanned": 15539,
+ "boards_found": 269,
+ "jobs_scanned": 15476,
  "by_ats": {
   "workable": 11,
-  "greenhouse": 112,
+  "greenhouse": 111,
   "ashby": 125,
   "lever": 19,
   "rippling": 1,
   "smartrecruiters": 2
  },
  "failures": [
+  {
+   "company": "Apollo.io",
+   "error": "no board found (all 404)"
+  },
   {
    "company": "Paytronix",
    "error": "no board found (all 404)"
@@ -25,12 +29,12 @@
   }
  ],
  "dropped": {
-  "title": 14033,
-  "location": 721,
-  "age": 714,
-  "pay": 1
+  "title": 14004,
+  "location": 715,
+  "age": 683,
+  "pay": 2
  },
- "run_at": "2026-12-03T13:31:15.288472+00:00",
- "matched_open": 64,
- "new": 8
+ "run_at": "2026-12-04T19:44:18.010969+00:00",
+ "matched_open": 66,
+ "new": 19
 }

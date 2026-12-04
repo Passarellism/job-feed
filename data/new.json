@@ -1,143 +1,330 @@
 [
  {
-  "id": "ashby:elevenlabs:24710bb7-62de-48d4-82c5-748c0d8aade2",
-  "company": "ElevenLabs",
-  "title": "GTM Enablement - Onboarding & Operations",
-  "location": "Remote",
-  "url": "https://jobs.ashbyhq.com/ElevenLabs/24710bb7-62de-48d4-82c5-748c0d8aade2",
-  "posted": "2026-12-03T02:13:58.380000+00:00",
-  "comp": "",
-  "location_tag": "remote-unclear",
+  "id": "greenhouse:twilio:8447684",
+  "company": "Twilio",
+  "title": "Sr. Customer Success Manager",
+  "location": "Remote - US",
+  "url": "https://job-boards.greenhouse.io/twilio/jobs/8447684",
+  "posted": "2026-12-04T19:33:55+00:00",
+  "comp": "$ 137,700",
+  "location_tag": "remote-US",
   "company_tags": [
    "saas"
   ],
   "connections": 0,
-  "first_seen": "2026-12-03T13:31:15.288472+00:00",
-  "years": null,
-  "excerpt": "ABOUT ELEVENLABS\nElevenLabs is an AI research and product company transforming how we interact with technology.\nWe launched in January 2023 with the first human-like AI voice model. Today, we serve millions of users and thousands of businesses - from fast-growing startups to large enterprises like Deutsche Telekom and Meta. Our investors are some of the world's most prominent, including Andreessen Horowitz, ICONIQ Growth and Sequoia. We've raised $781M in funding and our last valuation was $22B - multiples of 11, always.\nWe have expanded from voice into three main platforms:\n - ElevenAgents enables businesses to deliver seamless and intelligent customer experiences, with the integrations, testing, monitoring, and reliability necessary to deploy voice and chat agents at scale.\n - ElevenCreative empowers creators and marketers to generate and edit speech, music, image, and video across 70+ languages.\n - ElevenAPI gives developers access to our leading AI audio foundational models.\nEverything we do is the result of the creativity and commitment of our team - builders doing the best work of their lives. We are researchers, engineers, and operators. IOI medalists and ex-founders. If you want to work hard and create lasting positive impact, we want to hear from you.\nHOW WE WORK\n - High-velocity: Rapid experimentation, lean autonomous teams, and minimal bureaucracy.\n - Impact not job titles: We don’t have job titles. Instead, it’s about the impact you have. No task is above or benea"
+  "first_seen": "2026-12-04T19:44:18.010969+00:00",
+  "years": 5,
+  "excerpt": "Who we are \n At Twilio, we’re shaping the future of communications, all from the comfort of our homes. We deliver innovative solutions to hundreds of thousands of businesses and empower millions of developers worldwide to craft personalized customer experiences.\n Our dedication to remote-first work , and strong culture of connection and global inclusion means that no matter your location, you’re p\n...\nQualifications \n Twilio values diverse experiences from all kinds of industries, and we encourage everyone who meets the required qualifications to apply. If your career is just starting or hasn't followed a traditional path, don't let that stop you from considering Twilio. We are always looking for people who will bring something new to the table!\n *Required: \n 5+ years managing or supporting enterprise-level customers in technical, product, or solution-focused post-sales roles.\n 7+ years in customer-facing positions such as Customer Success, Solution Consulting/Engineering, Technical Account Management, or Developer Advocacy.\n Strong technical fluency across cloud communications APIs, SaaS architectures, compliance/trust frameworks, and enterprise data/AI workflows—with the ab"
  },
  {
-  "id": "ashby:openai:7472e486-0aa6-4f9d-86da-2105a42b2dce",
-  "company": "OpenAI",
-  "title": "Forward Deployed Engineer (FDE) - AI Infra - SF",
-  "location": "San Francisco | San Francisco, California, United States",
-  "url": "https://jobs.ashbyhq.com/openai/7472e486-0aa6-4f9d-86da-2105a42b2dce",
-  "posted": "2026-12-02T23:26:19.991000+00:00",
-  "comp": "$185K – $300K • Offers Equity",
+  "id": "ashby:commure:c2153f92-76f0-44ee-abfb-7ffdad618183",
+  "company": "Commure",
+  "title": "Clinical Implementation Specialist",
+  "location": "United States",
+  "url": "https://jobs.ashbyhq.com/Commure/c2153f92-76f0-44ee-abfb-7ffdad618183",
+  "posted": "2026-12-04T19:22:06.281000+00:00",
+  "comp": "$80K – $95K • Offers Equity",
   "location_tag": "remote-US",
   "company_tags": [
-   "saas",
-   "linkedin-follow"
+   "healthtech"
   ],
   "connections": 0,
-  "first_seen": "2026-11-15T20:19:26.903438+00:00",
-  "years": 5,
-  "excerpt": "ABOUT THE TEAM\nOpenAI’s Forward Deployed Engineering team partners with customers to turn research breakthroughs into production systems. We embed deeply with users to solve high-leverage problems. We move quickly from prototype to deployment and surface patterns that shape the platform. We operate at the intersection of customer delivery and core development. We work closely with Product, Research, and Go-To-Market (GTM).\nABOUT THE ROLE\nForward Deployed Engineers lead complex deployments of frontier models in production. You will embed with customers where model performance matters, delivery is urgent, and ambiguity is the default. You will use this to map their problems, structure delivery, and ship fast.\nAs a Forward Deployed Engineer for Infra Optimize, you will work directly with customer engineers, researchers and product engineers on optimization problems across semiconductors and Infra Optimizestructure. You will write and debug software, run experiments against real workloads and hardware, and improve the tools and product used across engagements.\nYou will help define the problem and success criteria, build the software needed to test an approach, and stay with the work through validation and deployment. Work may include inference performance and chip-design optimization. Success means producing results that stand up to correctness and performance checks, and contributing improvements that other engagements can use.\nSuccess in this role means owning the delivery stat"
+  "first_seen": "2026-12-04T19:44:18.010969+00:00",
+  "years": 3,
+  "excerpt": "At Commure, we're building the AI Operating System for healthcare, the foundation that defines how care is delivered, documented, and financed. Our platform spans the full care journey: Ambient AI and Dictation eliminating documentation burden at the point of care, intelligent Agents automating patient and revenue workflows, and autonomous RCM processing billions in claims, all on a single AI-nati\n...\nYou Have\n - Bachelor's degree in Healthcare Administration, Business, Computer Science, or related technical field\n - 3+ years of experience in SaaS technology, healthcare technology or a similar role\n - Technical aptitude with basic data analysis capabilities i.e. SQL and experience with data visualization tools (Looker, Tableau)\n - Excellent project management skills with the ability to manage multiple strategic implementations simultaneously\n - Superior communication and presentation skills, particularly with stakeholders\n - Experience with change management and stakeholder engageme"
  },
  {
-  "id": "greenhouse:datadog:8414272",
+  "id": "greenhouse:datadog:8443249",
   "company": "Datadog",
-  "title": "Enterprise Sales Engineer - NorthCentral",
-  "location": "Illinois, USA, Remote; Minnesota, USA, Remote; Missouri, USA, Remote; Wisconsin, USA, Remote | Remote - Minnesota",
-  "url": "https://careers.datadoghq.com/detail/8414272/?gh_jid=8414272",
-  "posted": "2026-12-02T22:42:15+00:00",
+  "title": "Regional Manager, Sales Engineering - Key Accounts (Central)",
+  "location": "Illinois, USA, Remote; Iowa, USA, Remote; Minnesota, USA, Remote; Missouri, USA, Remote; Tennessee, USA, Remote; Texas, USA, Remote; Wisconsin, USA, Remote | Remote - Illinois | Remote - Iowa | Remote",
+  "url": "https://careers.datadoghq.com/detail/8443249/?gh_jid=8443249",
+  "posted": "2026-12-04T18:57:37+00:00",
+  "comp": "$150,000 — $200,000",
+  "location_tag": "remote-US",
+  "company_tags": [
+   "saas"
+  ],
+  "connections": 2,
+  "first_seen": "2026-12-04T19:44:18.010969+00:00",
+  "years": 3,
+  "excerpt": "As a Regional Manager, Sales Engineering, you will lead a team of Sales Engineers and frontline leaders, driving technical execution, operational excellence, and team development across your region.\n You’ll act as a force multiplier by owning team performance, shaping execution standards, and partnering closely with Sales leadership to influence strategy, improve outcomes, and scale impact beyond \n...\nexperience\n Drive operational excellence across the region by improving processes, maintaining data quality, scaling evaluation frameworks, and contributing to initiatives that improve team effectiveness and business impact\n Who You Are: \n 3+ years of experience leading Sales Engineers and/or frontline leaders in a customer-facing technical organization with proven ability to manage team performance, develop team members, and scale high-performing teams \n 7+ years of experience in Sales Engineering, Solutions Engineering, or a technical customer-facing role\n Proven ability to partner with senior Sales leadership on regional strategy, long-range planning, and forecast alignment as a strategic peer\n Ability to operate at both strategic and operational levels, balancing multi-quarter planning with day to day team execution and priorities \n Strong cross-functional collaborator with the ability to influence across teams and at senior levels\n Background in public cloud (AWS, Azure, GCP), Kubernetes, APM/tracing, security, developer experience, observability\n Demonstrated capability of"
+ },
+ {
+  "id": "greenhouse:datadog:8443242",
+  "company": "Datadog",
+  "title": "Senior Sales Engineer - Key Accounts",
+  "location": "Illinois, USA, Remote; Iowa, USA, Remote; Minnesota, USA, Remote; Missouri, USA, Remote; Tennessee, USA, Remote; Texas, USA, Remote; Wisconsin, USA, Remote | Remote - Illinois | Remote - Iowa | Remote",
+  "url": "https://careers.datadoghq.com/detail/8443242/?gh_jid=8443242",
+  "posted": "2026-12-04T18:57:17+00:00",
   "comp": "$149,000 — $198,000",
   "location_tag": "remote-US",
   "company_tags": [
    "saas"
   ],
   "connections": 2,
-  "first_seen": "2026-12-03T13:31:15.288472+00:00",
+  "first_seen": "2026-12-04T19:44:18.010969+00:00",
   "years": 7,
-  "excerpt": "As a Senior Enterprise Sales Engineer, you’ll serve as a trusted technical advisor and strategic partner to both customers and Sales. You’ll lead complex technical evaluations, align solutions to business outcomes, and help shape deal strategy in high-impact opportunities.\n This role goes beyond delivering demos - you’ll own the evaluation experience end-to-end, influence key stakeholders, and hel\n...\nWho You Are: \n 7+ years of experience in Sales Engineering, Solutions Engineering, or a technical customer-facing role within an enterprise environment\n Skilled at influencing and adapting communication across technical, business, and executive audiences \n Advanced background in public cloud (AWS, Azure, GCP), Kubernetes, APM/tracing, security, developer experience, observability\n Strong communication skills, with the ability to explain technical concepts to a range of audiences\n A consultative, outcome - oriented approach to problem-solving and customer engagement\n Demonstrated ability to manage multiple opportunities and priorities in a fast-paced environment\n Experience mentoring peers or contributing to team enablement initiatives\n Demonstrated capability of utilizing AI tooling and scaling it \n Growth mindset of embracing change and being curious \n Willingness to travel as needed to support customer engagements\n Datadog values people from all walks of life. We understand not everyone will meet all the above qualifications on day one. That's okay. If you’re passionate about "
+  "excerpt": "As a Senior Enterprise Sales Engineer, you’ll serve as a trusted technical advisor and strategic partner to both customers and Sales. You’ll lead complex technical evaluations, align solutions to business outcomes, and help shape deal strategy in high-impact opportunities.\n This role goes beyond delivering demos - you’ll own the evaluation experience end-to-end, influence key stakeholders, and hel\n...\nWho You Are: \n 7+ years of experience in Sales Engineering, Solutions Engineering, or a technical customer-facing role within an enterprise environment\n Skilled at influencing and adapting communication across technical, business, and executive audiences \n Advanced background in public cloud (AWS, Azure, GCP), Kubernetes, APM/tracing, security, developer experience, observability\n Strong communication skills, with the ability to explain technical concepts to a range of audiences\n Resilient in the face of sustained non-response. Early in a Key Account, calls go unanswered and emails go nowhere for a long time. You need to be someone who finds the grind interesting rather than demoralising, and who can keep the quality of the twentieth attempt as high as the first.\n Actively coachable. The strongest people we hire ask for a dry run, take the feedback, and change what they do - visibly, in the next attempt.\n A consultative, outcome - oriented approach to problem-solving and customer engagement\n Comfortable operating where attempts are scarce. You will work a small portfolio of very"
  },
  {
-  "id": "greenhouse:okta:8430603",
-  "company": "Okta",
-  "title": "VC Partner Manager, Startups (Auth0)",
-  "location": "San Francisco, CA, United States | San Francisco",
-  "url": "https://www.okta.com/company/careers/opportunity/8430603?gh_jid=8430603",
-  "posted": "2026-12-02T22:06:19+00:00",
-  "comp": "$170,000 — $234,300",
-  "location_tag": "relocation-NYC/SF",
-  "company_tags": [
-   "saas",
-   "linkedin-follow"
-  ],
-  "connections": 0,
-  "first_seen": "2026-12-03T13:31:15.288472+00:00",
-  "years": 3,
-  "excerpt": "Secure Every Identity, from AI to Human\n Identity is the key to unlocking the potential of AI. Okta secures AI by building the trusted, neutral infrastructure that enables organizations to safely embrace this new era. This work requires a relentless drive to solve complex challenges with real-world stakes. We are looking for builders and owners who operate with speed and urgency and execute with excellence.\nThis is an opportunity to do career-defining work. We're all in on this mission. If you are too, let's talk.\n The Developer Led Growth (DLG) Team \n At the heart of our mission is a simple goal: to make choosing and integrating authentication a delightful experience for every developer.\n We're the DLG team, essentially Product Led Growth (PLG), but for developers (and agents) using Auth0. We are a high-impact, multidisciplinary engine that includes Developer Relations, Developer Marketing, our Startup Program, and Product Activation and Monetization. We build the journey that turns curious developers into lifelong advocates.\n The Auth0 Startup Program sits at the core of this motion. We partner with thousands of early-stage companies building on Auth0, help them grow, and graduate the ones that become our next generation of enterprise customers. We are also the team closest to the AI startup wave; the founders building the next generation of agents, copilots, and AI-native products are our people.\n The VC Partner Manager, Startups Opportunity \n We are looking for a VC Partn"
- },
- {
-  "id": "ashby:airwallex:9db703cc-e135-4760-ad3a-d1e11d9b4723",
-  "company": "Airwallex",
-  "title": "Sales Development Representative, SME & Growth",
-  "location": "LT - Vilnius | Vilnius, Vilnius, Lithuania",
-  "url": "https://jobs.ashbyhq.com/airwallex/9db703cc-e135-4760-ad3a-d1e11d9b4723",
-  "posted": "2026-12-02T16:53:45.076000+00:00",
-  "comp": "€34,080 – €49,256 • Offers Equity • Offers Commission",
-  "location_tag": "remote-unclear",
-  "company_tags": [
-   "fintech"
-  ],
-  "connections": 0,
-  "first_seen": "2026-12-03T13:31:15.288472+00:00",
-  "years": null,
-  "excerpt": "ABOUT AIRWALLEX\nAirwallex is the AI-native financial operating system for a real-time, intelligent economy. More than 675,000 businesses, including McLaren Racing, Qantas, SHEIN, and TikTok, use us, directly or through our platform partners, to run their financial operations or build and monetize financial products of their own.\nWe started in Melbourne in 2015 to build the infrastructure global co\n...\nWHAT WE'RE LOOKING FOR\nESSENTIALS\n - A track record of top performance or prior success in an SDR-related role, with a minimum of one year of experience.\n - Superior verbal and written communication skills.\n - A strong interest in technology.\n - A self-starter who can operate in a hyper-growth environment.\n - The ability to qualify customer needs through effective questioning and prepare high-quality hand-offs to sales.\n - The ability to present product information clearly once you’ve identified a customer’s needs.\n - A willingness to learn about new and existing products and deliver value in complex situations.\n - Strong verbal and written communication skills in English.\nPREFERRED\n - Experience working with Marketing teams on outreach strategies, messaging or demand generation.\n - Experience using CRM systems to manage lead activity, contact information and reporting.\n - Experience engaging prospects through multiple channels, including cold calls, email, chat and social media.\nYOU'LL THRIVE HERE IF\n - You have a track record of hitting your numbers, and you’re motivated by st"
- },
- {
-  "id": "ashby:claylabs:d61ac668-999b-4a64-81d1-0d6a599cb3bc",
-  "company": "Clay",
-  "title": "GTM Engineer (Sales Assist)",
-  "location": "New York | New York, NY, United States",
-  "url": "https://jobs.ashbyhq.com/claylabs/d61ac668-999b-4a64-81d1-0d6a599cb3bc",
-  "posted": "2026-12-02T16:29:52.436000+00:00",
-  "comp": "$140K – $160K • Offers Equity • Offers Commission",
+  "id": "greenhouse:gleanwork:4761010005",
+  "company": "Glean",
+  "title": "Forward Deployed Product Manager, Manufacturing",
+  "location": "Remote - US | Mountain View, CA",
+  "url": "https://job-boards.greenhouse.io/gleanwork/jobs/4761010005",
+  "posted": "2026-12-04T18:30:13+00:00",
+  "comp": "$170,000-$280,000",
   "location_tag": "remote-US",
   "company_tags": [
+   "saas"
+  ],
+  "connections": 1,
+  "first_seen": "2026-12-04T19:44:18.010969+00:00",
+  "years": null,
+  "excerpt": "About Glean: \n Glean is the Work AI platform that helps everyone work smarter with AI. What began as the industry’s most advanced enterprise search has evolved into a full-scale Work AI ecosystem, powering intelligent Search, an AI Assistant, and scalable AI agents on one secure, open platform. With over 100 enterprise SaaS connectors, flexible LLM choice, and robust APIs, Glean gives organizations the infrastructure to govern, scale, and customize AI across their entire business - without vendor lock-in or costly implementation cycles. \n At its core, Glean is redefining how enterprises find, use, and act on knowledge. Its Enterprise Graph and Personal Knowledge Graph map the relationships between people, content, and activity, delivering deeply personalized, context-aware responses for every employee. This foundation powers Glean’s agentic capabilities - AI agents that automate real work across teams by accessing the industry’s broadest range of data: enterprise and world, structured and unstructured, historical and real-time. The result: measurable business impact through faster onboarding, hours of productivity gained each week, and smarter, safer decisions at every level. \n Recognized by Fast Company as one of the World’s Most Innovative Companies (Top 10, 2025), by CNBC’s Disruptor 50, Bloomberg’s AI Startups to Watch (2026), Forbes AI 50, and Gartner’s Tech Innovators in Agentic AI, Glean continues to accelerate its global impact. With customers across 50+ industries an"
+ },
+ {
+  "id": "greenhouse:gleanwork:4760899005",
+  "company": "Glean",
+  "title": "Forward Deployed Product Manager, Consumer & Retail",
+  "location": "Remote - US | Mountain View, CA",
+  "url": "https://job-boards.greenhouse.io/gleanwork/jobs/4760899005",
+  "posted": "2026-12-04T18:14:50+00:00",
+  "comp": "$170,000-$280,000",
+  "location_tag": "remote-US",
+  "company_tags": [
+   "saas"
+  ],
+  "connections": 1,
+  "first_seen": "2026-12-04T19:44:18.010969+00:00",
+  "years": null,
+  "excerpt": "About Glean: \n Glean is the Work AI platform that helps everyone work smarter with AI. What began as the industry’s most advanced enterprise search has evolved into a full-scale Work AI ecosystem, powering intelligent Search, an AI Assistant, and scalable AI agents on one secure, open platform. With over 100 enterprise SaaS connectors, flexible LLM choice, and robust APIs, Glean gives organizations the infrastructure to govern, scale, and customize AI across their entire business - without vendor lock-in or costly implementation cycles. \n At its core, Glean is redefining how enterprises find, use, and act on knowledge. Its Enterprise Graph and Personal Knowledge Graph map the relationships between people, content, and activity, delivering deeply personalized, context-aware responses for every employee. This foundation powers Glean’s agentic capabilities - AI agents that automate real work across teams by accessing the industry’s broadest range of data: enterprise and world, structured and unstructured, historical and real-time. The result: measurable business impact through faster onboarding, hours of productivity gained each week, and smarter, safer decisions at every level. \n Recognized by Fast Company as one of the World’s Most Innovative Companies (Top 10, 2025), by CNBC’s Disruptor 50, Bloomberg’s AI Startups to Watch (2026), Forbes AI 50, and Gartner’s Tech Innovators in Agentic AI, Glean continues to accelerate its global impact. With customers across 50+ industries an"
+ },
+ {
+  "id": "greenhouse:gleanwork:4760897005",
+  "company": "Glean",
+  "title": "Forward Deployed Product Manager, Financial Services",
+  "location": "Remote - US | Mountain View, CA",
+  "url": "https://job-boards.greenhouse.io/gleanwork/jobs/4760897005",
+  "posted": "2026-12-04T17:48:50+00:00",
+  "comp": "$170,000-$280,000",
+  "location_tag": "remote-US",
+  "company_tags": [
+   "saas"
+  ],
+  "connections": 1,
+  "first_seen": "2026-12-04T19:44:18.010969+00:00",
+  "years": null,
+  "excerpt": "About Glean: \n Glean is the Work AI platform that helps everyone work smarter with AI. What began as the industry’s most advanced enterprise search has evolved into a full-scale Work AI ecosystem, powering intelligent Search, an AI Assistant, and scalable AI agents on one secure, open platform. With over 100 enterprise SaaS connectors, flexible LLM choice, and robust APIs, Glean gives organizations the infrastructure to govern, scale, and customize AI across their entire business - without vendor lock-in or costly implementation cycles. \n At its core, Glean is redefining how enterprises find, use, and act on knowledge. Its Enterprise Graph and Personal Knowledge Graph map the relationships between people, content, and activity, delivering deeply personalized, context-aware responses for every employee. This foundation powers Glean’s agentic capabilities - AI agents that automate real work across teams by accessing the industry’s broadest range of data: enterprise and world, structured and unstructured, historical and real-time. The result: measurable business impact through faster onboarding, hours of productivity gained each week, and smarter, safer decisions at every level. \n Recognized by Fast Company as one of the World’s Most Innovative Companies (Top 10, 2025), by CNBC’s Disruptor 50, Bloomberg’s AI Startups to Watch (2026), Forbes AI 50, and Gartner’s Tech Innovators in Agentic AI, Glean continues to accelerate its global impact. With customers across 50+ industries an"
+ },
+ {
+  "id": "greenhouse:gleanwork:4760878005",
+  "company": "Glean",
+  "title": "Forward Deployed Product Manager, Life Sciences",
+  "location": "Remote - US | Mountain View, CA",
+  "url": "https://job-boards.greenhouse.io/gleanwork/jobs/4760878005",
+  "posted": "2026-12-04T17:35:51+00:00",
+  "comp": "$170,000-$280,000",
+  "location_tag": "remote-US",
+  "company_tags": [
+   "saas"
+  ],
+  "connections": 1,
+  "first_seen": "2026-12-04T19:44:18.010969+00:00",
+  "years": null,
+  "excerpt": "About Glean: \n Glean is the Work AI platform that helps everyone work smarter with AI. What began as the industry’s most advanced enterprise search has evolved into a full-scale Work AI ecosystem, powering intelligent Search, an AI Assistant, and scalable AI agents on one secure, open platform. With over 100 enterprise SaaS connectors, flexible LLM choice, and robust APIs, Glean gives organizations the infrastructure to govern, scale, and customize AI across their entire business - without vendor lock-in or costly implementation cycles. \n At its core, Glean is redefining how enterprises find, use, and act on knowledge. Its Enterprise Graph and Personal Knowledge Graph map the relationships between people, content, and activity, delivering deeply personalized, context-aware responses for every employee. This foundation powers Glean’s agentic capabilities - AI agents that automate real work across teams by accessing the industry’s broadest range of data: enterprise and world, structured and unstructured, historical and real-time. The result: measurable business impact through faster onboarding, hours of productivity gained each week, and smarter, safer decisions at every level. \n Recognized by Fast Company as one of the World’s Most Innovative Companies (Top 10, 2025), by CNBC’s Disruptor 50, Bloomberg’s AI Startups to Watch (2026), Forbes AI 50, and Gartner’s Tech Innovators in Agentic AI, Glean continues to accelerate its global impact. With customers across 50+ industries an"
+ },
+ {
+  "id": "ashby:braintrust:b54a80ac-6803-4cda-b0f7-fd83c5b7730e",
+  "company": "Braintrust",
+  "title": "Technical Account Manager",
+  "location": "San Francisco | New York City | United States",
+  "url": "https://jobs.ashbyhq.com/Braintrust/b54a80ac-6803-4cda-b0f7-fd83c5b7730e",
+  "posted": "2026-12-04T15:59:04.991000+00:00",
+  "comp": "",
+  "location_tag": "remote-US",
+  "company_tags": [
+   "linkedin-follow"
+  ],
+  "connections": 0,
+  "first_seen": "2026-12-04T19:44:18.010969+00:00",
+  "years": 7,
+  "excerpt": "ABOUT THE COMPANY\nBraintrust is the agent observability platform. By actively applying intelligence to agent traces and automatically surfacing the most critical patterns, Braintrust gives teams the visibility to understand how agents behave in production and the tools to improve them.\nTeams at Notion, Stripe, Box, OpenAI, and Cloudflare use Braintrust to trace their agents, find the issues in their observability data, and run evals that tell them how to improve.\nABOUT THE ROLE\nAs a Technical Account Manager (TAM) on Braintrust’s post-sales team, you’ll be the named technical partner for roughly 5–10 of our largest enterprise accounts. You’ll own each customer’s technical relationship and day-to-day account health, from product usage and adoption through renewal and expansion. You’ll bring deep product expertise to hands-on working sessions that help customers use Braintrust effectively and achieve their goals. This is a billable role funded by customers who purchase a TAM engagement. You may partner with a Forward Deployed Engineer (FDE) for time-bound work on complex engagements with large customers or in critical situations that require intensive support.\nWHAT YOU’LL DO\n - You will be assigned a book of 5 to 10 Enterprise customers. You will set a regular meeting cadence with these customers to help them get the most out of the Braintrust product.\n - Spot risks in product usage, lead escalations, and bring in FDEs or Engineering when customers need deeper technical help.\n "
+ },
+ {
+  "id": "ashby:baseten:114188ad-ce2b-4cbf-afd1-c1ce118dd6b9",
+  "company": "Baseten",
+  "title": "Engineering Manager, Forward Deployed Engineering (LLM)",
+  "location": "New York | New York, New York, United States",
+  "url": "https://jobs.ashbyhq.com/baseten/114188ad-ce2b-4cbf-afd1-c1ce118dd6b9",
+  "posted": "2026-12-04T15:55:17.261000+00:00",
+  "comp": "$260K – $380K • Offers Equity",
+  "location_tag": "remote-US",
+  "company_tags": [
+   "linkedin-follow"
+  ],
+  "connections": 0,
+  "first_seen": "2026-12-04T19:44:18.010969+00:00",
+  "years": null,
+  "excerpt": "ABOUT BASETEN\nBaseten powers mission-critical inference for the world's most dynamic AI companies, like Cursor, Notion, OpenEvidence, Abridge, Clay, Gamma, and Writer. By uniting applied AI research, flexible infrastructure, and seamless developer tooling, we enable companies operating at the frontier of AI to bring cutting-edge models into production. We're growing quickly and recently raised our $1.5B Series F https://www.baseten.co/blog/announcing-our-series-f/, led by Altimeter Capital, Conviction Partners, and Spark Capital. Join us and help build the platform engineers turn to ship AI products.\nTHE ROLE\nAs an Engineering Manager (Player & Coach), you will lead and mentor a team of Forward Deployed Engineers focused on building, scaling, and optimizing LLM inference workloads for Baseten customers. Applying both hands-on technical ownership and managerial leadership, you will guide your team through the processes of designing, deploying, and managing high performance, low latency AI applications on Baseten’s platform. FDE at Baseten is not a sales function – we are a mix of engineering, product, and customer architects who contribute to the core Baseten codebase, drive large portions of our feature roadmap, and execute on complicated customer engagements. \nYou will also partner with product, infrastructure, and other customer engineering teams to ensure that large language models (LLMs) and other generative AI systems deliver best-in-class performance, reliability, and c"
+ },
+ {
+  "id": "greenhouse:talkspace:6280708004",
+  "company": "Talkspace",
+  "title": "West/East BDR",
+  "location": "Remote | Talkspace",
+  "url": "https://www.talkspace.com/careers/job?gh_jid=6280708004",
+  "posted": "2026-12-04T15:01:30+00:00",
+  "comp": "$125,000",
+  "location_tag": "remote-unclear",
+  "company_tags": [
+   "linkedin-follow"
+  ],
+  "connections": 0,
+  "first_seen": "2026-12-04T19:44:18.010969+00:00",
+  "years": null,
+  "excerpt": "Our mission at Talkspace is to help people heal. To get there, we need exceptionally passionate, bright, and motivated people. Want to help over one million people receive quality mental healthcare? Come join our mission of getting therapy in the hands of everyone! We are looking for a Director of Consultant Relations/Channel Partnerships. The Director of Consultant Relations is responsible for developing, managing, and growing strategic relationships with boutique, regional, and large consulting practices, including WTW, Aon, Mercer, Lockton, Gallagher, and other key benefits consulting organizations. This role focuses on building strong relationships with consultants, educating them on Talkspace’s solutions, identifying new business opportunities, and positioning Talkspace as a valuable addition to their clients’ benefit portfolios. \n * This is a remote position that requires traveling throughout the Western United States and working Pacific hours .* \n What You’ll Do \n Strategic Partnership & Relationship Management \n Develop and maintain strong relationships with boutique, regional, and national consulting practices across the US. \n Serve as a key point of contact for assigned consultant relationships. \n Build trusted relationships with consultants and partner stakeholders to increase awareness, consideration, and adoption of Talkspace solutions. \n Educate consultants on Talkspace’s products, capabilities, differentiators, and evolving behavioral health offerings. \n Identi"
+ },
+ {
+  "id": "ashby:harvey:6ede5e0d-4aef-42bc-b087-7b93b5aeb8c2",
+  "company": "Harvey",
+  "title": "People Business Partner, Customer Success",
+  "location": "New York | New York, New York, USA | San Francisco | San Francisco, California, USA",
+  "url": "https://jobs.ashbyhq.com/harvey/6ede5e0d-4aef-42bc-b087-7b93b5aeb8c2",
+  "posted": "2026-12-04T04:22:35.748000+00:00",
+  "comp": "$132K – $181.5K • Offers Equity • Offers Bonus",
+  "location_tag": "remote-US",
+  "company_tags": [
+   "saas"
+  ],
+  "connections": 0,
+  "first_seen": "2026-12-04T19:44:18.010969+00:00",
+  "years": 6,
+  "excerpt": "WHY HARVEY\nAt Harvey, we’re transforming how legal and professional services operate. By combining frontier agentic AI, an enterprise-grade platform, and deep domain expertise, we’re reshaping how critical knowledge work gets done for decades to come.\nThis is a rare chance to help build a generational company at a true inflection point. We have strong product-market fit and world-class investor su\n...\nYOU HAVE\n - 6+ years of experience as a People Business Partner, ideally supporting Customer Success or another post-sales organization.\n - Experience advising leaders on org design, team effectiveness, and talent decisions in a high-growth environment.\n - Strong coaching and communication skills, with the ability to build trust quickly and challenge leaders constructively.\n - Sound judgment and discretion when handling sensitive employee relations and performance matters.\n - A practical approach to solving problems and the ability to adapt as priorities evolve.\n - Ability to work from our New York or San Francisco office at least three days per week.\nCOMPENSATION\n$132,0"
+ },
+ {
+  "id": "ashby:campfire:d2d3fb4c-be58-4f5e-a685-712c4fb2919c",
+  "company": "Campfire",
+  "title": "Customer Success Manager",
+  "location": "San Francisco | 300 Montgomery St Suite 500 San Francisco, California 94104, United States",
+  "url": "https://jobs.ashbyhq.com/campfire/d2d3fb4c-be58-4f5e-a685-712c4fb2919c",
+  "posted": "2026-12-04T00:24:42.459000+00:00",
+  "comp": "$100K – $170K • Offers Equity • Offers Commission",
+  "location_tag": "relocation-NYC/SF",
+  "company_tags": [
+   "linkedin-follow",
+   "connection"
+  ],
+  "connections": 1,
+  "first_seen": "2026-12-04T19:44:18.010969+00:00",
+  "years": 3,
+  "excerpt": "As a Customer Success Manager at Campfire, you will own a portfolio of customers and be responsible for driving adoption, retention, and long-term success. You will be the primary partner to finance and accounting teams, ensuring customers realize measurable value from Campfire and feel confident running their core financial operations on our platform.\nYou will work closely with Implementation, Pr\n...\nQUALIFICATIONS\n - 3+ years of Customer Success or Account Management experience in B2B SaaS\n - Experience supporting finance, accounting, or operations teams strongly preferred\n - Bonus: ERP or accounting software experience (QuickBooks, Xero, Sage Intacct, NetSuite)\n - Strong technical aptitude and ability to learn complex platforms quickly\n - Bachelor’s degree or equivalent experience\nPERSONAL ATTRIBUTES\n - Customer-first mindset with strong ownership and accountability\n - Excellent communicator and relationship builder\n - Organized, proactive, and comfortable managing multiple accounts\n - Strong problem-solver who thrives in a fast-moving startup environment\n - Growth mindset and eagerness to learn and develop"
+ },
+ {
+  "id": "greenhouse:figma:6276865004",
+  "company": "Figma",
+  "title": "Product Partner Manager, Emerging & Enterprise",
+  "location": "San Francisco, CA • New York, NY • United States | Canada | US",
+  "url": "https://boards.greenhouse.io/figma/jobs/6276865004?gh_jid=6276865004",
+  "posted": "2026-12-03T20:47:12+00:00",
+  "comp": "$140,000 — $296,000",
+  "location_tag": "relocation-NYC/SF",
+  "company_tags": [
    "saas",
    "linkedin-follow"
   ],
   "connections": 0,
-  "first_seen": "2026-12-03T13:31:15.288472+00:00",
-  "years": 2,
-  "excerpt": "ABOUT CLAY\nAI is unleashing the biggest wave of company creation in history. Clay's mission is to be the engine those companies use to grow to their full potential.\nClay predicts the next best action for your business and then helps you take it. We started by aggregating the best data for B2B companies. Then, we built the infrastructure to run any personalized campaign on top of it, including emai\n...\nWHAT YOU'LL BRING\n - 2+ years of GTM experience ("
+  "first_seen": "2026-12-04T19:44:18.010969+00:00",
+  "years": 5,
+  "excerpt": "Figma is growing our team of passionate creatives and builders on a mission to make design accessible to all. Figma’s platform helps teams bring ideas to life—whether you're brainstorming, creating a prototype, translating designs into code, or iterating with AI. From idea to product, Figma empowers teams to streamline workflows, move faster, and work together in real time from anywhere in the wor\n...\nyou have: \n 10 + years of professional experience and 5+ years of experience in product or technology partnerships, business development, ecosystem management, or strategic partner management, with a track record of driving multifaceted partnerships from strategy through execution\n A history of leading end-to-end deals, including developing the business case, aligning stakeholders, negotiating terms, and executing agreements while balancing the needs of Figma, our partners, and our users\n Experience working with Product, Engineering, Research, Marketing, Operations, Legal, Finance, and othe"
  },
  {
-  "id": "greenhouse:brex:8968805002",
-  "company": "Brex",
-  "title": "Solutions Consultant, Banking",
-  "location": "Seattle, Washington, United States | New York, NY | Salt Lake City, UT | San Francisco, CA | Seattle, WA | Vancouver | Vancouver, British Columbia, Canada | New York, NY | Salt Lake City, UT | San Fra",
-  "url": "https://www.brex.com/careers/8968805002?gh_jid=8968805002",
-  "posted": "2026-12-02T16:10:53+00:00",
-  "comp": "$155,488 to $194,360",
-  "location_tag": "relocation-NYC/SF",
-  "company_tags": [
-   "fintech",
-   "linkedin-follow"
-  ],
-  "connections": 0,
-  "first_seen": "2026-12-03T13:31:15.288472+00:00",
-  "years": null,
-  "excerpt": "Why join us \n Brex is the intelligent finance platform that enables companies to spend smarter and move faster in more than 200 markets. By combining global corporate cards and banking with intuitive spend management, bill pay, and travel software, Brex enables founders and finance teams to accelerate operations, gain real-time visibility, and control spend effortlessly. Brex’s AI-native automatio\n...\nWhat we're looking for \n Experience in Solutions Consulting, Sales Engineering, consultati"
- },
- {
-  "id": "greenhouse:cribl:6274174004",
+  "id": "greenhouse:cribl:6275721004",
   "company": "Cribl",
-  "title": "Customer Success Engineer, Northeast",
-  "location": "Remote - United States | US - Pennsylvania",
-  "url": "https://cribl.io/job-detail/?gh_jid=6274174004",
-  "posted": "2026-12-02T15:20:41+00:00",
-  "comp": "$110,000 — $160,000",
+  "title": "Professional Services Consultant",
+  "location": "Remote - United States | US - South Carolina",
+  "url": "https://cribl.io/job-detail/?gh_jid=6275721004",
+  "posted": "2026-12-03T20:03:35+00:00",
+  "comp": "$135,400 — $180,000",
   "location_tag": "remote-US",
   "company_tags": [
    "saas",
    "linkedin-follow"
   ],
   "connections": 2,
-  "first_seen": "2026-12-03T13:31:15.288472+00:00",
+  "first_seen": "2026-12-04T19:44:18.010969+00:00",
   "years": 5,
-  "excerpt": "Join the company that’s building the telemetry infrastructure for the AI era. At Cribl, we partner with IT and Security teams at many of the world’s biggest enterprises, including half of the Fortune 100, to bridge the gap between AI ambition and infrastructure reality. As the AI Platform for Telemetry, we give customers the choice, control, and flexibility to manage and analyze telemetry for both humans and agents, so they can build what’s next.\n We’re one of the fastest‑growing private companies and a leading player in a massive, fast‑moving market. With a global workforce, we’re remote‑first and grounded in a simple idea: software is a people business. Cribl is the place where curious, collaborative people can do their best work, grow fast, and bring their full selves to the herd.\n Location: Northeast (NY, NJ, CT, Philly, DC, MD, or New England) \n Why You'll Love This Role \n The Customer Success Engineer (CSE) is the primary post-sales customer advocate. As a CSE you are hyper-focused on ensuring adoption is achieved and value is realized for the customer. You act as a highly technical, trusted advisor to ensure the customer achieves their use cases and business outcomes using Cribl solutions. Your role often involves collaboration within Cribl, with partners, and certainly with the customer. \n The CSE must be ready to engage with both technical and management functions within an organization and demonstrate the value of Cribl in business discussions with company executive"
+  "excerpt": "Join the company that’s building the telemetry infrastructure for the AI era. At Cribl, we partner with IT and Security teams at many of the world’s biggest enterprises, including half of the Fortune 100, to bridge the gap between AI ambition and infrastructure reality. As the AI Platform for Telemetry, we give customers the choice, control, and flexibility to manage and analyze telemetry for both humans and agents, so they can build what’s next.\n We’re one of the fastest‑growing private companies and a leading player in a massive, fast‑moving market. With a global workforce, we’re remote‑first and grounded in a simple idea: software is a people business. Cribl is the place where curious, collaborative people can do their best work, grow fast, and bring their full selves to the herd.\n Why You’ll Love This Role \n Cribl is seeking a Professional Services Consultant. We are a fast-growing, remote-first company with a mission to unlock the value of all observability data. At our core, we believe in shipping phenomenal products and doing good by our customers and communities. We provide our customers with a new and unprecedented level of observability, intelligence, and control over their real-time data. We're backed by Sequoia and CRV, and our products are deployed in some of the largest organizations in the world processing 100s of TB and PB of IT & Security data, and managed by Site Reliability Engineers, System Engineers, and Technical Operations teams.\n In this role, you'll b"
+ },
+ {
+  "id": "greenhouse:swoogo:4760289005",
+  "company": "Swoogo",
+  "title": "Sales Development Representative (SDR)",
+  "location": "Remote - United States  | Remote, United States",
+  "url": "https://swoogo.events/careers/job-listing/4760289005/?gh_jid=4760289005",
+  "posted": "2026-12-03T15:58:17+00:00",
+  "comp": "",
+  "location_tag": "remote-US",
+  "company_tags": [
+   "connection"
+  ],
+  "connections": 1,
+  "first_seen": "2026-12-04T19:44:18.010969+00:00",
+  "years": 1,
+  "excerpt": "Who You Are \n You have a knack for opening doors and making real connections. You’re curious about people and their businesses, ask thoughtful questions, and know how to listen for what really matters.\n You live for the chase—identifying the right accounts, crafting personalized outreach that cuts through the noise, and turning strategy into momentum. You’re goal-driven, focused, and just the right amount of competitive. You know sales is as much about the big picture as it is about the details—like aligning with a prospect’s business strategy or getting the tone of an email just right.\n You want to rep a product you believe in, with a team that’s got your back - so every conversation you start feels like a win-win. At Swoogo, sales is a team sport, and you know how to show up, collaborate, and help everyone win.\n Are you already thinking about how you’d get our attention? You might be our next Sales Development Representative. \n About the Role \n Swoogo is a fast-growing startup with big ambitions in the event space. We move quickly, think creatively, and our team brings the same energy. This role is for someone who thrives in a high-impact environment and loves blending strategic sales with measurable results. \n In this role you will:\n Prospect into accounts through cold outbound, ABM tactics, gifting, personalized outreach, and content-driven engagement.\n Convert inbound leads from content downloads, webinars, and events.\n Collaborate with AEs on account mapping and multi-t"
+ },
+ {
+  "id": "greenhouse:datadog:8417709",
+  "company": "Datadog",
+  "title": "Senior Sales Engineer - SoCal",
+  "location": "California, USA, Remote | Remote - California",
+  "url": "https://careers.datadoghq.com/detail/8417709/?gh_jid=8417709",
+  "posted": "2026-12-03T15:01:13+00:00",
+  "comp": "$149,000 — $198,000",
+  "location_tag": "remote-US",
+  "company_tags": [
+   "saas"
+  ],
+  "connections": 2,
+  "first_seen": "2026-12-04T19:44:18.010969+00:00",
+  "years": 7,
+  "excerpt": "As a Senior Enterprise Sales Engineer, you’ll serve as a trusted technical advisor and strategic partner to both customers and Sales. You’ll lead complex technical evaluations, align solutions to business outcomes, and help shape deal strategy in high-impact opportunities.\n This role goes beyond delivering demos - you’ll own the evaluation experience end-to-end, influence key stakeholders, and hel\n...\nWho You Are: \n 7+ years of experience in Sales Engineering, Solutions Engineering, or a technical customer-facing role within an enterprise environment\n Skilled at influencing and adapting communication across technical, business, and executive audiences \n Advanced background in public cloud (AWS, Azure, GCP), Kubernetes, APM/tracing, security, developer experience, observability\n Strong communication skills, with the ability to explain technical concepts to a range of audiences\n A consultative, outcome - oriented approach to problem-solving and customer engagement\n Demonstrated ability to manage multiple opportunities and priorities in a fast-paced environment\n Experience mentoring peers or contributing to team enablement initiatives\n Demonstrated capability of utilizing AI tooling and scaling it \n Growth mindset of embracing change and being curious \n Willingness to travel as needed to support customer engagements\n Datadog values people from all walks of life. We understand not everyone will meet all the above qualifications on day one. That's okay. If you’re passionate about "
+ },
+ {
+  "id": "greenhouse:cribl:6274151004",
+  "company": "Cribl",
+  "title": "Sales Engineering Manager, Central (Strategic)",
+  "location": "Remote - United States | US - Illinois",
+  "url": "https://cribl.io/job-detail/?gh_jid=6274151004",
+  "posted": "2026-12-03T14:56:01+00:00",
+  "comp": "$165,000 — $195,000",
+  "location_tag": "remote-US",
+  "company_tags": [
+   "saas",
+   "linkedin-follow"
+  ],
+  "connections": 2,
+  "first_seen": "2026-12-04T19:44:18.010969+00:00",
+  "years": null,
+  "excerpt": "Join the company that’s building the telemetry infrastructure for the AI era. At Cribl, we partner with IT and Security teams at many of the world’s biggest enterprises, including half of the Fortune 100, to bridge the gap between AI ambition and infrastructure reality. As the AI Platform for Telemetry, we give customers the choice, control, and flexibility to manage and analyze telemetry for both humans and agents, so they can build what’s next.\n We’re one of the fastest‑growing private companies and a leading player in a massive, fast‑moving market. With a global workforce, we’re remote‑first and grounded in a simple idea: software is a people business. Cribl is the place where curious, collaborative people can do their best work, grow fast, and bring their full selves to the herd.\n Location: Chicago, Texas, or the Midwest \n Join the company that’s building the telemetry infrastructure for the AI era. At Cribl, we partner with IT and Security teams at many of the world’s biggest enterprises, including half of the Fortune 100, to bridge the gap between AI ambition and infrastructure reality. As the AI Platform for Telemetry, we give customers the choice, control, and flexibility to manage and analyze telemetry for both humans and agents, so they can build what’s next.\n We’re one of the fastest‑growing private companies and a leading player in a massive, fast‑moving market. With a global workforce, we’re remote‑first and grounded in a simple idea: software is a people busines"
+ },
+ {
+  "id": "greenhouse:brex:8968888002",
+  "company": "Brex",
+  "title": "Solutions Consultant, Banking",
+  "location": "Vancouver, British Columbia, Canada | New York, NY | San Francisco, CA | Seattle, WA | Vancouver | San Francisco, California, United States | New York, NY | San Francisco, CA | Seattle, WA | Vancouver",
+  "url": "https://www.brex.com/careers/8968888002?gh_jid=8968888002",
+  "posted": "2026-12-02T16:20:48+00:00",
+  "comp": "$137,600 to $172,000",
+  "location_tag": "relocation-NYC/SF",
+  "company_tags": [
+   "fintech",
+   "linkedin-follow"
+  ],
+  "connections": 0,
+  "first_seen": "2026-12-04T19:44:18.010969+00:00",
+  "years": null,
+  "excerpt": "Why join us \n Brex is the intelligent finance platform that enables companies to spend smarter and move faster in more than 200 markets. By combining global corporate cards and banking with intuitive spend management, bill pay, and travel software, Brex enables founders and finance teams to accelerate operations, gain real-time visibility, and control spend effortlessly. Brex’s AI-native automatio\n...\nWhat we're looking for \n Experience in Solutions Consulting, Sales Engineering, consulta"
  }
 ]
