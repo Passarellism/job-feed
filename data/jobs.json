@@ -1,23 +1,5 @@
 [
  {
-  "id": "ashby:ramp:220e674a-fc70-439f-bacf-687553ca59c9",
-  "company": "Ramp",
-  "title": "Solutions Consultant | Commercial",
-  "location": "Remote (US) | Remote (Canada) | San Francisco, CA | New York, NY (HQ) | Toronto, ON | Miami, FL | United States",
-  "remote": true,
-  "url": "https://jobs.ashbyhq.com/ramp/220e674a-fc70-439f-bacf-687553ca59c9",
-  "posted": "2026-11-25T20:23:25.735000+00:00",
-  "comp": "$119K – $189K • Offers Equity • Multiple Ranges",
-  "ats": "ashby",
-  "location_tag": "remote-US",
-  "company_tags": [
-   "fintech",
-   "linkedin-follow"
-  ],
-  "connections": 6,
-  "first_seen": "2026-11-25T20:29:28.190999+00:00"
- },
- {
   "id": "greenhouse:brex:8968805002",
   "company": "Brex",
   "title": "Solutions Consultant, Banking",
@@ -207,23 +189,6 @@
   ],
   "connections": 0,
   "first_seen": "2026-12-02T09:04:39.948638+00:00"
- },
- {
-  "id": "ashby:attio:ecb92574-646c-4cf3-8156-f2899c540eca",
-  "company": "Attio",
-  "title": "Sales Development Representative",
-  "location": "San Francisco | San Francisco, California, US",
-  "remote": true,
-  "url": "https://jobs.ashbyhq.com/attio/ecb92574-646c-4cf3-8156-f2899c540eca",
-  "posted": "2026-11-26T00:53:34.562000+00:00",
-  "comp": "$80K – $100K • Offers Equity",
-  "ats": "ashby",
-  "location_tag": "remote-US",
-  "company_tags": [
-   "saas"
-  ],
-  "connections": 0,
-  "first_seen": "2026-11-26T20:12:20.435719+00:00"
  },
  {
   "id": "ashby:planhat:5005200d-5070-478f-871b-52bda7fbb246",
