@@ -75,6 +75,14 @@
   "source": "Feed",
   "url": "https://jobs.ashbyhq.com/attio/ecb92574-646c-4cf3-8156-f2899c540eca"
  },
+ "ashby:baseten:114188ad-ce2b-4cbf-afd1-c1ce118dd6b9": {
+  "company": "Baseten",
+  "first_seen": "2026-12-08T12:45:01.517102+00:00",
+  "outcome": "Excluded (FDE/PM/people-ops title, not target track)",
+  "role": "Engineering Manager, Forward Deployed Engineering (LLM)",
+  "source": "Feed",
+  "url": "https://jobs.ashbyhq.com/baseten/114188ad-ce2b-4cbf-afd1-c1ce118dd6b9"
+ },
  "ashby:baseten:fdbbf773-0857-4771-8b90-f3dfa1d8683f": {
   "alias": "ab:baseten:fdbbf773-0857-4771-8b90-f3dfa1d8683f",
   "company": "Baseten",
@@ -318,6 +326,21 @@
   "source": "Feed",
   "url": "https://jobs.ashbyhq.com/harvey/16a93c5c-2e85-4d5d-9bad-3800a5d0fbcf"
  },
+ "ashby:harvey:6d88ace0-9b20-4bb5-9f46-c825f367572e": {
+  "company": "Harvey",
+  "first_seen": "2026-12-08T12:45:01.517102+00:00",
+  "outcome": "Low fit (3, Chicago location, big law/consulting background)",
+  "role": "Customer Success Manager, Enterprise",
+  "source": "Feed"
+ },
+ "ashby:harvey:6ede5e0d-4aef-42bc-b087-7b93b5aeb8c2": {
+  "company": "Harvey",
+  "first_seen": "2026-12-08T12:45:01.517102+00:00",
+  "outcome": "Excluded (FDE/PM/people-ops title, not target track)",
+  "role": "People Business Partner, Customer Success",
+  "source": "Feed",
+  "url": "https://jobs.ashbyhq.com/harvey/6ede5e0d-4aef-42bc-b087-7b93b5aeb8c2"
+ },
  "ashby:harvey:cb89e7ec-6643-4cfa-b4d6-ce34b345f46a": {
   "company": "Harvey",
   "first_seen": "2026-11-15T12:00:00+00:00",
@@ -427,6 +450,13 @@
   "source": "Feed",
   "url": "https://jobs.ashbyhq.com/miter/444921ab-1a8a-4482-b92d-f59596882713"
  },
+ "ashby:miter:878e1893-0492-4d73-82b7-9d7372abdc55": {
+  "company": "Miter",
+  "first_seen": "2026-12-08T12:45:01.517102+00:00",
+  "outcome": "Low fit (4, Senior, NYC/SF relocation, RevOps automation depth)",
+  "role": "Senior GTM Engineer",
+  "source": "Feed"
+ },
  "ashby:modal:44b57790-528e-4f97-8613-03564316be8a": {
   "company": "Modal",
   "first_seen": "2026-11-26T12:44:58.155417+00:00",
@@ -434,6 +464,22 @@
   "role": "Customer Engineer",
   "source": "Feed",
   "url": "https://jobs.ashbyhq.com/modal/44b57790-528e-4f97-8613-03564316be8a"
+ },
+ "ashby:modal:b803aa07-a634-4424-b131-0fc27ff29db5": {
+  "company": "Modal",
+  "first_seen": "2026-12-08T12:45:01.517102+00:00",
+  "outcome": "Shown (fit 6, <24h, relocation NYC/SF, $100-130K, 1-2 yrs, AI infra gap)",
+  "role": "Business Development Representative",
+  "source": "Feed",
+  "url": "https://jobs.ashbyhq.com/modal/b803aa07-a634-4424-b131-0fc27ff29db5"
+ },
+ "ashby:notion:1c58623e-73f8-43c7-a342-1475c2eab7af": {
+  "company": "Notion",
+  "first_seen": "2026-12-08T12:45:01.517102+00:00",
+  "outcome": "Excluded (FDE/PM/people-ops title, not target track)",
+  "role": "Program Manager, Digital and Scaled Outcomes (Customer Success)",
+  "source": "Feed",
+  "url": "https://jobs.ashbyhq.com/notion/1c58623e-73f8-43c7-a342-1475c2eab7af"
  },
  "ashby:notion:81706c75-51b2-462b-ac20-910e9c322d44": {
   "company": "Notion",
@@ -469,6 +515,13 @@
   "first_seen": "2026-11-23T12:46:06.615970+00:00",
   "outcome": "Excluded (not a target title)",
   "role": "Systems Integration Manager | Consumer Devices",
+  "source": "Feed"
+ },
+ "ashby:openai:832094fd-4d89-4fe4-bc18-9ba88d347a18": {
+  "company": "OpenAI",
+  "first_seen": "2026-12-08T12:45:01.517102+00:00",
+  "outcome": "Excluded (FDE never)",
+  "role": "Forward Deployed Engineer (FDE), Legal-SF",
   "source": "Feed"
  },
  "ashby:openai:eb3b695e-6c60-4875-b8bc-8f4d5d8a9bbb": {
@@ -722,6 +775,13 @@
   "role": "Customer Success Manager, Strategic",
   "source": "Chat"
  },
+ "ashby:rula:e00921e0-a0e0-425d-8987-1211fba11397": {
+  "company": "Rula",
+  "first_seen": "2026-12-08T12:45:01.517102+00:00",
+  "outcome": "Excluded (FDE never)",
+  "role": "Senior Forward Deployed Engineer, Applied AI",
+  "source": "Feed"
+ },
  "ashby:secureframe:e9a31be3-be71-4490-b77e-bdecafe9ca49": {
   "company": "Secureframe",
   "first_seen": "2026-11-19T12:45:31.934596+00:00",
@@ -792,6 +852,13 @@
   "role": "Associate Solution Consultant",
   "source": "Company board",
   "url": "https://jobs.ashbyhq.com/socure/f2330d9e-1c1d-493e-adb7-e7602efc789f"
+ },
+ "ashby:sondermind:816624fa-a626-4881-8bbc-16909d43cbf3": {
+  "company": "SonderMind",
+  "first_seen": "2026-12-08T12:45:01.517102+00:00",
+  "outcome": "Excluded (must reside in Texas)",
+  "role": "Provider Partnership Manager - Texas",
+  "source": "Feed"
  },
  "ashby:stratusgrid:064b1a18-6b90-40be-aac9-73ac1f2bb2b3": {
   "alias": "ab:stratusgrid:064b1a18-6b90-40be-aac9-73ac1f2bb2b3",
@@ -2269,6 +2336,14 @@
   "source": "Built In",
   "url": "https://www.builtincolorado.com/job/sales-development-representative-united-states-remote/12764124"
  },
+ "builtin:12781978": {
+  "company": "Boulevard",
+  "first_seen": "2026-12-08T12:45:01.517102+00:00",
+  "outcome": "Shown (fit 6, same as greenhouse:boulevard:4733598006)",
+  "role": "Customer Success Manager",
+  "source": "Built In",
+  "url": "https://job-boards.greenhouse.io/boulevard/jobs/4733598006"
+ },
  "builtin:12793746": {
   "company": "Diebold Nixdorf",
   "first_seen": "2026-12-04T12:45:41.685334+00:00",
@@ -2333,6 +2408,14 @@
   "source": "Built In",
   "url": "https://www.builtincolorado.com/job/customer-success-manager-2-mid-market/12832556"
  },
+ "builtin:12902402": {
+  "company": "Intel 471",
+  "first_seen": "2026-12-08T12:45:01.517102+00:00",
+  "outcome": "Worth a look (5, 3-5 yrs, cyber threat intel, no pay listed, Built In apply)",
+  "role": "Customer Success Manager (US, Remote)",
+  "source": "Built In",
+  "url": "https://www.builtincolorado.com/job/customer-success-manager-us-remote/12902402"
+ },
  "builtin:12912984": {
   "company": "TrialKit",
   "first_seen": "2026-12-07T12:45:47.026492+00:00",
@@ -2357,6 +2440,14 @@
   "source": "Built In",
   "url": "https://www.builtincolorado.com/job/customer-success-manager-healthcare/12918928"
  },
+ "builtin:12937256": {
+  "company": "Milestone Systems",
+  "first_seen": "2026-12-08T12:45:01.517102+00:00",
+  "outcome": "Low fit (4, IT certs + physical security required, Seattle preferred, 25% travel)",
+  "role": "Solutions Engineer - West",
+  "source": "Built In",
+  "url": "https://www.builtincolorado.com/job/solutions-engineer-west/12937256"
+ },
  "builtin:9739501": {
   "company": "ArboStar",
   "first_seen": "2026-11-15T12:00:00+00:00",
@@ -2380,6 +2471,14 @@
   "source": "Google careers",
   "url": "https://www.google.com/about/careers/applications/jobs/results/80691079921181382",
   "url_note": "unverified - aggregator/board link, confirm on employer site"
+ },
+ "greenhouse:acuitymd:6281420004": {
+  "company": "AcuityMD",
+  "first_seen": "2026-12-08T12:45:01.517102+00:00",
+  "outcome": "Excluded (FDE/PM/people-ops title, not target track)",
+  "role": "Product Manager, Forward Deployed Engineering (FDE)",
+  "source": "Feed",
+  "url": "https://job-boards.greenhouse.io/acuitymd/jobs/6281420004"
  },
  "greenhouse:affirm:8219412003": {
   "company": "Affirm",
@@ -2467,6 +2566,14 @@
   "source": "Company board",
   "url": "https://job-boards.greenhouse.io/boulevard/jobs/4726990006"
  },
+ "greenhouse:boulevard:4733598006": {
+  "company": "Boulevard",
+  "first_seen": "2026-12-08T12:45:01.517102+00:00",
+  "outcome": "Shown (fit 6, remote US, $92K, 3+ yrs MM book, salon/self-care domain gap)",
+  "role": "Customer Success Manager",
+  "source": "Feed",
+  "url": "https://job-boards.greenhouse.io/boulevard/jobs/4733598006"
+ },
  "greenhouse:brex:8950778002": {
   "company": "Brex",
   "first_seen": "2026-11-20T12:45:36.959418+00:00",
@@ -2506,6 +2613,14 @@
   "source": "Feed",
   "url": "https://www.brex.com/careers/8962401002?gh_jid=8962401002"
  },
+ "greenhouse:brex:8963128002": {
+  "company": "Brex",
+  "first_seen": "2026-12-08T12:45:01.517102+00:00",
+  "outcome": "Worth a look (5, relocation NYC/SF, 4+ yrs book of business, fintech)",
+  "role": "Mid-Market Customer Success Manager",
+  "source": "Feed",
+  "url": "https://job-boards.greenhouse.io/brex/jobs/8963128002"
+ },
  "greenhouse:brex:8968805002": {
   "company": "Brex",
   "first_seen": "2026-12-04T12:45:41.685334+00:00",
@@ -2513,6 +2628,13 @@
   "role": "Solutions Consultant, Banking",
   "source": "Feed",
   "url": "https://www.brex.com/careers/8968805002?gh_jid=8968805002"
+ },
+ "greenhouse:brex:8974944002": {
+  "company": "Brex",
+  "first_seen": "2026-12-08T12:45:01.517102+00:00",
+  "outcome": "Low fit (3, Senior, 5+ yrs)",
+  "role": "Senior Solutions Consultant",
+  "source": "Feed"
  },
  "greenhouse:chainguard:4723231006": {
   "alias": "gh:chainguard:4723231006",
@@ -2568,6 +2690,14 @@
   "role": "Enterprise BDR - South Central",
   "source": "Feed",
   "url": "https://job-boards.greenhouse.io/chainguard/jobs/4727004006"
+ },
+ "greenhouse:chainguard:4727776006": {
+  "company": "Chainguard",
+  "first_seen": "2026-12-08T12:45:01.517102+00:00",
+  "outcome": "Shown (fit 7, <24h, remote US, $100K, 6mo SDR, 1 connection; prior Chainguard BDRs passed)",
+  "role": "Enterprise Business Development Representative, West",
+  "source": "Feed",
+  "url": "https://job-boards.greenhouse.io/chainguard/jobs/4727776006"
  },
  "greenhouse:chainguard:4728389006": {
   "company": "Chainguard",
@@ -2805,6 +2935,13 @@
   "role": "Sr. Solutions Engineer",
   "source": "Feed"
  },
+ "greenhouse:databricks:8971681002": {
+  "company": "Databricks",
+  "first_seen": "2026-12-08T12:45:01.517102+00:00",
+  "outcome": "Excluded (FDE never)",
+  "role": "Senior Forward Deployed Engineer (Retail)",
+  "source": "Feed"
+ },
  "greenhouse:datadog:8346224": {
   "company": "Datadog",
   "first_seen": "2026-11-18T12:44:59.265722+00:00",
@@ -2895,6 +3032,14 @@
   "role": "Regional Manager, Sales Engineering - Key Accounts",
   "source": "Feed"
  },
+ "greenhouse:figma:6276865004": {
+  "company": "Figma",
+  "first_seen": "2026-12-08T12:45:01.517102+00:00",
+  "outcome": "Excluded (FDE/PM/people-ops title, not target track)",
+  "role": "Product Partner Manager, Emerging & Enterprise",
+  "source": "Feed",
+  "url": "https://boards.greenhouse.io/figma/jobs/6276865004?gh_jid=6276865004"
+ },
  "greenhouse:fivetran:8220686003": {
   "company": "Fivetran",
   "first_seen": "2026-12-02T12:45:44.526649+00:00",
@@ -2902,6 +3047,13 @@
   "role": "Customer Success Manager (Denver)",
   "source": "Feed",
   "url": "https://www.fivetran.com/careers/job?gh_jid=8220686003"
+ },
+ "greenhouse:fleetio:5266895007": {
+  "company": "Fleetio",
+  "first_seen": "2026-12-08T12:45:01.517102+00:00",
+  "outcome": "Low fit (4, inbound, $48-80K on Built In, prior Fleetio SDR pay rule)",
+  "role": "Inbound Sales Development Representative",
+  "source": "Feed"
  },
  "greenhouse:fleetio:5308609007": {
   "company": "Fleetio",
@@ -3003,6 +3155,45 @@
   "source": "Feed",
   "url": "https://job-boards.greenhouse.io/gleanwork/jobs/4759908005"
  },
+ "greenhouse:gleanwork:4760878005": {
+  "company": "Glean",
+  "first_seen": "2026-12-08T12:45:01.517102+00:00",
+  "outcome": "Excluded (FDE/PM/people-ops title, not target track)",
+  "role": "Forward Deployed Product Manager, Life Sciences",
+  "source": "Feed",
+  "url": "https://job-boards.greenhouse.io/gleanwork/jobs/4760878005"
+ },
+ "greenhouse:gleanwork:4760897005": {
+  "company": "Glean",
+  "first_seen": "2026-12-08T12:45:01.517102+00:00",
+  "outcome": "Excluded (FDE/PM/people-ops title, not target track)",
+  "role": "Forward Deployed Product Manager, Financial Services",
+  "source": "Feed",
+  "url": "https://job-boards.greenhouse.io/gleanwork/jobs/4760897005"
+ },
+ "greenhouse:gleanwork:4760899005": {
+  "company": "Glean",
+  "first_seen": "2026-12-08T12:45:01.517102+00:00",
+  "outcome": "Excluded (FDE/PM/people-ops title, not target track)",
+  "role": "Forward Deployed Product Manager, Consumer & Retail",
+  "source": "Feed",
+  "url": "https://job-boards.greenhouse.io/gleanwork/jobs/4760899005"
+ },
+ "greenhouse:gleanwork:4761010005": {
+  "company": "Glean",
+  "first_seen": "2026-12-08T12:45:01.517102+00:00",
+  "outcome": "Excluded (FDE/PM/people-ops title, not target track)",
+  "role": "Forward Deployed Product Manager, Manufacturing",
+  "source": "Feed",
+  "url": "https://job-boards.greenhouse.io/gleanwork/jobs/4761010005"
+ },
+ "greenhouse:gleanwork:4761392005": {
+  "company": "Glean",
+  "first_seen": "2026-12-08T12:45:01.517102+00:00",
+  "outcome": "Low fit (4, strategic/senior SE, $230-300K)",
+  "role": "Strategic Solutions Engineer, East",
+  "source": "Feed"
+ },
  "greenhouse:grafanalabs:6239639004": {
   "company": "Grafana Labs",
   "first_seen": "2026-11-16T12:00:00+00:00",
@@ -3010,6 +3201,13 @@
   "role": "Senior Solutions Engineer, Growth",
   "source": "Company board",
   "url": "https://job-boards.greenhouse.io/grafanalabs/jobs/6239639004"
+ },
+ "greenhouse:grafanalabs:6239641004": {
+  "company": "Grafana Labs",
+  "first_seen": "2026-12-08T12:45:01.517102+00:00",
+  "outcome": "Low fit (3, Senior, 5+ yrs)",
+  "role": "Senior Solutions Engineer, Acquisition",
+  "source": "Feed"
  },
  "greenhouse:grafanalabs:6265447004": {
   "company": "Grafana Labs",
@@ -3157,6 +3355,13 @@
   "source": "Company board",
   "url": "https://job-boards.greenhouse.io/pingidentity/jobs/8912619002"
  },
+ "greenhouse:pingidentity:8920334002": {
+  "company": "Ping Identity",
+  "first_seen": "2026-12-08T12:45:01.517102+00:00",
+  "outcome": "Excluded (TAM rule + Senior, 7 yrs)",
+  "role": "Senior Technical Account Manager",
+  "source": "Feed"
+ },
  "greenhouse:pingidentity:8937011002": {
   "company": "Ping Identity",
   "first_seen": "2026-11-16T12:00:00+00:00",
@@ -3253,6 +3458,14 @@
   "outcome": "Excluded (location: San Mateo)",
   "role": "GTM Engineer",
   "source": "Company board"
+ },
+ "greenhouse:starburst:5502090008": {
+  "company": "Starburst",
+  "first_seen": "2026-12-08T12:45:01.517102+00:00",
+  "outcome": "Worth a look (5, $119-146K remote, data/Trino technical depth unverified)",
+  "role": "Onboarding Engineer",
+  "source": "Feed",
+  "url": "https://job-boards.greenhouse.io/starburst/jobs/5502090008"
  },
  "greenhouse:stripe:7917880": {
   "company": "Stripe",
@@ -3983,6 +4196,13 @@
   "first_seen": "2026-12-01T12:45:32.161331+00:00",
   "outcome": "Excluded (learned: no TAM)",
   "role": "Technical Account Manager (TAM)",
+  "source": "Feed"
+ },
+ "rippling:rippling:5d9d5873-24ed-4267-92ab-1557b9c279fd": {
+  "company": "Rippling",
+  "first_seen": "2026-12-08T12:45:01.517102+00:00",
+  "outcome": "Excluded (program manager, not target track)",
+  "role": "Program Manager, CX Enablement Onboarding",
   "source": "Feed"
  },
  "talentway:hypori-csm-federal-accounts": {
