@@ -318,6 +318,13 @@
   "source": "Feed",
   "url": "https://jobs.ashbyhq.com/fullstory/97ef26eb-9576-4017-9e10-2a2f459a0cf8"
  },
+ "ashby:gainsight:c36f7d67-51a3-470d-8d3b-8a5f41855846": {
+  "company": "Gainsight",
+  "first_seen": "2026-12-09T12:44:57.024855+00:00",
+  "outcome": "Excluded (product role)",
+  "role": "Product Manager, AI Scaled CS",
+  "source": "Feed"
+ },
  "ashby:harvey:16a93c5c-2e85-4d5d-9bad-3800a5d0fbcf": {
   "company": "Harvey",
   "first_seen": "2026-11-23T12:46:06.615970+00:00",
@@ -568,6 +575,14 @@
   "role": "Technical Account Manager",
   "source": "Feed",
   "url": "https://jobs.ashbyhq.com/Payscale/65557c2b-9a94-4ae7-a636-eaa68ed71b04"
+ },
+ "ashby:perplexity:c26fe76f-68a5-411e-85a2-5c5e8203abf4": {
+  "company": "Perplexity",
+  "first_seen": "2026-12-09T12:44:57.024855+00:00",
+  "outcome": "Low fit (4, 4-7+ yrs channel/partner mgmt)",
+  "role": "Partnerships Manager",
+  "source": "Feed",
+  "url": "https://jobs.ashbyhq.com/Perplexity/c26fe76f-68a5-411e-85a2-5c5e8203abf4"
  },
  "ashby:perplexity:e916f0c8-5a31-4bb6-b4e3-7c4a64b95fda": {
   "company": "Perplexity",
@@ -1062,6 +1077,13 @@
   "first_seen": "2026-11-15T12:00:00+00:00",
   "outcome": "Excluded (reposted, 24 days old)",
   "role": "Sales Development Representative",
+  "source": "Built In"
+ },
+ "builtin:11389387": {
+  "company": "Workyard",
+  "first_seen": "2026-12-09T12:44:57.024855+00:00",
+  "outcome": "Excluded (reposted, date unclear, unverified)",
+  "role": "Scaled Customer Success Manager",
   "source": "Built In"
  },
  "builtin:11432109": {
@@ -2085,7 +2107,7 @@
  "builtin:12572357": {
   "company": "NRC Health",
   "first_seen": "2026-11-30T12:45:41.708953+00:00",
-  "outcome": "Shown (fit 6, healthcare, $70-120K, 30% travel, Built In apply)",
+  "outcome": "Expired (no action)",
   "role": "Customer Success Manager",
   "source": "Built In",
   "url": "https://www.builtincolorado.com/job/customer-success-manager/12572357"
@@ -2101,7 +2123,7 @@
  "builtin:12593389": {
   "company": "Laravel",
   "first_seen": "2026-11-30T12:45:41.708953+00:00",
-  "outcome": "Shown (fit 6, entry level, no pay listed, travel, Built In apply)",
+  "outcome": "Expired (no action)",
   "role": "Solutions Engineer",
   "source": "Built In",
   "url": "https://www.builtincolorado.com/job/solutions-engineer/12593389"
@@ -2117,7 +2139,7 @@
  "builtin:12601406": {
   "company": "Florence Health",
   "first_seen": "2026-11-30T12:45:41.708953+00:00",
-  "outcome": "Shown (fit 7, <24h, healthtech, entry level, no pay listed, Built In apply)",
+  "outcome": "Expired (no action)",
   "role": "Sales Development Representative (SDR) Healthcare VBC",
   "source": "Built In",
   "url": "https://www.builtincolorado.com/job/sales-development-representative-sdr-healthcare-vbc/12601406"
@@ -2408,6 +2430,14 @@
   "source": "Built In",
   "url": "https://www.builtincolorado.com/job/customer-success-manager-2-mid-market/12832556"
  },
+ "builtin:12886202": {
+  "company": "Interra Health",
+  "first_seen": "2026-12-09T12:44:57.024855+00:00",
+  "outcome": "Shown (fit 6, 5d, healthcare, 4+ yrs gap, ~200 staff, $100-135K, Built In apply)",
+  "role": "Solutions Engineer",
+  "source": "Built In",
+  "url": "https://builtin.com/job/sales-engineer-ii/12886202"
+ },
  "builtin:12902402": {
   "company": "Intel 471",
   "first_seen": "2026-12-08T12:45:01.517102+00:00",
@@ -2448,12 +2478,65 @@
   "source": "Built In",
   "url": "https://www.builtincolorado.com/job/solutions-engineer-west/12937256"
  },
+ "builtin:12967995": {
+  "company": "Mainspring Energy",
+  "first_seen": "2026-12-09T12:44:57.024855+00:00",
+  "outcome": "Shown (fit 6, <24h, remote US, $88-103K, 2+ yrs, energy gap, Built In apply)",
+  "role": "Sales Development Representative",
+  "source": "Built In",
+  "url": "https://www.builtincolorado.com/job/sales-development-representative/12967995"
+ },
+ "builtin:13039065": {
+  "company": "Nsight Health",
+  "first_seen": "2026-12-09T12:44:57.024855+00:00",
+  "outcome": "Shown (fit 6, <24h, healthtech, 3+ yrs, clinical literacy gap, $100-130K, Built In apply)",
+  "role": "Customer Success Manager",
+  "source": "Built In",
+  "url": "https://www.builtincolorado.com/job/customer-success-manager/13039065"
+ },
+ "builtin:13051307": {
+  "company": "RLDatix",
+  "first_seen": "2026-12-09T12:44:57.024855+00:00",
+  "outcome": "Low fit (4, large co, no pay, unverified)",
+  "role": "Customer Success Manager (Healthcare SaaS)",
+  "source": "Built In"
+ },
+ "builtin:13052260": {
+  "company": "Bask Health",
+  "first_seen": "2026-12-09T12:44:57.024855+00:00",
+  "outcome": "Shown (fit 7, <24h, 24 staff, 2+ yrs, REST/webhooks, no pay listed, ET hours, Built In apply)",
+  "role": "Solutions Engineer, Merchant Platform",
+  "source": "Built In",
+  "url": "https://builtin.com/job/solutions-engineer-merchant-platform/13052260"
+ },
+ "builtin:13052261": {
+  "company": "Bask Health",
+  "first_seen": "2026-12-09T12:44:57.024855+00:00",
+  "outcome": "Excluded (Senior SE stretch, sibling of 13052260)",
+  "role": "Senior Solutions Engineer, Merchant Platform",
+  "source": "Built In",
+  "url": "https://builtin.com/job/senior-solutions-engineer-merchant-platform/13052261"
+ },
+ "builtin:13057060": {
+  "company": "Workyard",
+  "first_seen": "2026-12-09T12:44:57.024855+00:00",
+  "outcome": "Low fit (3, $70-80K top, unverified)",
+  "role": "Software Implementation Specialist",
+  "source": "Built In"
+ },
  "builtin:9739501": {
   "company": "ArboStar",
   "first_seen": "2026-11-15T12:00:00+00:00",
   "outcome": "Excluded (posted 8 days ago)",
   "role": "Implementation Manager",
   "source": "Built In Colorado"
+ },
+ "builtin:9986183": {
+  "company": "Juniper Square",
+  "first_seen": "2026-12-09T12:44:57.024855+00:00",
+  "outcome": "Excluded (reposted, date unclear, unverified)",
+  "role": "Client Success Manager III, Mid-Market",
+  "source": "Built In"
  },
  "fivetran:8220686003": {
   "company": "Fivetran",
@@ -2613,6 +2696,14 @@
   "source": "Feed",
   "url": "https://www.brex.com/careers/8962401002?gh_jid=8962401002"
  },
+ "greenhouse:brex:8963126002": {
+  "company": "Brex",
+  "first_seen": "2026-12-09T12:44:57.024855+00:00",
+  "outcome": "Low fit (5, 4+ yrs book of business, duplicate of 8963128002 worth a look)",
+  "role": "Mid-Market Customer Success Manager",
+  "source": "Feed",
+  "url": "https://www.brex.com/careers/8963126002"
+ },
  "greenhouse:brex:8963128002": {
   "company": "Brex",
   "first_seen": "2026-12-08T12:45:01.517102+00:00",
@@ -2628,6 +2719,14 @@
   "role": "Solutions Consultant, Banking",
   "source": "Feed",
   "url": "https://www.brex.com/careers/8968805002?gh_jid=8968805002"
+ },
+ "greenhouse:brex:8974935002": {
+  "company": "Brex",
+  "first_seen": "2026-12-09T12:44:57.024855+00:00",
+  "outcome": "Low fit (4, Senior, 5 yrs, NYC/SF relocation)",
+  "role": "Senior Solutions Consultant",
+  "source": "Feed",
+  "url": "https://www.brex.com/careers/8974935002"
  },
  "greenhouse:brex:8974944002": {
   "company": "Brex",
@@ -2935,6 +3034,13 @@
   "role": "Sr. Solutions Engineer",
   "source": "Feed"
  },
+ "greenhouse:databricks:8931449002": {
+  "company": "Databricks",
+  "first_seen": "2026-12-09T12:44:57.024855+00:00",
+  "outcome": "Excluded (learned: no FDE; location unclear)",
+  "role": "AI FDE Public Sector",
+  "source": "Feed"
+ },
  "greenhouse:databricks:8971681002": {
   "company": "Databricks",
   "first_seen": "2026-12-08T12:45:01.517102+00:00",
@@ -3018,6 +3124,13 @@
   "role": "Senior Sales Engineer - SoCal",
   "source": "Feed"
  },
+ "greenhouse:datadog:8438308": {
+  "company": "Datadog",
+  "first_seen": "2026-12-09T12:44:57.024855+00:00",
+  "outcome": "Excluded (Senior, 10 yrs)",
+  "role": "Senior Partner Manager - Channels (PubSec Resellers)",
+  "source": "Feed"
+ },
  "greenhouse:datadog:8443242": {
   "company": "Datadog",
   "first_seen": "2026-12-07T12:45:47.026492+00:00",
@@ -3030,6 +3143,13 @@
   "first_seen": "2026-12-07T12:45:47.026492+00:00",
   "outcome": "Excluded (manager title)",
   "role": "Regional Manager, Sales Engineering - Key Accounts",
+  "source": "Feed"
+ },
+ "greenhouse:datadog:8443291": {
+  "company": "Datadog",
+  "first_seen": "2026-12-09T12:44:57.024855+00:00",
+  "outcome": "Excluded (Senior, 10 yrs)",
+  "role": "Senior Partner Manager - Channels (PubSec Distribution)",
   "source": "Feed"
  },
  "greenhouse:figma:6276865004": {
@@ -3092,6 +3212,13 @@
   "outcome": "Excluded (fit 6, size exception needs 7)",
   "role": "Business Development Representative, SLED - West",
   "source": "Company board"
+ },
+ "greenhouse:gitlab:8968436002": {
+  "company": "GitLab",
+  "first_seen": "2026-12-09T12:44:57.024855+00:00",
+  "outcome": "Excluded (MEA region)",
+  "role": "Customer Success Engineer, MEA",
+  "source": "Feed"
  },
  "greenhouse:givecampus:4462656009": {
   "alias": "gh:givecampus:4462656009",
@@ -3239,6 +3366,13 @@
   "source": "Feed",
   "url": "https://job-boards.greenhouse.io/gusto/jobs/8396208"
  },
+ "greenhouse:healthie:4479205009": {
+  "company": "Healthie",
+  "first_seen": "2026-12-09T12:44:57.024855+00:00",
+  "outcome": "Excluded (learned: no TAM roles)",
+  "role": "Technical Account Manager",
+  "source": "Feed"
+ },
  "greenhouse:honeycomb:5492289008": {
   "company": "Honeycomb",
   "first_seen": "2026-12-01T12:45:32.161331+00:00",
@@ -3315,6 +3449,14 @@
   "outcome": "Excluded (fit 6, size exception needs 7)",
   "role": "Account Manager - Renewals (West)",
   "source": "Company board"
+ },
+ "greenhouse:newrelic:5499837008": {
+  "company": "New Relic",
+  "first_seen": "2026-12-09T12:44:57.024855+00:00",
+  "outcome": "Low fit (5, size exception needs 7+, NYC/SF relocation, 2 yrs)",
+  "role": "Technical Success Manager I - Onboarding",
+  "source": "Feed",
+  "url": "https://job-boards.greenhouse.io/newrelic/jobs/5499837008"
  },
  "greenhouse:okta:8430603": {
   "company": "Okta",
@@ -3529,6 +3671,14 @@
   "source": "Feed",
   "url": "https://job-boards.greenhouse.io/swoogo/jobs/4760289005"
  },
+ "greenhouse:swordhealth:4530312009": {
+  "company": "Sword Health",
+  "first_seen": "2026-12-09T12:44:57.024855+00:00",
+  "outcome": "Worth a look (5, healthtech, Senior stretch, 3+ yrs enterprise 30K+ employee accounts gap, $122-192K, remote US)",
+  "role": "Senior Customer Success Manager",
+  "source": "Feed",
+  "url": "https://job-boards.greenhouse.io/swordhealth/jobs/4530312009"
+ },
  "greenhouse:talkspace:6280708004": {
   "company": "Talkspace",
   "first_seen": "2026-12-07T12:45:47.026492+00:00",
@@ -3544,6 +3694,13 @@
   "outcome": "Excluded (pay below $75K floor)",
   "role": "Implementation Specialist; SDR (Denver)",
   "source": "Web search"
+ },
+ "greenhouse:tebra:4759321005": {
+  "company": "Tebra",
+  "first_seen": "2026-12-09T12:44:57.024855+00:00",
+  "outcome": "Excluded (learned: no FDE; Senior)",
+  "role": "AI Senior Forward Deployed Engineer",
+  "source": "Feed"
  },
  "greenhouse:tines:6276371004": {
   "company": "Tines",
@@ -3720,7 +3877,7 @@
  "li:4421842942": {
   "company": "GC AI",
   "first_seen": "2026-11-30T12:45:41.708953+00:00",
-  "outcome": "Worth a look (5, 3-7 yrs, $128-150K, remote US, date unclear)",
+  "outcome": "Expired (no action)",
   "role": "Customer Success Manager, Enterprise & Onboarding",
   "source": "LinkedIn",
   "url": "https://www.linkedin.com/comm/jobs/view/4421842942/"
@@ -4205,11 +4362,25 @@
   "role": "Program Manager, CX Enablement Onboarding",
   "source": "Feed"
  },
+ "talentway:guardz-csm": {
+  "company": "Guardz",
+  "first_seen": "2026-12-09T12:44:57.024855+00:00",
+  "outcome": "Low fit (4, 5+ yrs MSP, location conflicting)",
+  "role": "Customer Success Manager",
+  "source": "Talentway"
+ },
  "talentway:hypori-csm-federal-accounts": {
   "company": "Hypori",
   "first_seen": "2026-11-15T12:00:00+00:00",
   "outcome": "Low fit (5)",
   "role": "Customer Success Manager, Federal Accounts",
+  "source": "Talentway"
+ },
+ "talentway:junglescout-csm": {
+  "company": "Jungle Scout",
+  "first_seen": "2026-12-09T12:44:57.024855+00:00",
+  "outcome": "Excluded (50% travel)",
+  "role": "Customer Success Manager",
   "source": "Talentway"
  },
  "talentway:procare-senior-customer-success-manager": {
