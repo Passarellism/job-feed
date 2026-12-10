@@ -1,200 +1,255 @@
 [
  {
-  "id": "greenhouse:tebra:4759321005",
-  "company": "Tebra",
-  "title": "AI Senior Forward Deployed Engineer",
-  "location": "United States - Remote | US - Remote",
-  "url": "https://job-boards.greenhouse.io/tebra/jobs/4759321005",
-  "posted": "2026-12-08T21:15:33+00:00",
-  "comp": "$179,500 — $205,000",
-  "location_tag": "remote-US",
+  "id": "ashby:harvey:e021f3ef-1be5-4d4c-b92b-030ae70f2327",
+  "company": "Harvey",
+  "title": "Customer Success Manager, Mid-Market - Asset Management",
+  "location": "New York | New York, New York, USA",
+  "url": "https://jobs.ashbyhq.com/harvey/e021f3ef-1be5-4d4c-b92b-030ae70f2327",
+  "posted": "2026-12-09T22:58:23.286000+00:00",
+  "comp": "$120K – $140K • Offers Equity • Offers Commission • OTE 80/20",
+  "location_tag": "relocation-NYC/SF",
   "company_tags": [
-   "healthtech"
+   "saas"
   ],
   "connections": 0,
-  "first_seen": "2026-12-08T22:26:05.956210+00:00",
+  "first_seen": "2026-12-10T01:32:11.671603+00:00",
   "years": null,
-  "excerpt": "Tebra only initiates contact with candidates via email from an official Tebra email address (@ tebra.com , @ patientpop.com , or @ kareo.com ) or through our applicant tracking system, Greenhouse. We will only ask you to provide sensitive personal information through our official application portal — not via social media or text message. We do not conduct interviews via instant messaging.\n About the Role\n Tebra is building a small, hands-on AI Engineering & Enablement team. As one of our first Forward Deployed Engineers, a senior role, you'll embed with teams across Customer Care, Customer Success, Finance, Sales, Marketing, and Operations to find the work that slows them down, challenge how that work gets done, and redesign it. The right answer might be an AI agent, traditional automation, a simpler process, or no process at all. With a small team, this role focuses on our internal operations, not the AI in our product. The goal is to decouple growth from headcount and build an operation that runs leaner as it gets bigger. We measure success by the financial and operational leverage we create, validated with Finance, not by the number of agents deployed.\n You'll own engagements end to end with significant autonomy over how you solve problems, from the first conversation with a function's leader to a redesigned process running in production and owned by the function. Which opportunities receive team resources is decided through Tebra's enterprise AI transformation roadmap, so"
+  "excerpt": "WHY HARVEY\nAt Harvey, we’re transforming how legal and professional services operate. By combining frontier agentic AI, an enterprise-grade platform, and deep domain expertise, we’re reshaping how critical knowledge work gets done for decades to come.\nThis is a rare chance to help build a generational company at a true inflection point. We have strong product-market fit and world-class investor support. We’re scaling fast and defining a new category in real time. The work is ambitious, the bar is high, and the opportunity for growth — personal, professional, and financial — is unmatched.\nOur team moves fast, takes ownership, and is deeply committed to the mission — operating with intensity, staying close to our customers, and pushing each other for excellence. We live by three values: Decisiveness, Simplicity, and Job's Not Finished. We act quickly on clear judgment over perfect information, we believe simplicity is what scales, and we're never satisfied with where we are. If you want to do the best work of your career alongside people who share that drive, we'd love to build with you.\nAt Harvey, the future of professional services is being written today — and we’re just getting started.\nROLE OVERVIEW\nHarvey is a secure AI platform for legal and professional services that augments productivity and automates complex workflows. Harvey uses algorithms with reasoning-adept LLMs that have been customized and developed by our expert team of lawyers, engineers and research scientist"
  },
  {
-  "id": "greenhouse:swordhealth:4530312009",
-  "company": "Sword Health",
-  "title": "Senior Customer Success Manager",
-  "location": "Remote - US",
-  "url": "https://job-boards.greenhouse.io/swordhealth/jobs/4530312009",
-  "posted": "2026-12-08T20:08:53+00:00",
-  "comp": "$122,500 — $192,500",
+  "id": "ashby:claylabs:8572cc3f-fc37-4b17-b43d-43acca180673",
+  "company": "Clay",
+  "title": "GTM Engineer (Sales Assist)",
+  "location": "New York | New York, NY, United States",
+  "url": "https://jobs.ashbyhq.com/claylabs/8572cc3f-fc37-4b17-b43d-43acca180673",
+  "posted": "2026-12-09T22:09:36.130000+00:00",
+  "comp": "$140K – $160K • Offers Equity • Offers Commission",
   "location_tag": "remote-US",
   "company_tags": [
-   "healthtech",
+   "saas",
    "linkedin-follow"
   ],
   "connections": 0,
-  "first_seen": "2026-12-08T22:26:05.956210+00:00",
-  "years": null,
-  "excerpt": "At Sword, we’re building AI to heal billions and unlock humanity’s full potential. In doing so, we’re pioneering AI Care, a fundamentally new approach to healthcare built for medical reasoning, safety, and real-time treatment, not generic technology applied after the fact. As both a clinical-centric frontier AI lab and an applied AI platform, Sword is reimagining how care is delivered at scale, removing traditional barriers like appointments, waiting rooms, and stigma so more people can access the care they need—and ultimately get back to lives lived in full.\n Since 2020, Sword has expanded across physical therapy, women’s health, cardiometabolic, and mental health, and is now moving beyond the session to a fully AI-native, 24/7 care program that brings physical activity, therapeutic exercise, psychotherapy, nutrition, and behavior change into one connected experience. More than 700,000 members across three continents have completed over 10 million AI sessions, helping 1,000+ enterprise clients avoid more than $1 billion in unnecessary healthcare costs. Backed by 42 clinical studies, 44+ patents, and more than $500 million raised from leading investors including Khosla Ventures, General Catalyst, and Founders Fund, Sword is defining a new standard for healthcare.\n AI Proficiency at Sword\n AI fluency is a core expectation at Sword. Every candidate is assessed against our three-level framework — be ready to share real examples of how AI is already part of how you work.\n Explore"
+  "first_seen": "2026-12-10T01:32:11.671603+00:00",
+  "years": 2,
+  "excerpt": "ABOUT CLAY\nAI is unleashing the biggest wave of company creation in history. Clay's mission is to be the engine those companies use to grow to their full potential.\nClay predicts the next best action for your business and then helps you take it. We started by aggregating the best data for B2B companies. Then, we built the infrastructure to run any personalized campaign on top of it, including emai\n...\nWHAT YOU'LL BRING\n - 2+ years of GTM experience ("
  },
  {
-  "id": "greenhouse:newrelic:5499837008",
-  "company": "New Relic",
-  "title": "Technical Success Manager I - Onboarding & Value Realization",
-  "location": "Atlanta, Georgia, USA; Austin, Texas, USA; Boston, Massachusetts, USA; Charlotte, North Carolina, USA; Chicago, Illinois, USA; Miami, Florida, USA; New York City, New York, USA | Michigan",
-  "url": "https://job-boards.greenhouse.io/newrelic/jobs/5499837008",
-  "posted": "2026-12-08T18:45:59+00:00",
-  "comp": "$149,000 — $186,000",
+  "id": "ashby:ashby:fe44e5a8-1b61-4330-a02d-7f7b66f5ade2",
+  "company": "Ashby",
+  "title": "Senior Strategic Implementation Specialist - Americas (EST)",
+  "location": "Remote - US | Remote - Canada | United States",
+  "url": "https://jobs.ashbyhq.com/Ashby/fe44e5a8-1b61-4330-a02d-7f7b66f5ade2",
+  "posted": "2026-12-09T21:48:03.577000+00:00",
+  "comp": "$150K – $200K • Offers Equity • Multiple Ranges",
+  "location_tag": "remote-US",
+  "company_tags": [
+   "saas",
+   "linkedin-follow"
+  ],
+  "connections": 1,
+  "first_seen": "2026-12-10T01:32:11.671603+00:00",
+  "years": 7,
+  "excerpt": "SENIOR STRATEGIC IMPLEMENTATION SPECIALIST, EAST COAST \nHi! I’m Morgan, the Manager of Strategic Implementations here at Ashby. Our customers are at the center of everything we do, and that’s especially true during implementation. We take pride in being responsive, collaborative partners who focus not just on delivery, but on doing things thoughtfully. This role plays a critical part in ensuring our new customers start off with a strong foundation and a clear path forward. I’m thrilled to be hiring our next Implementation Specialist. As part of our growing Professional Services team within Ashby’s Customer Success organization, you’ll play a key role early in the customer journey - ultimately helping to elevate the entire customer experience.\nThe Ashby team has grown rapidly over the last few years, and we're not slowing down: we added more than 2,100 new customers in the last year alone and now support over 5,000 customers, with ARR growing much faster than 100% year over year. We're expecting similarly fast growth this year, and every one of those new customers needs a thoughtful implementation to actually get value out of Ashby. We'll share more details once we meet, but you probably have a good idea as to why we're expanding this team!\nTHE ROLE:\nWe're looking for a Senior Strategic Implementation Specialist located on the east coast (EST) who excels at leading technically complex, hands on implementation projects for B2B SaaS customers. You'll own each implementation from"
+ },
+ {
+  "id": "ashby:cognition:30a67c92-b908-4e07-b0aa-4b046d66113c",
+  "company": "Cognition",
+  "title": "Solutions Engineer Lead - US",
+  "location": "San Francisco | New York City | Austin, Texas | San Francisco, California, United States",
+  "url": "https://jobs.ashbyhq.com/cognition/30a67c92-b908-4e07-b0aa-4b046d66113c",
+  "posted": "2026-12-09T19:49:33.330000+00:00",
+  "comp": "",
   "location_tag": "relocation-NYC/SF",
+  "company_tags": [
+   "linkedin-follow"
+  ],
+  "connections": 0,
+  "first_seen": "2026-12-10T01:32:11.671603+00:00",
+  "years": 3,
+  "excerpt": "WE ARE AN APPLIED AI LAB BUILDING END-TO-END SOFTWARE AGENTS.\nWe're the makers of Devin, the first AI software engineer. \nOur team is extremely talent-dense. Among our founding team, we have world-class competitive programmers, former founders, and leaders from companies at the cutting edge of AI including Scale AI, Palantir, Cursor, Waymo, Tesla, Lunchclub, Modal, Google DeepMind, and Nuro.\nBuild\n...\nREQUIREMENTS\n - 8+ years of pre-sales on complex technical platforms, including 3+ years building and leading SE teams\n - Built or scaled an SE team at a high-growth startup in the last five years, ideally at an AI-native or developer platform company\n - Owned technical wins on new logos end to end, as an IC and as a leader; you can name the deals and what your team did to win them\n - Ran pilots and proofs of concept inside customer environments and turned them into commitments\n - Led SE teams covering large US enterprises, including complex, regulated buyers such as financial services, healthcare and the public sector\n - Trained in a value-selling methodology such as Command of the Message, MEDDPICC or Force Management, and able to teach it\n - At ease with senior executives and hands-on engineers alike: you give a CIO the business answer and a staff engineer the technical one\n - Developer empathy and hands-on fluency with agentic coding tools\n - Very high learning velocity; this product and this market change every month\n - Willingness to travel regularly to customers and acros"
+ },
+ {
+  "id": "ashby:cognition:b4896944-4a0b-42d2-828f-8ac365745a8f",
+  "company": "Cognition",
+  "title": "Solutions Engineer",
+  "location": "San Francisco | New York City | Austin, Texas | San Francisco, California, United States",
+  "url": "https://jobs.ashbyhq.com/cognition/b4896944-4a0b-42d2-828f-8ac365745a8f",
+  "posted": "2026-12-09T19:49:07.111000+00:00",
+  "comp": "",
+  "location_tag": "relocation-NYC/SF",
+  "company_tags": [
+   "linkedin-follow"
+  ],
+  "connections": 0,
+  "first_seen": "2026-12-10T01:32:11.671603+00:00",
+  "years": 5,
+  "excerpt": "WE ARE AN APPLIED AI LAB BUILDING END-TO-END SOFTWARE AGENTS.\nWe're the makers of Devin, the first AI software engineer. \nOur team is extremely talent-dense. Among our founding team, we have world-class competitive programmers, former founders, and leaders from companies at the cutting edge of AI including Scale AI, Palantir, Cursor, Waymo, Tesla, Lunchclub, Modal, Google DeepMind, and Nuro.\nBuild\n...\nREQUIREMENTS\n - 5+ years of pre-sales on complex technical platforms\n - Owned technical wins on new logos end to end, and can name the deals\n - Ran pilots and proofs of concept inside customer environments and turned them into commitments\n - Sold to large US enterprises, including complex, regulated buyers such as financial services, healthcare or the public sector\n - Trained in Command of the Message, MEDDPICC, Force Management or an equivalent; builds your own demos\n - At ease with senior executives (you give the business answer, not unneeded technical depth) and credible with hands-on engineers\n - Developer empathy and hands-on fluency with agentic coding tools\n - Very high learning velocity; this product and this market change every month\n - Willingness to travel regularly to customers\nWHAT WE VALUE\n - Customer empathy: you care deeply about how engineers work and what helps them succeed\n - Ownership mindset: you take responsibility for results, not just tasks\n - Technical curiosity: you enjoy digging into unfamiliar systems and understanding how they really work\n - Grit: yo"
+ },
+ {
+  "id": "greenhouse:assetwatch:4761439005",
+  "company": "AssetWatch",
+  "title": "Business Development Representative",
+  "location": "United States",
+  "url": "https://job-boards.greenhouse.io/assetwatch/jobs/4761439005",
+  "posted": "2026-12-09T16:54:22+00:00",
+  "comp": "$100,000 - $130,000",
+  "location_tag": "US",
+  "company_tags": [
+   "connection"
+  ],
+  "connections": 1,
+  "first_seen": "2026-12-10T01:32:11.671603+00:00",
+  "years": 1,
+  "excerpt": "AssetWatch serves global manufacturers by powering manufacturing uptime through the delivery of an unparalleled condition monitoring experience, with a passion to care about the assets our customers care for every day. We are a devoted and capable team that includes world-renowned engineers and distinguished business leaders united by a common goal – To build the future of predictive maintenance. \n...\nQualifications: \n 1+ years of proven sales experience in manufacturing.\n Track record of over-achieving in deliverables.\n Strong phone presence and ability to perform high-volume outbound calls per day and account-focused. \n Experience working with Salesforce or similar CRM along with additional platforms such as: Gong, Orum, Outreach, Chili Piper, ZoomInfo, LinkedIn Sales Navigator, Outlook, Zoom, Slack and more.\n Excellent verbal and written communications skills.\n Strong listening and presentation skills.\n Ability to multi-task, prioritize, and manage time effectively.\n Team player and collaborator.\n Must bring a high level of enthusiasm, energy, and desire to be successful.\n Always represent AssetWatch in a professional and appropriate manner.\n Fluency in both French and English preferred but not required. \n AssetWatch Salary Range (US) \n$100,000 - $130,000 OTE\n #LI-REMOTE\n What We Offer: \nAssetWatch is a remote-first company that puts people at the center of everything we do. We want our team members to thrive - that’s why we offer a range of benefits and perks designed to "
+ },
+ {
+  "id": "greenhouse:figma:6284146004",
+  "company": "Figma",
+  "title": "Solutions Consultant, Strategic",
+  "location": "San Francisco, CA • New York, NY • United States | US",
+  "url": "https://boards.greenhouse.io/figma/jobs/6284146004?gh_jid=6284146004",
+  "posted": "2026-12-09T15:56:51+00:00",
+  "comp": "$168,800 — $296,000",
+  "location_tag": "relocation-NYC/SF",
+  "company_tags": [
+   "saas",
+   "linkedin-follow"
+  ],
+  "connections": 0,
+  "first_seen": "2026-12-10T01:32:11.671603+00:00",
+  "years": 10,
+  "excerpt": "Figma is growing our team of passionate creatives and builders on a mission to make design accessible to all. Figma’s platform helps teams bring ideas to life—whether you're brainstorming, creating a prototype, translating designs into code, or iterating with AI. From idea to product, Figma empowers teams to streamline workflows, move faster, and work together in real time from anywhere in the wor\n...\nyou have:\n 12+ years of professional experience, including 10+ years of sales engineering or solution consulting experience in a SaaS organization\n Excellent communication skills within a variety of audiences and a knack for delivering compelling presentations and product demonstrations\n Hands-on experience working within the enterprise SaaS ecosystem\n Ability to prioritize competing demands from customers and balance their needs against those of the business\n Front end development or developer lifecycle experience\n While it’s not required, it’s an added plus if you also have:\n Experience using or working with Figma, or other UX/UI experience\n You embody our values and can thrive in a constantly evolving and growing environment\n Demonstrated ability to adapt to new technologies and learn quickly\n At Figma, one of our values is Grow as you go. We believe in hiring smart, curious people who are excited to learn and develop their skills. If you’re excited about this role but your past experience doesn’t align perfectly with the points outlined in the job description, we encourage y"
+ },
+ {
+  "id": "greenhouse:pandadoc:8438335",
+  "company": "PandaDoc",
+  "title": "Solution Partners Manager",
+  "location": "Remote (USA)  | Remote (USA)",
+  "url": "https://job-boards.greenhouse.io/pandadoc/jobs/8438335",
+  "posted": "2026-12-09T15:09:44+00:00",
+  "comp": "",
+  "location_tag": "remote-US",
+  "company_tags": [
+   "saas"
+  ],
+  "connections": 0,
+  "first_seen": "2026-12-10T01:32:11.671603+00:00",
+  "years": 4,
+  "excerpt": "PandaDoc is looking for a Solution Partners Manager to own and grow our partner ecosystem. This is a high-impact, relationship and execution focused role sitting at the intersection of PandaDoc, our customers, and our solutions partner network. You'll serve as the quarterback - building joint partner plans, driving partners to co-sell and co-market with us, managing strategic relationships directl\n...\nWhat We're Looking For \n 4+ years in partnerships, channel sales, or a partner-facing sales role at a SaaS company\n Proven track record of managing and growing a book of partner relationships, with measurable impact on pipeline and revenue\n Strong commercial instincts: You understand how deals get done and can coach partners through complex sales cycles\n Excellent communicator and relationship builder; you're the kind of person partners want to call first\n Experience recruiting and onboarding new partners from cold outreach through signed agreement\n Comfortable operating with ambiguity and building structure where it doesn't yet exist\n Familiarity with document workflow, eSignature, or sales process automation is a plus\n Why This Role \n You'll have real ownership - a defined partner portfolio, a clear mandate to grow it, and the autonomy to build the relationships and processes that make it happen. This is not a support role; it's a strategic, quota-bearing position with direct impact on PandaDoc's partner-led growth.\nThe compensation is an OTE of $150 - 160k. \n Company Overview"
+ },
+ {
+  "id": "greenhouse:grafanalabs:6285055004",
+  "company": "Grafana Labs",
+  "title": "Sales Development Representative | NYC or Boston | Remote",
+  "location": "United States (Remote) | USA (Remote)",
+  "url": "https://job-boards.greenhouse.io/grafanalabs/jobs/6285055004",
+  "posted": "2026-12-09T13:17:51+00:00",
+  "comp": "$ 80,750 - $83,650",
+  "location_tag": "remote-US",
+  "company_tags": [
+   "saas"
+  ],
+  "connections": 0,
+  "first_seen": "2026-12-10T01:32:11.671603+00:00",
+  "years": null,
+  "excerpt": "Grafana Labs is the company behind Grafana Cloud, the fully managed observability platform trusted by more than 10,000 organizations to ensure reliability, resolve incidents faster, and optimize telemetry at scale. Built on open source and open standards and designed for interoperability across any stack, Grafana Cloud brings AI to observability and observability to AI, giving teams (and their agents) unified visibility so they can see, understand, and act on all their disparate data, wherever it lives, and move at the speed of their ambitions. Customers, including Anthropic, Bloomberg, NVIDIA, Microsoft, and Salesforce, rely on Grafana Labs. We are a 100% remote company with team members across 40+ countries, backed by leading investors including Lightspeed Venture Partners, Sequoia Capital, GIC, Coatue, J.P. Morgan, CapitalG, and Lead Edge Capital. Learn more at grafana.com and follow us on LinkedIn and X . \n We’re scaling fast and staying true to what makes us different: an open-source legacy, a global collaborative culture, and a passion for meaningful work. Our team thrives in an innovation-driven environment where transparency, autonomy, and trust fuel everything we do.\n You may not meet every requirement, and that’s okay. If this role excites you, we’d love you to raise your hand for what could be a truly career-defining opportunity.\n The Opportunity: \n As a Sales Development Representative (SDR), you will focus on three core missions. One, you will help our users and "
+ },
+ {
+  "id": "greenhouse:zscaler:5320740007",
+  "company": "Zscaler",
+  "title": "Commercial Sales Engineer - SMB",
+  "location": "Remote - USA",
+  "url": "https://job-boards.greenhouse.io/zscaler/jobs/5320740007",
+  "posted": "2026-12-09T02:51:45+00:00",
+  "comp": "$105,000 — $150,000",
+  "location_tag": "remote-US",
   "company_tags": [
    "connection"
   ],
   "connections": 2,
-  "first_seen": "2026-12-08T22:26:05.956210+00:00",
+  "first_seen": "2026-12-10T01:32:11.671603+00:00",
   "years": 2,
-  "excerpt": "At New Relic, we shape the future of intelligent observability, building technology that helps companies understand and optimize their complex systems. We are a collaborative, global team that values curiosity, mutual support, and solving hard technical challenges together. As we grow, we are looking for thoughtful problem-solvers ready to make a real impact.\n That open, forward-thinking approach extends to how we hire. We actively work with modern AI tools every day and support candidates using them to prepare for interviews. To keep our process authentic and fair, please review our Candidate AI Interview Guide to see our general guidelines, including where AI is encouraged and what practices are prohibited before you apply.\n Your opportunity\n The Technical Success Manager I (TSM I), Onboarding & Value Realization on the Solutions Consulting team is the critical bridge between the pre-sales technical win and realized customer value. Sitting directly within Technical Solution Sales, you will pick up newly acquired enterprise accounts at closed-won and lead their technical onboarding journey so that they experience demonstrable, production-level value within their first 90 days.\n You will be customer-obsessed to ensure our customers become lifelong proponents of the New Relic platform and will help achieve this by owning technical relationships, solving technical problems in real-time, and owning own your account base from a technical perspective.\n What you'll do\n Accelerate T"
+  "excerpt": "Zscaler (NASDAQ: ZS) accelerates digital transformation so customers can be more agile, efficient, resilient, and secure. The Zscaler Zero Trust Exchange platform protects thousands of customers from cyberattacks and data loss by securely connecting users, devices, and applications in any location. Distributed across 200+ public data centers globally and thousands of private sites at the edge, the\n...\nexperience\n Foundational understanding of AI/ML technologies and experience leveraging, securing, or positioning AI-driven solutions to optimize outcomes within your funct"
  },
  {
-  "id": "greenhouse:databricks:8931449002",
-  "company": "Databricks",
-  "title": "AI Engineer – Forward Deployed Engineering (AI FDE), U.S. Public Sector (Federal Focus)",
-  "location": "Maryland; Virginia; Washington, D.C. | Remote - Washington D.C.",
-  "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8931449002",
-  "posted": "2026-12-08T18:40:47+00:00",
-  "comp": "$182,000 — $250,208",
-  "location_tag": "remote-unclear",
+  "id": "ashby:socure:42c1750a-467f-410a-9138-b590677ab906",
+  "company": "Socure",
+  "title": "Senior Solution Consultant",
+  "location": "Hub - New York | Hub - San Francisco | Hub - Miami | Hub - Washington DC | Hub - Seattle | New York, New York, United States",
+  "url": "https://jobs.ashbyhq.com/socure/42c1750a-467f-410a-9138-b590677ab906",
+  "posted": "2026-12-08T23:56:48.626000+00:00",
+  "comp": "$160K – $185K • Offers Equity • Offers Commission • Multiple Ranges",
+  "location_tag": "remote-US",
   "company_tags": [
-   "linkedin-follow"
+   "fintech"
   ],
   "connections": 0,
-  "first_seen": "2026-12-08T22:26:05.956210+00:00",
-  "years": null,
-  "excerpt": "PLEASE NOTE : \n Due to federal contract requirements and client site access obligations, U.S. citizenship and eligibility for a U.S. government secret clearance are required to access classified information. The position is based in the Washington, D.C., Maryland, or Virginia metropolitan area and includes periodic on‑site work and client collaboration. Candidates with an active Secret or higher c\n...\nexperience\n Experience communicating and/or teaching technical concepts to non-technical and technical audiences alike\n Passion for collaboration, life-long learning, and driving business value through AI\n [Preferred] Experience using the Databricks Intelligence Platform and Apache Spark™ to process large-scale distributed datasets\n Willing to travel once every 4-8 weeks to see customers (as needed)\n Pay Range Transparency \n Databricks is committed to fair and equitable compensation practices. The pay range(s) for this role is listed below and represents the expected salary range for non-commissionable roles or on-target earnings for commissionable roles. Actual compensation packages are based on several factors that are unique to each candidate, including but not limited to job-related skills, depth of experience, relevant certifications and training, and specific work location. Based on the factors above, Databricks anticipates utilizing the full width of the range. The total compensation package for this position may also include eligibility for annual performance bonus, equi"
+  "first_seen": "2026-12-10T01:32:11.671603+00:00",
+  "years": 5,
+  "excerpt": "WHY SOCURE?\nSocure is building the identity trust infrastructure for the digital economy — verifying 100% of good identities in real time and stopping fraud before it starts. The mission is big, the problems are complex, and the impact is felt by businesses, governments, and millions of people every day.\nWe hire people who want that level of responsibility. People who move fast, think critically, \n...\nREQUIREMENTS\n - 8+ years of professional experience, including 5+ years in a client-facing technical role such as solution consulting, sales engineering, professional services, or technical consulting in enterprise software, SaaS, or data products.\n - Experience supporting customers in digital businesses. Familiarity with identity verification, KYC/KYB, digital onboarding, fraud prevention, risk management, or related domains is a plus, in any industry.\n - Proven ability to lead complex customer engagements, including discovery, solution design, demonstrations, and POC planning and delivery.\n - Strong technical aptitude, with the ability to discuss SaaS and data architectures, REST APIs, integration patterns, analytics, decisioning, and machine-learning or data-science concepts.\n - Ability to interpret"
  },
  {
-  "id": "greenhouse:healthie:4479205009",
-  "company": "Healthie",
-  "title": "Technical Account Manager",
-  "location": "NYC",
-  "url": "https://job-boards.greenhouse.io/healthie/jobs/4479205009",
-  "posted": "2026-12-08T18:10:39+00:00",
-  "comp": "$140,000 - $175,000",
-  "location_tag": "relocation-NYC/SF",
+  "id": "ashby:ramp:a28ae194-7b53-40b6-be8d-bd2c63859465",
+  "company": "Ramp",
+  "title": "Solutions Consultant, Stack",
+  "location": "New York, NY (HQ) | San Francisco, CA | New York City, NY, USA",
+  "url": "https://jobs.ashbyhq.com/ramp/a28ae194-7b53-40b6-be8d-bd2c63859465",
+  "posted": "2026-12-08T23:04:11.677000+00:00",
+  "comp": "$161K – $246K • Offers Equity • Multiple Ranges",
+  "location_tag": "remote-US",
   "company_tags": [
-   "healthtech"
-  ],
-  "connections": 0,
-  "first_seen": "2026-12-08T22:26:05.956210+00:00",
-  "years": null,
-  "excerpt": "Our Mission\n Healthie is an AI-Native, ONC Certified EHR for modern outpatient healthcare. \n Healthie is proud to power clinically excellent healthcare for over 40,000 providers who deliver clinically excellent healthcare - longitudinal and collaboratively, with patient and provider experiences at the center. Both healthcare and technology are undergoing unparalleled industry innovation, and it’s incredible to see the momentum - from consumers, from providers, and from reimbursement for this type of healthcare - grow exponentially. \n We provide the powerful infrastructure every care delivery organization needs. On the surface this includes EHR, Scheduling, Engagement, Billing, Data, and much more. Underneath the iceberg are thousands of configurations, settings, widgets, automations, and limitless capabilities because we are an API-first platform. Our fully brandable platform makes it easy for clinics and organizations of any size to scale and never reach a limit. \n Today, over 3 billion API calls are made to Healthie every month, as thousands of organizations who work with more than 21 million patients in total, rely on Healthie to deliver clinically excellent healthcare in over 35 specialties, from behavioral healthcare to complex chronic care management and personalized medicine.\n We believe in the power of technology to improve access to healthcare and we’re building the rails that make this a reality. We work fast and with quality because we provide business-critical, he"
- },
- {
-  "id": "greenhouse:gitlab:8968436002",
-  "company": "GitLab",
-  "title": "Customer Success Engineer, MEA",
-  "location": "Remote, KSA | Saudi Arabia",
-  "url": "https://job-boards.greenhouse.io/gitlab/jobs/8968436002",
-  "posted": "2026-12-08T16:02:40+00:00",
-  "comp": "",
-  "location_tag": "remote-unclear",
-  "company_tags": [
+   "fintech",
    "linkedin-follow"
   ],
-  "connections": 1,
-  "first_seen": "2026-12-08T22:26:05.956210+00:00",
+  "connections": 6,
+  "first_seen": "2026-12-10T01:32:11.671603+00:00",
   "years": null,
-  "excerpt": "GitLab is the intelligent orchestration platform for DevSecOps. GitLab enables organizations to increase developer productivity, improve operational efficiency, reduce security and compliance risk, and accelerate digital transformation. More than 50 million registered users and more than 50% of the Fortune 100* trust GitLab to ship better, more secure software faster.\n The same principles built in\n...\nWhat You’ll Bring \n Experience with a GitLab use case (SCM, CI, CD, DevSecOps, Agile Planning) to provide in-depth customer guidance and enablement\n Proficiency using DevSecOps tools or highly technical tooling in adjacent fields\n Specialize in GitLab use cases to provide in-depth guidance and enablement to customers of all sizes, including large enterprise organizations\n Technical experience in development or systems engineering\n Demonstrated capacity to clearly and concisely communicate about complex technical, architectural, and/or organizational problems and propose thorough iterative solutions\n Have demonstrated the ability to become a trusted technical advisor to customer and business leaders\n Exceptional verbal, presentation, and written communication skills\n Excellent time management and ability to work with several different teams at any given time\n How GitLab Supports Full-Time Employees \n Benefits to support your health, finances, and well-being \n Flexible Paid Time Off \n Team Member Resource Groups \n Equity Compensation & Employee Stock Purchase Plan \n Grow"
+  "excerpt": "ABOUT RAMP\nRamp is building the smart infrastructure for finance teams, embedded in the transaction flow of every dollar a business spends. We automate how over $275B in annualized spend flows in and out of 85,000+ companies: authorizing payments, flagging risk, categorizing spend, and closing books.\nThe problems are high-stakes, data-dense, and unforgiving.\nWe hire people with high agency and high urgency. We look for slope over intercept. We care less about where you trained and more about what you’ve built. At Ramp, everyone is a builder who owns problems end to end and makes consequential decisions that shape the outcome.\nThe median Ramp customer saves 7.5% and grows revenue 16% in their first year – far in excess of businesses operating without Ramp. We believe every ambitious company deserves the same.\nIf you want to build systems that directly shape how companies move and manage billions, Ramp is the place to do it.\nABOUT THE ROLE\nStack Solutions is Ramp's team of technical experts supporting both the pre- and post-sales motion for Stack, Ramp’s AI operating system for accountants. The team helps accounting firms and in-house accounting teams understand, adopt, and operationalize Stack, then turns successful customer work into a repeatable program that enables broader sales and customer scale.\nWHAT YOU'LL DO\n - Lead customer activation, implementation, workflow design, and enablement for Stack, with the immediate focus on accounting firms and in-house accounting teams."
  },
  {
-  "id": "greenhouse:datadog:8438308",
-  "company": "Datadog",
-  "title": "Senior Partner Manager - Channels (PubSec Resellers)",
-  "location": "District of Columbia, USA, Remote; Maryland, USA, Remote; Virginia, USA, Remote | Remote - DC | Remote - Maryland | Remote - Virginia",
-  "url": "https://careers.datadoghq.com/detail/8438308/?gh_jid=8438308",
-  "posted": "2026-12-08T15:22:56+00:00",
-  "comp": "$113,000 — $150,000",
+  "id": "ashby:ramp:822faa12-5483-4b4a-8b93-786a5733dbcf",
+  "company": "Ramp",
+  "title": "Associate Channel Partner Manager | Accounting",
+  "location": "New York, NY (HQ) | Remote (US or Canada) | San Francisco, CA | New York City, NY, USA",
+  "url": "https://jobs.ashbyhq.com/ramp/822faa12-5483-4b4a-8b93-786a5733dbcf",
+  "posted": "2026-12-08T22:50:10.223000+00:00",
+  "comp": "$131K – $145K • Offers Equity • Offers Commission • Multiple Ranges",
   "location_tag": "remote-US",
   "company_tags": [
-   "saas"
-  ],
-  "connections": 2,
-  "first_seen": "2026-12-08T22:26:05.956210+00:00",
-  "years": 10,
-  "excerpt": "As a Senior Partner Sales Manager (PSM) for Resellers, you will own Datadog's relationships with a portfolio of Federal resellers and value-added resellers serving Federal civilian and Defense customers. You will turn those relationships into repeatable, partner-sourced and partner-influenced pipeline and closed revenue.\n This is a hands-on, execution-focused role. You will run joint business plan\n...\nWho You Are \n 10+ years of experience in channel sales, partner management, or business development within SaaS, cloud, or Public Sector technology ecosystems.\n Proven track record working with Federal resellers or VARs and delivering measurable pipeline and revenue through partners.\n Working knowledge of Public Sector procurement, including Federal contract vehicles such as GSA Schedule and SEWP, and how resellers transact through distributors such as Carahsoft and Vertosoft.\n Experience managing partner relationships in the Federal market, with a clear understanding of the Federal buying lifecycle.\n Strong communication and influencing skills, with credibility with partner sellers, partner leadership, and customer-facing Datadog teams.\n Ability to manage a portfolio of partners at once, prioritizing time and effort toward the highest-impact opportunities.\n Comfortable working independently and escalating well, with sound judgment on when an issue needs a Principal PSM or senior leadership.\n Willingness to travel up to 25% for partner meetings, customer engagements, and industr"
- },
- {
-  "id": "greenhouse:datadog:8443291",
-  "company": "Datadog",
-  "title": "Senior Partner Manager - Channels (PubSec Distribution)",
-  "location": "District of Columbia, USA, Remote; Maryland, USA, Remote; Virginia, USA, Remote | Remote - DC | Remote - Maryland | Remote - Virginia",
-  "url": "https://careers.datadoghq.com/detail/8443291/?gh_jid=8443291",
-  "posted": "2026-12-08T15:22:46+00:00",
-  "comp": "$113,000 — $150,000",
-  "location_tag": "remote-US",
-  "company_tags": [
-   "saas"
-  ],
-  "connections": 2,
-  "first_seen": "2026-12-08T22:26:05.956210+00:00",
-  "years": 10,
-  "excerpt": "As a Senior Partner Sales Manager (PSM) for Distributors, you will own Datadog's day-to-day relationships with Carahsoft and Vertosoft, its Public Sector distribution partners and the foundation of how Datadog transacts with Federal, State, Local, and Education customers. You will make sure distributors are well-positioned, well-enabled, and operationally aligned so resellers and customers can buy\n...\nWho You Are \n 10+ years of experience in channel sales, distribution management, or business development within SaaS, cloud, or Public Sector technology ecosystems.\n Proven experience managing Public Sector distributors or aggregators, such as Carahsoft or Vertosoft, and the contract vehicles they hold.\n Strong working knowledge of Federal and SLED procurement, including GSA Schedule, SEWP, NASPO ValuePoint, and the quote-to-cash process through distribution.\n Experience coordinating across Sales, Legal, Deal Desk, and Finance to resolve pricing, terms, and compliance questions.\n Strong communication and influencing skills, with credibility with distributor leadership, reseller partners, and internal stakeholders.\n Strong organizational and analytical skills, with the ability to manage detailed commercial and operational work across multiple vehicles and partners.\n Comfortable working independently and escalating well, with sound judgment on when an issue needs a Principal PSM or senior leadership.\n Willingness to travel up to 25% for partner meetings, customer engagements, and "
- },
- {
-  "id": "ashby:gainsight:c36f7d67-51a3-470d-8d3b-8a5f41855846",
-  "company": "Gainsight",
-  "title": "Product Manager, AI Scaled Customer Success",
-  "location": "USA - TN - Remote | Nashville, Tennessee, United States",
-  "url": "https://jobs.ashbyhq.com/gainsight/c36f7d67-51a3-470d-8d3b-8a5f41855846",
-  "posted": "2026-12-08T03:21:48.211000+00:00",
-  "comp": "$220,000 - $250,000",
-  "location_tag": "remote-US",
-  "company_tags": [
+   "fintech",
    "linkedin-follow"
   ],
-  "connections": 1,
-  "first_seen": "2026-12-08T22:26:05.956210+00:00",
-  "years": null,
-  "excerpt": "We’re building the AI-driven future of customer success, from retention to growth!\nWe’re building the AI-driven future of customer success, from retention to growth! Gainsight is the AI-powered retention engine behind the world’s most customer-centric companies. The Gainsight CustomerOS platform orchestrates the customer journey from onboarding to outcomes to advocacy. More than 2,000 companies trust Gainsight’s applications and AI agents to drive learning, adoption, community connection, and success for their customers. To explore how our suite of solutions is shaping the future of customer success, check out the link https://www.gainsight.com.\nAbout This Role:\nWe’re looking for a full-time Product Manager, AI Scaled Customer Success to join our Product Management team reporting to the EVP & GM, Atlas. This role is a remote role based in the USA.\nIn this role, you’ll play a key role in building the operating system that powers the agentic layer for Atlas, Gainsight’s AI Native Service for Customer Success by defining the workflows, rules, and requirements that Product and Platform Engineering build and Atlas human-in-the-loop teams use. This is a great opportunity for someone who thrives in building new processes and tools before they are fully productized and enjoys working cross-functionally with teams like Product, Platform Engineering, Atlas Customer Operations and Delivery, and Gainsight’s customer success team. The ideal candidate brings strong skills in customer succe"
+  "connections": 6,
+  "first_seen": "2026-12-10T01:32:11.671603+00:00",
+  "years": 2,
+  "excerpt": "ABOUT RAMP\nRamp is building the smart infrastructure for finance teams, embedded in the transaction flow of every dollar a business spends. We automate how over $275B in annualized spend flows in and out of 85,000+ companies: authorizing payments, flagging risk, categorizing spend, and closing books.\nThe problems are high-stakes, data-dense, and unforgiving.\nWe hire people with high agency and high urgency. We look for slope over intercept. We care less about where you trained and more about what you’ve built. At Ramp, everyone is a builder who owns problems end to end and makes consequential decisions that shape the outcome.\nThe median Ramp customer saves 7.5% and grows revenue 16% in their first year – far in excess of businesses operating without Ramp. We believe every ambitious company deserves the same.\nIf you want to build systems that directly shape how companies move and manage billions, Ramp is the place to do it.\nAbout the role\nRamp is looking for an Associate Channel Partner Manager to help turn accounting partner migration commitments into activated clients.\nYou will work alongside Channel Partner Managers (CPMs) to support bulk client migrations, coordinate multi-application underwriting, and help accounting firms onboard their clients onto Ramp. You will primarily serve as the project manager for these migrations, tracking key steps, coordinating cross-functional support, and following through until clients reach their activation milestones. This is a hands-on r"
  },
  {
-  "id": "ashby:perplexity:c26fe76f-68a5-411e-85a2-5c5e8203abf4",
-  "company": "Perplexity",
-  "title": "Partnerships Manager",
-  "location": "San Francisco | New York City | San Francisco, California, United States",
-  "url": "https://jobs.ashbyhq.com/Perplexity/c26fe76f-68a5-411e-85a2-5c5e8203abf4",
-  "posted": "2026-12-08T02:02:41.701000+00:00",
-  "comp": "$180K – $240K • Offers Equity",
-  "location_tag": "remote-US",
-  "company_tags": [
-   "linkedin-follow"
-  ],
-  "connections": 0,
-  "first_seen": "2026-12-08T22:26:05.956210+00:00",
-  "years": 4,
-  "excerpt": "Perplexity is looking for a hands-on, high-agency Partnerships Manager to implement, launch, and grow our channel, connector, and strategic partnerships — turning signed agreements into real adoption, measurable revenue, and durable partner value.\nThis is a builder's role sitting at the intersection of business development, product, marketing, and growth. You will partner closely with our Head of \n...\nWHAT WE'RE LOOKING FOR\n - 4–7+ years in partner management, channel management, business development, or strategic partnerships at a high-growth SaaS, AI, or platform company (strong individual contributor who can operate autonomously from day one).\n - Channel and commercial growth chops. You have managed resellers, referral/co-sell programs, or revenue-generating partner accounts — and you know how to activate partner sales teams, track conversion funnels, and grow live partner revenue.\n - AI fluency. Genuine hands-on experience wi"
- },
- {
-  "id": "greenhouse:brex:8974935002",
+  "id": "greenhouse:brex:8974950002",
   "company": "Brex",
   "title": "Senior Solutions Consultant",
-  "location": "San Francisco, California, United States | New York, NY | San Francisco, CA | Seattle, WA | Vancouver | Vancouver, British Columbia, Canada | New York, NY | San Francisco, CA | Seattle, WA | Vancouver",
-  "url": "https://www.brex.com/careers/8974935002?gh_jid=8974935002",
-  "posted": "2026-12-07T20:42:05+00:00",
-  "comp": "$192,552 to $240,690",
+  "location": "Vancouver, British Columbia, Canada | New York, NY | San Francisco, CA | Seattle, WA | Vancouver | Seattle, Washington, United States | New York, NY | San Francisco, CA | Seattle, WA | Vancouver | New",
+  "url": "https://www.brex.com/careers/8974950002?gh_jid=8974950002",
+  "posted": "2026-12-07T20:46:47+00:00",
+  "comp": "$170,400 to $213,000",
   "location_tag": "relocation-NYC/SF",
   "company_tags": [
    "fintech",
    "linkedin-follow"
   ],
   "connections": 0,
-  "first_seen": "2026-12-08T22:26:05.956210+00:00",
+  "first_seen": "2026-12-10T01:32:11.671603+00:00",
   "years": 5,
   "excerpt": "Why join us \n Brex is the intelligent finance platform that enables companies to spend smarter and move faster in more than 200 markets. By combining global corporate cards and banking with intuitive spend management, bill pay, and travel software, Brex enables founders and finance teams to accelerate operations, gain real-time visibility, and control spend effortlessly. Brex’s AI-native automation and world-class service eliminate manual expense and accounting tasks for customers so they can focus on what matters most. Tens of thousands of the world's best companies run on Brex, including DoorDash, Coinbase, Robinhood, Zoom, Plaid, Reddit, and SeatGeek.\n Working at Brex allows you to push your limits, challenge the status quo, and collaborate with some of the brightest minds in the industry. We’re committed to building a diverse team and inclusive culture and believe your potential should only be limited by how big you can dream. We make this a reality by empowering you with the tools, resources, and support you need to grow your career.\n Enterprise Sales and Solutions Consulting at Brex \n The Enterprise Sales team wins new business with large, complex organizations adopting Brex corporate cards and expense management.\n Solutions Consultants are at the center of that motion. You'll partner with our Enterprise Account Executives to understand each customer's business, show them exactly how Brex solves their problems, and guide deals to close. Our best SCs pair a great product"
  },
  {
-  "id": "greenhouse:brex:8963126002",
+  "id": "greenhouse:brex:8963127002",
   "company": "Brex",
   "title": "Mid-Market Customer Success Manager",
-  "location": "San Francisco, California, United States | New York, NY | Salt Lake City, UT | San Francisco, CA | Seattle, WA | Vancouver | New York, New York, United States | New York, NY | Salt Lake City, UT | San",
-  "url": "https://www.brex.com/careers/8963126002?gh_jid=8963126002",
-  "posted": "2026-12-07T16:20:53+00:00",
+  "location": "New York, New York, United States | New York, NY | Salt Lake City, UT | San Francisco, CA | Seattle, WA | Vancouver | Seattle, Washington, United States | New York, NY | Salt Lake City, UT | San Franc",
+  "url": "https://www.brex.com/careers/8963127002?gh_jid=8963127002",
+  "posted": "2026-12-07T16:21:31+00:00",
   "comp": "$132,888 to $166,110",
   "location_tag": "relocation-NYC/SF",
   "company_tags": [
@@ -202,7 +257,7 @@
    "linkedin-follow"
   ],
   "connections": 0,
-  "first_seen": "2026-12-08T22:26:05.956210+00:00",
+  "first_seen": "2026-12-10T01:32:11.671603+00:00",
   "years": 4,
   "excerpt": "Why join us \n Brex is the intelligent finance platform that enables companies to spend smarter and move faster in more than 200 markets. By combining global corporate cards and banking with intuitive spend management, bill pay, and travel software, Brex enables founders and finance teams to accelerate operations, gain real-time visibility, and control spend effortlessly. Brex’s AI-native automatio\n...\nRequirements \n 4+ years of experience in customer-facing roles managing a book of business, owning account health, executive relationships, and expansion strategy at a high-growth start-up. \n Deep fluency in the languag"
  }

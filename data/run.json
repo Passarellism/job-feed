@@ -1,9 +1,9 @@
 {
  "companies": 422,
- "boards_found": 271,
- "jobs_scanned": 15199,
+ "boards_found": 283,
+ "jobs_scanned": 15221,
  "by_ats": {
-  "workable": 11,
+  "workable": 23,
   "greenhouse": 110,
   "ashby": 125,
   "lever": 19,
@@ -12,6 +12,10 @@
   "recruitee": 1
  },
  "failures": [
+  {
+   "company": "Polimorphic",
+   "error": "smartrecruiters/polimorphic: empty smartrecruiters board"
+  },
   {
    "company": "Paytronix",
    "error": "no board found (all 404)"
@@ -26,12 +30,12 @@
   }
  ],
  "dropped": {
-  "title": 13741,
-  "location": 708,
-  "age": 657,
+  "title": 13773,
+  "location": 704,
+  "age": 642,
   "pay": 2
  },
- "run_at": "2026-12-08T22:26:05.956210+00:00",
- "matched_open": 80,
- "new": 12
+ "run_at": "2026-12-10T01:32:11.671603+00:00",
+ "matched_open": 89,
+ "new": 15
 }
