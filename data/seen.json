@@ -176,6 +176,14 @@
   "source": "Feed",
   "url": "https://jobs.ashbyhq.com/claylabs/d61ac668-999b-4a64-81d1-0d6a599cb3bc"
  },
+ "ashby:claylabs:dce69d28-525b-4289-b019-bba204239b5e": {
+  "company": "Clay",
+  "first_seen": "2026-12-11T12:44:58.542104+00:00",
+  "outcome": "Low fit (4, partnerships, experience level unclear)",
+  "role": "Partner Manager, Solution Partners",
+  "source": "Feed",
+  "url": "https://jobs.ashbyhq.com/claylabs/dce69d28-525b-4289-b019-bba204239b5e"
+ },
  "ashby:cognition:0ad5c578-71c4-47aa-b0b3-6c79a6343c96": {
   "company": "Cognition",
   "first_seen": "2026-11-26T12:44:58.155417+00:00",
@@ -295,6 +303,30 @@
   "source": "Company board",
   "url": "https://jobs.ashbyhq.com/decagon/5bf50bc3-f676-4edc-90d2-bc8154d7ee84"
  },
+ "ashby:drata:21436d34-e51b-41e4-b249-e6491465e34e": {
+  "company": "Drata",
+  "first_seen": "2026-12-11T12:44:58.542104+00:00",
+  "outcome": "Shown (fit 6, <24h, remote US, $150K, years not stated, excerpt only skimmed, size unverified)",
+  "role": "GTM Engineer",
+  "source": "Feed",
+  "url": "https://jobs.ashbyhq.com/drata/21436d34-e51b-41e4-b249-e6491465e34e"
+ },
+ "ashby:drata:47988c97-85f8-4b80-a115-48af3835ce38": {
+  "company": "Drata",
+  "first_seen": "2026-12-11T12:44:58.542104+00:00",
+  "outcome": "Excluded (contractor)",
+  "role": "Senior HRIS Implementation Contractor",
+  "source": "Feed",
+  "url": "https://jobs.ashbyhq.com/drata/47988c97-85f8-4b80-a115-48af3835ce38"
+ },
+ "ashby:drata:49010584-232d-423d-86e7-df9d08ac1142": {
+  "company": "Drata",
+  "first_seen": "2026-12-11T12:44:58.542104+00:00",
+  "outcome": "Excluded (contractor)",
+  "role": "HRIS Implementation Contractor",
+  "source": "Feed",
+  "url": "https://jobs.ashbyhq.com/drata/49010584-232d-423d-86e7-df9d08ac1142"
+ },
  "ashby:elevenlabs:09936411-899b-466d-aae7-54f6873caea0": {
   "company": "ElevenLabs",
   "first_seen": "2026-11-19T12:45:31.934596+00:00",
@@ -353,6 +385,14 @@
   "outcome": "Excluded (product role)",
   "role": "Product Manager, AI Scaled CS",
   "source": "Feed"
+ },
+ "ashby:goodrx:4bb12a1c-cddc-4a47-8f19-0ec87f6ee2b8": {
+  "company": "GoodRx",
+  "first_seen": "2026-12-11T12:44:58.542104+00:00",
+  "outcome": "Low fit (3, 5+ yrs pharma affordability must-have)",
+  "role": "Program Implementation Manager, Client Success",
+  "source": "Feed",
+  "url": "https://jobs.ashbyhq.com/goodrx/4bb12a1c-cddc-4a47-8f19-0ec87f6ee2b8"
  },
  "ashby:harvey:16a93c5c-2e85-4d5d-9bad-3800a5d0fbcf": {
   "company": "Harvey",
@@ -501,6 +541,14 @@
   "role": "Senior GTM Engineer",
   "source": "Feed"
  },
+ "ashby:miter:93820247-018f-4711-baae-1e5c30e6130b": {
+  "company": "Miter",
+  "first_seen": "2026-12-11T12:44:58.542104+00:00",
+  "outcome": "Shown (fit 7, <24h, remote US, $125-160K, 2+ yrs, construction domain gap, 1 connection)",
+  "role": "Pre-Sales Solutions Engineer",
+  "source": "Feed",
+  "url": "https://jobs.ashbyhq.com/miter/93820247-018f-4711-baae-1e5c30e6130b"
+ },
  "ashby:modal:44b57790-528e-4f97-8613-03564316be8a": {
   "company": "Modal",
   "first_seen": "2026-11-26T12:44:58.155417+00:00",
@@ -629,6 +677,14 @@
   "source": "Company board",
   "url": "https://jobs.ashbyhq.com/Perplexity/e916f0c8-5a31-4bb6-b4e3-7c4a64b95fda"
  },
+ "ashby:plaid:19f01e49-1284-42a7-88e2-c6d60a3c531e": {
+  "company": "Plaid",
+  "first_seen": "2026-12-11T12:44:58.542104+00:00",
+  "outcome": "Low fit (3, 7 yrs)",
+  "role": "Sales Engineer - Enterprise",
+  "source": "Feed",
+  "url": "https://jobs.ashbyhq.com/plaid/19f01e49-1284-42a7-88e2-c6d60a3c531e"
+ },
  "ashby:plaid:265a7e77-e6c0-4d04-ac35-23b86d21f810": {
   "company": "Plaid",
   "first_seen": "2026-11-19T12:45:31.934596+00:00",
@@ -667,6 +723,14 @@
   "role": "Implementation Specialist - Enterprise",
   "source": "Feed",
   "url": "https://jobs.ashbyhq.com/plaid/bedae333-aa7f-4bf8-9d20-59fa3ba699b8"
+ },
+ "ashby:plaid:dcac16fa-23c3-430b-9317-d2095cc4d4cd": {
+  "company": "Plaid",
+  "first_seen": "2026-12-11T12:44:58.542104+00:00",
+  "outcome": "Excluded (marketing)",
+  "role": "Product Marketing Manager - Onboarding",
+  "source": "Feed",
+  "url": "https://jobs.ashbyhq.com/plaid/dcac16fa-23c3-430b-9317-d2095cc4d4cd"
  },
  "ashby:plaid:f91d3207-247f-4e51-babb-24336904bb41": {
   "company": "Plaid",
@@ -849,6 +913,14 @@
   "outcome": "Excluded (FDE never)",
   "role": "Senior Forward Deployed Engineer, Applied AI",
   "source": "Feed"
+ },
+ "ashby:secureframe:ba20bf12-12ad-44d3-a375-78c29b5b3aff": {
+  "company": "Secureframe",
+  "first_seen": "2026-12-11T12:44:58.542104+00:00",
+  "outcome": "Low fit (4, NYC relocation at $80K, learned: relocation must pay enough)",
+  "role": "Sales Development Representative - New York",
+  "source": "Feed",
+  "url": "https://jobs.ashbyhq.com/secureframe/ba20bf12-12ad-44d3-a375-78c29b5b3aff"
  },
  "ashby:secureframe:e9a31be3-be71-4490-b77e-bdecafe9ca49": {
   "company": "Secureframe",
@@ -2294,7 +2366,7 @@
  "builtin:12696267": {
   "company": "Clearstory",
   "first_seen": "2026-12-02T12:45:44.526649+00:00",
-  "outcome": "Shown (fit 7, <24h, 2+ yrs, no range, construction/accounting gap, Built In apply)",
+  "outcome": "Expired (no action)",
   "role": "Solutions Engineer",
   "source": "Built In",
   "url": "https://builtin.com/job/solutions-engineer/12696267"
@@ -2310,7 +2382,7 @@
  "builtin:12713090": {
   "company": "myKaarma",
   "first_seen": "2026-12-02T12:45:44.526649+00:00",
-  "outcome": "Shown (fit 7, <24h, 2+ yrs, $69-86K, automotive gap, Built In apply)",
+  "outcome": "Expired (no action)",
   "role": "Implementation Specialist, Automotive SaaS",
   "source": "Built In",
   "url": "https://builtin.com/job/implementation-specialist-automotive-saas/12713090"
@@ -2326,7 +2398,7 @@
  "builtin:12723032": {
   "company": "WebPT",
   "first_seen": "2026-12-02T12:45:44.526649+00:00",
-  "outcome": "Shown (fit 7, <24h, healthtech, 1+ yr, no pay listed, Built In apply)",
+  "outcome": "Expired (no action)",
   "role": "Sales Development Representative I",
   "source": "Built In",
   "url": "https://builtin.com/job/sales-development-representative-i-evergreen-req/12723032"
@@ -2350,7 +2422,7 @@
  "builtin:12734251": {
   "company": "GoGuardian",
   "first_seen": "2026-12-02T12:45:44.526649+00:00",
-  "outcome": "Shown (fit 7, <24h, entry level, $80-90K OTE, edtech/IT admin gap, Built In apply)",
+  "outcome": "Expired (no action)",
   "role": "Solutions Engineer",
   "source": "Built In",
   "url": "https://builtin.com/job/solutions-engineer/12734251"
@@ -2546,6 +2618,14 @@
   "source": "Built In",
   "url": "https://www.builtincolorado.com/job/sales-development-representative/12967995"
  },
+ "builtin:12974973": {
+  "company": "Nutritics",
+  "first_seen": "2026-12-11T12:44:58.542104+00:00",
+  "outcome": "Shown (fit 7, 3d, remote, entry level, OTE $90-110K, foodservice domain gap, Built In apply)",
+  "role": "Sales Development Representative",
+  "source": "Built In",
+  "url": "https://www.builtincolorado.com/job/sales-development-representative/12974973"
+ },
  "builtin:12995131": {
   "company": "Boomi",
   "first_seen": "2026-12-10T12:45:25.848820+00:00",
@@ -2585,6 +2665,14 @@
   "source": "Built In",
   "url": "https://builtin.com/job/senior-solutions-engineer-merchant-platform/13052261"
  },
+ "builtin:13053896": {
+  "company": "Help Scout",
+  "first_seen": "2026-12-11T12:44:58.542104+00:00",
+  "outcome": "Low fit (4, Senior SE stretch, not read)",
+  "role": "Sr. Solutions Engineer",
+  "source": "Built In",
+  "url": "https://www.builtincolorado.com/job/sr-solutions-engineer/13053896"
+ },
  "builtin:13057060": {
   "company": "Workyard",
   "first_seen": "2026-12-09T12:44:57.024855+00:00",
@@ -2599,6 +2687,14 @@
   "role": "Customer Success Manager (NA)",
   "source": "Built In",
   "url": "https://www.builtincolorado.com/job/customer-success-manager-na/13070109"
+ },
+ "builtin:13084573": {
+  "company": "Databricks",
+  "first_seen": "2026-12-11T12:44:58.542104+00:00",
+  "outcome": "Low fit (3, same as greenhouse:databricks:8918561002)",
+  "role": "Sr. Solutions Engineer",
+  "source": "Built In",
+  "url": "https://job-boards.greenhouse.io/databricks/jobs/8918561002"
  },
  "builtin:13087785": {
   "company": "Zuora",
@@ -2639,6 +2735,46 @@
   "role": "Customer Success Manager, Digital K-12",
   "source": "Built In",
   "url": "https://www.builtincolorado.com/job/customer-success-manager-digital-k-12/13093738"
+ },
+ "builtin:13133679": {
+  "company": "Cleo",
+  "first_seen": "2026-12-11T12:44:58.542104+00:00",
+  "outcome": "Low fit (4, 5+ yrs enterprise CSM, 30+ accounts)",
+  "role": "Customer Success Manager",
+  "source": "Built In",
+  "url": "https://www.builtincolorado.com/job/customer-success-manager/13133679"
+ },
+ "builtin:13147391": {
+  "company": "Miter",
+  "first_seen": "2026-12-11T12:44:58.542104+00:00",
+  "outcome": "Shown (fit 7, same as ashby:miter:93820247)",
+  "role": "Pre-Sales Solutions Engineer",
+  "source": "Built In",
+  "url": "https://jobs.ashbyhq.com/miter/93820247-018f-4711-baae-1e5c30e6130b"
+ },
+ "builtin:13164085": {
+  "company": "Edmentum",
+  "first_seen": "2026-12-11T12:44:58.542104+00:00",
+  "outcome": "Low fit (4, edtech, large co, not read)",
+  "role": "Customer Success Manager, Specialized Accounts",
+  "source": "Built In",
+  "url": "https://www.builtincolorado.com/job/customer-success-manager-specialized-accounts/13164085"
+ },
+ "builtin:13166335": {
+  "company": "Bluesight",
+  "first_seen": "2026-12-11T12:44:58.542104+00:00",
+  "outcome": "Shown (fit 6, <24h, healthcare IT, 3+ yrs, $75-85K, remote, Built In apply)",
+  "role": "Customer Success Manager",
+  "source": "Built In",
+  "url": "https://www.builtincolorado.com/job/customer-success-manager/13166335"
+ },
+ "builtin:13179841": {
+  "company": "Instructure",
+  "first_seen": "2026-12-11T12:44:58.542104+00:00",
+  "outcome": "Low fit (4, repeat req, edtech, travel, size)",
+  "role": "Solutions Engineer, Parchment",
+  "source": "Built In",
+  "url": "https://www.builtincolorado.com/job/solutions-engineer-parchment/13179841"
  },
  "builtin:9739501": {
   "company": "ArboStar",
@@ -2867,12 +3003,36 @@
   "role": "Senior Solutions Consultant",
   "source": "Feed"
  },
+ "greenhouse:brex:8974948002": {
+  "company": "Brex",
+  "first_seen": "2026-12-11T12:44:58.542104+00:00",
+  "outcome": "Low fit (4, Senior, 5 yrs, relocation)",
+  "role": "Senior Solutions Consultant",
+  "source": "Feed",
+  "url": "https://job-boards.greenhouse.io/brex/jobs/8974948002"
+ },
  "greenhouse:brex:8974950002": {
   "company": "Brex",
   "first_seen": "2026-12-10T12:45:25.848820+00:00",
   "outcome": "Low fit (3, senior 5 yrs)",
   "role": "Senior Solutions Consultant",
   "source": "Feed"
+ },
+ "greenhouse:brex:8981942002": {
+  "company": "Brex",
+  "first_seen": "2026-12-11T12:44:58.542104+00:00",
+  "outcome": "Worth a look (5, same as 8981943002)",
+  "role": "Accounting Partnerships Manager",
+  "source": "Feed",
+  "url": "https://job-boards.greenhouse.io/brex/jobs/8981942002"
+ },
+ "greenhouse:brex:8981943002": {
+  "company": "Brex",
+  "first_seen": "2026-12-11T12:44:58.542104+00:00",
+  "outcome": "Worth a look (5, partnerships, 3 yrs, NYC/SF relocation, $135-170K)",
+  "role": "Partnerships Manager, Accounting Channel",
+  "source": "Feed",
+  "url": "https://job-boards.greenhouse.io/brex/jobs/8981943002"
  },
  "greenhouse:chainguard:4723231006": {
   "alias": "gh:chainguard:4723231006",
@@ -3151,6 +3311,14 @@
   "role": "Forward Deployed Program Lead",
   "source": "Feed"
  },
+ "greenhouse:databricks:8918561002": {
+  "company": "Databricks",
+  "first_seen": "2026-12-11T12:44:58.542104+00:00",
+  "outcome": "Low fit (3, Senior, 4+ yrs, large co)",
+  "role": "Sr. Solutions Engineer",
+  "source": "Feed",
+  "url": "https://job-boards.greenhouse.io/databricks/jobs/8918561002"
+ },
  "greenhouse:databricks:8918565002": {
   "company": "Databricks",
   "first_seen": "2026-11-16T12:00:00+00:00",
@@ -3298,6 +3466,14 @@
   "role": "Product Partner Manager, Emerging & Enterprise",
   "source": "Feed",
   "url": "https://boards.greenhouse.io/figma/jobs/6276865004?gh_jid=6276865004"
+ },
+ "greenhouse:figma:6281313004": {
+  "company": "Figma",
+  "first_seen": "2026-12-11T12:44:58.542104+00:00",
+  "outcome": "Excluded (internal HR role)",
+  "role": "L&D & Onboarding Partner",
+  "source": "Feed",
+  "url": "https://job-boards.greenhouse.io/figma/jobs/6281313004"
  },
  "greenhouse:figma:6284146004": {
   "company": "Figma",
@@ -3596,6 +3772,14 @@
   "role": "Manager - Sales Development",
   "source": "Feed"
  },
+ "greenhouse:mesh:5455668008": {
+  "company": "Mesh",
+  "first_seen": "2026-12-11T12:44:58.542104+00:00",
+  "outcome": "Excluded (PM / forward deployed)",
+  "role": "Lead Product Manager, Forward Deployed",
+  "source": "Feed",
+  "url": "https://job-boards.greenhouse.io/mesh/jobs/5455668008"
+ },
  "greenhouse:newrelic:5480591008": {
   "company": "New Relic",
   "first_seen": "2026-11-16T12:00:00+00:00",
@@ -3866,7 +4050,7 @@
  "greenhouse:tines:6276371004": {
   "company": "Tines",
   "first_seen": "2026-12-02T12:45:44.526649+00:00",
-  "outcome": "Worth a look (5, Senior SE stretch, NYC relocation, no range)",
+  "outcome": "Expired (no action)",
   "role": "Senior Solutions Engineer - NYC",
   "source": "Feed",
   "url": "https://job-boards.greenhouse.io/tines/jobs/6276371004"
