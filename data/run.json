@@ -1,21 +1,17 @@
 {
  "companies": 422,
- "boards_found": 282,
- "jobs_scanned": 15195,
+ "boards_found": 283,
+ "jobs_scanned": 15193,
  "by_ats": {
   "workable": 23,
   "greenhouse": 110,
-  "ashby": 124,
+  "ashby": 125,
   "lever": 19,
   "smartrecruiters": 3,
   "rippling": 2,
   "recruitee": 1
  },
  "failures": [
-  {
-   "company": "Payabli",
-   "error": "no board found (all 404)"
-  },
   {
    "company": "Paytronix",
    "error": "no board found (all 404)"
@@ -30,12 +26,12 @@
   }
  ],
  "dropped": {
-  "title": 13760,
-  "location": 691,
-  "age": 637,
+  "title": 13749,
+  "location": 696,
+  "age": 639,
   "pay": 5
  },
- "run_at": "2026-12-11T04:27:13.743881+00:00",
+ "run_at": "2026-12-12T04:15:03.834159+00:00",
  "matched_open": 92,
- "new": 15
+ "new": 11
 }
