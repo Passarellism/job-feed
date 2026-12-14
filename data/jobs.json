@@ -144,14 +144,14 @@
   "first_seen": "2026-12-11T04:27:13.743881+00:00"
  },
  {
-  "id": "greenhouse:brex:8974948002",
+  "id": "greenhouse:brex:8974950002",
   "company": "Brex",
   "title": "Senior Solutions Consultant",
-  "location": "Seattle, Washington, United States | New York, NY | San Francisco, CA | Seattle, WA | Vancouver | Vancouver, British Columbia, Canada | New York, NY | San Francisco, CA | Seattle, WA | Vancouver | San Francisco, California, United States | New York, NY | San Francisco, CA | Seattle, WA | Vancouver | New York, New York, United States | New York, NY | San Francisco, CA | Seattle, WA | Vancouver",
+  "location": "Vancouver, British Columbia, Canada | New York, NY | San Francisco, CA | Seattle, WA | Vancouver | Seattle, Washington, United States | New York, NY | San Francisco, CA | Seattle, WA | Vancouver | New York, New York, United States | New York, NY | San Francisco, CA | Seattle, WA | Vancouver | San Francisco, California, United States | New York, NY | San Francisco, CA | Seattle, WA | Vancouver",
   "remote": null,
-  "url": "https://www.brex.com/careers/8974948002?gh_jid=8974948002",
-  "posted": "2026-12-07T20:45:32+00:00",
-  "comp": "$192,552 to $240,690",
+  "url": "https://www.brex.com/careers/8974950002?gh_jid=8974950002",
+  "posted": "2026-12-07T20:46:47+00:00",
+  "comp": "$170,400 to $213,000",
   "ats": "greenhouse",
   "location_tag": "relocation-NYC/SF",
   "company_tags": [
@@ -159,7 +159,7 @@
    "linkedin-follow"
   ],
   "connections": 0,
-  "first_seen": "2026-12-11T04:27:13.743881+00:00"
+  "first_seen": "2026-12-10T01:32:11.671603+00:00"
  },
  {
   "id": "ashby:oyster:d1c2fd35-b909-4d39-919d-a6d1eec913e9",
@@ -625,24 +625,6 @@
   "first_seen": "2026-12-11T04:27:13.743881+00:00"
  },
  {
-  "id": "greenhouse:figma:6276865004",
-  "company": "Figma",
-  "title": "Product Partner Manager, Emerging & Enterprise",
-  "location": "San Francisco, CA • New York, NY • United States | Canada | US",
-  "remote": null,
-  "url": "https://boards.greenhouse.io/figma/jobs/6276865004?gh_jid=6276865004",
-  "posted": "2026-12-03T20:47:12+00:00",
-  "comp": "$140,000 — $296,000",
-  "ats": "greenhouse",
-  "location_tag": "relocation-NYC/SF",
-  "company_tags": [
-   "saas",
-   "linkedin-follow"
-  ],
-  "connections": 0,
-  "first_seen": "2026-12-04T19:44:18.010969+00:00"
- },
- {
   "id": "greenhouse:figma:6284146004",
   "company": "Figma",
   "title": "Solutions Consultant, Strategic",
@@ -753,23 +735,6 @@
   "remote": null,
   "url": "https://careers.datadoghq.com/detail/8443242/?gh_jid=8443242",
   "posted": "2026-12-04T18:57:17+00:00",
-  "comp": "$149,000 — $198,000",
-  "ats": "greenhouse",
-  "location_tag": "remote-US",
-  "company_tags": [
-   "saas"
-  ],
-  "connections": 2,
-  "first_seen": "2026-12-04T19:44:18.010969+00:00"
- },
- {
-  "id": "greenhouse:datadog:8417709",
-  "company": "Datadog",
-  "title": "Senior Sales Engineer - SoCal",
-  "location": "California, USA, Remote | Remote - California",
-  "remote": null,
-  "url": "https://careers.datadoghq.com/detail/8417709/?gh_jid=8417709",
-  "posted": "2026-12-03T15:01:13+00:00",
   "comp": "$149,000 — $198,000",
   "ats": "greenhouse",
   "location_tag": "remote-US",
@@ -1194,24 +1159,6 @@
   "first_seen": "2026-12-04T19:44:18.010969+00:00"
  },
  {
-  "id": "ashby:campfire:d2d3fb4c-be58-4f5e-a685-712c4fb2919c",
-  "company": "Campfire",
-  "title": "Customer Success Manager",
-  "location": "San Francisco | 300 Montgomery St Suite 500 San Francisco, California 94104, United States",
-  "remote": false,
-  "url": "https://jobs.ashbyhq.com/campfire/d2d3fb4c-be58-4f5e-a685-712c4fb2919c",
-  "posted": "2026-12-04T00:24:42.459000+00:00",
-  "comp": "$100K – $170K • Offers Equity • Offers Commission",
-  "ats": "ashby",
-  "location_tag": "relocation-NYC/SF",
-  "company_tags": [
-   "linkedin-follow",
-   "connection"
-  ],
-  "connections": 1,
-  "first_seen": "2026-12-04T19:44:18.010969+00:00"
- },
- {
   "id": "greenhouse:starburst:5502090008",
   "company": "Starburst",
   "title": "Onboarding Engineer",
@@ -1433,23 +1380,6 @@
   "first_seen": "2026-12-11T04:27:13.743881+00:00"
  },
  {
-  "id": "greenhouse:swoogo:4760289005",
-  "company": "Swoogo",
-  "title": "Sales Development Representative (SDR)",
-  "location": "Remote - United States  | Remote, United States",
-  "remote": null,
-  "url": "https://swoogo.events/careers/job-listing/4760289005/?gh_jid=4760289005",
-  "posted": "2026-12-03T15:58:17+00:00",
-  "comp": "",
-  "ats": "greenhouse",
-  "location_tag": "remote-US",
-  "company_tags": [
-   "connection"
-  ],
-  "connections": 1,
-  "first_seen": "2026-12-04T19:44:18.010969+00:00"
- },
- {
   "id": "greenhouse:assetwatch:4761439005",
   "company": "AssetWatch",
   "title": "Business Development Representative",
@@ -1482,22 +1412,5 @@
   ],
   "connections": 0,
   "first_seen": "2026-12-08T00:32:58.470138+00:00"
- },
- {
-  "id": "greenhouse:boulevard:4735841006",
-  "company": "Boulevard",
-  "title": "Sales Development Representative",
-  "location": "Remote - USA",
-  "remote": null,
-  "url": "https://job-boards.greenhouse.io/boulevard/jobs/4735841006",
-  "posted": "2026-12-11T23:16:59+00:00",
-  "comp": "",
-  "ats": "greenhouse",
-  "location_tag": "remote-US",
-  "company_tags": [
-   "saas"
-  ],
-  "connections": 0,
-  "first_seen": "2026-12-12T04:15:03.834159+00:00"
  }
 ]

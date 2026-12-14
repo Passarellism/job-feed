@@ -1,17 +1,21 @@
 {
  "companies": 422,
- "boards_found": 283,
- "jobs_scanned": 15191,
+ "boards_found": 282,
+ "jobs_scanned": 15175,
  "by_ats": {
   "workable": 23,
   "greenhouse": 110,
   "ashby": 125,
-  "lever": 19,
+  "lever": 18,
   "smartrecruiters": 3,
   "rippling": 2,
   "recruitee": 1
  },
  "failures": [
+  {
+   "company": "Zus Health",
+   "error": "no board found (all 404)"
+  },
   {
    "company": "Paytronix",
    "error": "no board found (all 404)"
@@ -26,12 +30,12 @@
   }
  ],
  "dropped": {
-  "title": 13746,
-  "location": 698,
-  "age": 646,
-  "pay": 5
+  "title": 13733,
+  "location": 695,
+  "age": 650,
+  "pay": 6
  },
- "run_at": "2026-12-13T02:58:30.641633+00:00",
- "matched_open": 87,
- "new": 12
+ "run_at": "2026-12-14T02:30:06.542298+00:00",
+ "matched_open": 82,
+ "new": 11
 }
