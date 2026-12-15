@@ -426,6 +426,14 @@
   "source": "Feed",
   "url": "https://jobs.ashbyhq.com/goodrx/4bb12a1c-cddc-4a47-8f19-0ec87f6ee2b8"
  },
+ "ashby:harvey:161de0e8-7def-4650-8205-7c8566489453": {
+  "company": "Harvey",
+  "first_seen": "2026-12-15T12:45:31.569619+00:00",
+  "outcome": "Low fit (3, public sector/enterprise, relocation, significant experience required)",
+  "role": "Customer Success Manager, Enterprise Public Sector",
+  "source": "Feed",
+  "url": "https://jobs.ashbyhq.com/harvey/161de0e8-7def-4650-8205-7c8566489453"
+ },
  "ashby:harvey:16a93c5c-2e85-4d5d-9bad-3800a5d0fbcf": {
   "company": "Harvey",
   "first_seen": "2026-11-23T12:46:06.615970+00:00",
@@ -518,6 +526,14 @@
   "outcome": "Excluded (lead/senior)",
   "role": "Customer Engineering Lead, Enterprise",
   "source": "Feed"
+ },
+ "ashby:hex:977eca81-fdff-40f5-93df-8a0a1ffd56a8": {
+  "company": "Hex",
+  "first_seen": "2026-12-15T12:45:31.569619+00:00",
+  "outcome": "Worth a look (5, <24h, remote US, $166-205K, 3+ yrs technical customer-facing gap)",
+  "role": "Customer Engineer",
+  "source": "Feed",
+  "url": "https://jobs.ashbyhq.com/hex/977eca81-fdff-40f5-93df-8a0a1ffd56a8"
  },
  "ashby:hex:bcd46902-43ff-4e40-ab1e-78acfedde639": {
   "company": "Hex",
@@ -635,6 +651,14 @@
   "role": "Enterprise Solutions Consultant",
   "source": "Feed"
  },
+ "ashby:openai:29410903-8d6f-45d1-8434-5067ed3213d8": {
+  "company": "OpenAI",
+  "first_seen": "2026-12-15T12:45:31.569619+00:00",
+  "outcome": "Excluded (lead, 7 yrs)",
+  "role": "Deployment Lead, Physical Engineering",
+  "source": "Feed",
+  "url": "https://jobs.ashbyhq.com/openai/29410903-8d6f-45d1-8434-5067ed3213d8"
+ },
  "ashby:openai:7472e486-0aa6-4f9d-86da-2105a42b2dce": {
   "company": "OpenAI",
   "first_seen": "2026-12-04T12:45:41.685334+00:00",
@@ -663,6 +687,30 @@
   "outcome": "Excluded (FDE never)",
   "role": "Forward Deployed Engineer (FDE), Legal-SF",
   "source": "Feed"
+ },
+ "ashby:openai:c9aff6b7-bded-405f-bd43-b12d24a35b7b": {
+  "company": "OpenAI",
+  "first_seen": "2026-12-15T12:45:31.569619+00:00",
+  "outcome": "Excluded (lead, 7 yrs)",
+  "role": "Deployment Lead, Cyber",
+  "source": "Feed",
+  "url": "https://jobs.ashbyhq.com/openai/c9aff6b7-bded-405f-bd43-b12d24a35b7b"
+ },
+ "ashby:openai:d2389bb3-5c37-46cb-b171-855193b7f149": {
+  "company": "OpenAI",
+  "first_seen": "2026-12-15T12:45:31.569619+00:00",
+  "outcome": "Excluded (learned: never FDE titles)",
+  "role": "Forward Deployed Engineer (FDE), Physical Engineering - NYC",
+  "source": "Feed",
+  "url": "https://jobs.ashbyhq.com/openai/d2389bb3-5c37-46cb-b171-855193b7f149"
+ },
+ "ashby:openai:e0064896-6918-4b6c-8e85-13f13fecbde8": {
+  "company": "OpenAI",
+  "first_seen": "2026-12-15T12:45:31.569619+00:00",
+  "outcome": "Excluded (learned: never FDE titles)",
+  "role": "Forward Deployed Engineer (FDE), Physical Engineering - SF",
+  "source": "Feed",
+  "url": "https://jobs.ashbyhq.com/openai/e0064896-6918-4b6c-8e85-13f13fecbde8"
  },
  "ashby:openai:eb3b695e-6c60-4875-b8bc-8f4d5d8a9bbb": {
   "company": "OpenAI",
@@ -697,7 +745,7 @@
  "ashby:payabli:4a9af5dd-81ba-48fa-9537-0ac66687072e": {
   "company": "Payabli",
   "first_seen": "2026-12-07T12:45:47.026492+00:00",
-  "outcome": "Shown (fit 6, fintech, 3 yrs, no range, remote US)",
+  "outcome": "Closed",
   "role": "Operations Onboarding Manager",
   "source": "Feed",
   "url": "https://jobs.ashbyhq.com/payabli/4a9af5dd-81ba-48fa-9537-0ac66687072e"
@@ -724,6 +772,14 @@
   "role": "Partnerships Manager",
   "source": "Feed",
   "url": "https://jobs.ashbyhq.com/Perplexity/c26fe76f-68a5-411e-85a2-5c5e8203abf4"
+ },
+ "ashby:perplexity:c7d42b93-1bf9-42bb-a659-1bfdcb4e749c": {
+  "company": "Perplexity",
+  "first_seen": "2026-12-15T12:45:31.569619+00:00",
+  "outcome": "Excluded (not a target title, 5 yrs)",
+  "role": "Program Manager, Onboarding & Learning",
+  "source": "Feed",
+  "url": "https://jobs.ashbyhq.com/perplexity/c7d42b93-1bf9-42bb-a659-1bfdcb4e749c"
  },
  "ashby:perplexity:e916f0c8-5a31-4bb6-b4e3-7c4a64b95fda": {
   "company": "Perplexity",
@@ -2952,6 +3008,54 @@
   "source": "Built In",
   "url": "https://builtin.com/job/customer-success-manager-advertising-retail-search/13320013"
  },
+ "builtin:13330857": {
+  "company": "Tenor",
+  "first_seen": "2026-12-15T12:45:31.569619+00:00",
+  "outcome": "Shown (fit 7, 1d, remote US, $75-95K base, ~1 yr SDR, size unknown, Built In apply)",
+  "role": "Sales Development Rep (AI Startup)",
+  "source": "Built In",
+  "url": "https://www.builtincolorado.com/job/sales-development-rep-ai-startup/13330857"
+ },
+ "builtin:13337843": {
+  "company": "Standard Bots",
+  "first_seen": "2026-12-15T12:45:31.569619+00:00",
+  "outcome": "Low fit (3, industrial robotics must-have, 30-40% travel)",
+  "role": "Customer Success Manager",
+  "source": "Built In",
+  "url": "https://www.builtincolorado.com/job/customer-success-manager/13337843"
+ },
+ "builtin:13350904": {
+  "company": "Omada Health",
+  "first_seen": "2026-12-15T12:45:31.569619+00:00",
+  "outcome": "Shown (fit 8, same as greenhouse:omadahealth:8435153)",
+  "role": "Customer Success Manager - Mid Market",
+  "source": "Built In",
+  "url": "https://www.builtincolorado.com/job/customer-success-manager-mid-market/13350904"
+ },
+ "builtin:13354490": {
+  "company": "Element451",
+  "first_seen": "2026-12-15T12:45:31.569619+00:00",
+  "outcome": "Low fit (3, 4+ yrs SE, 3+ yrs higher ed)",
+  "role": "Solutions Engineer",
+  "source": "Built In",
+  "url": "https://www.builtincolorado.com/job/solutions-engineer/13354490"
+ },
+ "builtin:13365318": {
+  "company": "Versapay",
+  "first_seen": "2026-12-15T12:45:31.569619+00:00",
+  "outcome": "Worth a look (5, <24h, fintech, remote US, $70-90K, 3-5 yrs payments/AR/ERP gap, Built In apply)",
+  "role": "Customer Success Manager, Digital (Payments)",
+  "source": "Built In",
+  "url": "https://www.builtincolorado.com/job/customer-success-manager-digital-payments/13365318"
+ },
+ "builtin:13382812": {
+  "company": "Socket",
+  "first_seen": "2026-12-15T12:45:31.569619+00:00",
+  "outcome": "Shown (fit 6, <24h, remote US, 1+ yr, no pay listed, security domain gap, Built In apply)",
+  "role": "Sales Development Representative",
+  "source": "Built In",
+  "url": "https://www.builtincolorado.com/job/sales-development-representative/13382812"
+ },
  "builtin:9739501": {
   "company": "ArboStar",
   "first_seen": "2026-11-15T12:00:00+00:00",
@@ -3061,6 +3165,14 @@
   "role": "Business Development Representative",
   "source": "Feed",
   "url": "https://job-boards.greenhouse.io/assetwatch/jobs/4761439005"
+ },
+ "greenhouse:assetwatch:4762904005": {
+  "company": "AssetWatch",
+  "first_seen": "2026-12-15T12:45:31.569619+00:00",
+  "outcome": "Shown (fit 7, <24h, US, $96-110K, no years stated, manufacturing domain gap, 1 connection)",
+  "role": "Implementation Manager",
+  "source": "Feed",
+  "url": "https://job-boards.greenhouse.io/assetwatch/jobs/4762904005"
  },
  "greenhouse:billcom:6255594004": {
   "company": "Bill.com",
@@ -3327,6 +3439,14 @@
   "source": "Feed",
   "url": "https://job-boards.greenhouse.io/checkr/jobs/8411552"
  },
+ "greenhouse:checkr:8471496": {
+  "company": "Checkr",
+  "first_seen": "2026-12-15T12:45:31.569619+00:00",
+  "outcome": "Low fit (4, Senior SE, 4+ yrs, enterprise sales cycles)",
+  "role": "Senior Solutions Engineer",
+  "source": "Feed",
+  "url": "https://job-boards.greenhouse.io/checkr/jobs/8471496"
+ },
  "greenhouse:conga:5308376007": {
   "company": "Conga",
   "first_seen": "2026-11-25T12:45:36.352170+00:00",
@@ -3487,6 +3607,14 @@
   "role": "Senior Customer Success Manager, Strategic",
   "source": "Company board",
   "url": "https://job-boards.greenhouse.io/customerio/jobs/8384953"
+ },
+ "greenhouse:databricks:8410762002": {
+  "company": "Databricks",
+  "first_seen": "2026-12-15T12:45:31.569619+00:00",
+  "outcome": "Excluded (learned: never FDE titles)",
+  "role": "AI Engineer - Forward Deployed Engineering",
+  "source": "Feed",
+  "url": "https://job-boards.greenhouse.io/databricks/jobs/8410762002"
  },
  "greenhouse:databricks:8913000002": {
   "company": "Databricks",
@@ -3696,6 +3824,14 @@
   "outcome": "Excluded (posted 2026-10-16)",
   "role": "Business Development Representative, Provider",
   "source": "Built In Colorado"
+ },
+ "greenhouse:garnerhealth:6291536004": {
+  "company": "Garner Health",
+  "first_seen": "2026-12-15T12:45:31.569619+00:00",
+  "outcome": "Shown (fit 7, <24h, healthtech, $135K, 1-3 yrs, location says Remote but tagged unclear, executive-level outbound gap)",
+  "role": "Enterprise Business Development Representative",
+  "source": "Feed",
+  "url": "https://job-boards.greenhouse.io/garnerhealth/jobs/6291536004"
  },
  "greenhouse:gitlab:8932246002": {
   "company": "GitLab",
@@ -3932,6 +4068,14 @@
   "source": "Feed",
   "url": "https://boards.greenhouse.io/justworks/jobs/8404062"
  },
+ "greenhouse:klaviyo:8231770003": {
+  "company": "Klaviyo",
+  "first_seen": "2026-12-15T12:45:31.569619+00:00",
+  "outcome": "Low fit (4, Senior CSM stretch, relocation NYC/SF, size over 1000, 3 connections)",
+  "role": "Sr. Customer Success Manager",
+  "source": "Feed",
+  "url": "https://www.klaviyo.com/careers/jobs/8231770003"
+ },
  "greenhouse:legion:8015155003": {
   "alias": "gh:legion:8015155003",
   "company": "Legion Technologies",
@@ -4009,6 +4153,14 @@
   "role": "Consultant Relations BDR",
   "source": "Feed",
   "url": "https://job-boards.greenhouse.io/omadahealth/jobs/8397950"
+ },
+ "greenhouse:omadahealth:8435153": {
+  "company": "Omada Health",
+  "first_seen": "2026-12-15T12:45:31.569619+00:00",
+  "outcome": "Shown (fit 8, <24h, healthtech, remote US, $122-147K, 2 yrs, onboarding/implementation heavy, size exception)",
+  "role": "Customer Success Manager - Mid Market",
+  "source": "Feed",
+  "url": "https://job-boards.greenhouse.io/omadahealth/jobs/8435153"
  },
  "greenhouse:pandadoc:8438335": {
   "company": "PandaDoc",
@@ -4149,7 +4301,7 @@
  "greenhouse:starburst:5502090008": {
   "company": "Starburst",
   "first_seen": "2026-12-08T12:45:01.517102+00:00",
-  "outcome": "Worth a look (5, $119-146K remote, data/Trino technical depth unverified)",
+  "outcome": "Closed",
   "role": "Onboarding Engineer",
   "source": "Feed",
   "url": "https://job-boards.greenhouse.io/starburst/jobs/5502090008"
@@ -4530,6 +4682,14 @@
   "role": "Solutions Engineering",
   "source": "LinkedIn alert"
  },
+ "li:4477731831": {
+  "company": "Spring Health",
+  "first_seen": "2026-12-15T12:45:31.569619+00:00",
+  "outcome": "Excluded (manager level, NYC)",
+  "role": "Manager, Provider Enablement and Performance",
+  "source": "LinkedIn alert",
+  "url": "https://www.linkedin.com/comm/jobs/view/4477731831/"
+ },
  "li:4478655109": {
   "company": "Spring Health",
   "first_seen": "2026-12-04T12:45:41.685334+00:00",
@@ -4598,6 +4758,14 @@
   "role": "Solutions Consultant",
   "source": "LinkedIn alert",
   "url": "https://careers.lyrahealth.com/job/remote/solutions-consultant/43250/89313701648"
+ },
+ "li:4485627023": {
+  "company": "Pax8",
+  "first_seen": "2026-12-15T12:45:31.569619+00:00",
+  "outcome": "Low fit (4, vendor success not a target track, no pay, size over 1000)",
+  "role": "Vendor Success Specialist (VSS)",
+  "source": "LinkedIn alert",
+  "url": "https://www.linkedin.com/comm/jobs/view/4485627023/"
  },
  "li:4488419201": {
   "company": "Samsara",
@@ -4811,6 +4979,14 @@
   "source": "LinkedIn alert",
   "url": "https://www.linkedin.com/comm/jobs/view/4495445158/"
  },
+ "li:4495735861": {
+  "company": "Spring Health",
+  "first_seen": "2026-12-15T12:45:31.569619+00:00",
+  "outcome": "Excluded (NYC office, strategic tier, same as earlier Spring Health strategic CSM)",
+  "role": "Strategic Customer Success Manager, Payer",
+  "source": "LinkedIn alert",
+  "url": "https://www.linkedin.com/comm/jobs/view/4495735861/"
+ },
  "li:4495873742": {
   "company": "Swooped",
   "first_seen": "2026-11-30T12:45:41.708953+00:00",
@@ -4864,6 +5040,14 @@
   "outcome": "Excluded (unverified, no details)",
   "role": "Customer Success Manager",
   "source": "LinkedIn"
+ },
+ "li:4501789670": {
+  "company": "FreedomPay",
+  "first_seen": "2026-12-15T12:45:31.569619+00:00",
+  "outcome": "Worth a look (5, LinkedIn only - date unclear, payments, 2-5 yrs, PCI/EMV gap, no pay, size likely over 1000)",
+  "role": "Sales Engineer",
+  "source": "LinkedIn alert",
+  "url": "https://www.linkedin.com/comm/jobs/view/4501789670/"
  },
  "li:anthropic-activation-bd": {
   "company": "Anthropic",
@@ -5122,6 +5306,14 @@
   "outcome": "Excluded (no posting found, KC-based, date unclear)",
   "role": "Implementation Manager, SmartConnect",
   "source": "LinkedIn"
+ },
+ "url:talentway-athenahealth-csm-behavioral-health": {
+  "company": "athenahealth",
+  "first_seen": "2026-12-15T12:45:31.569619+00:00",
+  "outcome": "Low fit (3, athenahealth CSM typically 5-7 yrs, size over 1000, not on employer board)",
+  "role": "Customer Success Manager, Behavioral Health",
+  "source": "Talentway",
+  "url": "https://app.talentway.io/matches"
  },
  "url:zocks-solutions-engineer": {
   "company": "Zocks",
