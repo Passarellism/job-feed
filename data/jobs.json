@@ -25,7 +25,7 @@
   "remote": true,
   "url": "https://jobs.ashbyhq.com/plaid/19f01e49-1284-42a7-88e2-c6d60a3c531e",
   "posted": "2026-12-10T18:19:30.497000+00:00",
-  "comp": "$172,200 – $225,960 • Offers Equity • Offers Commission",
+  "comp": "$246K – $322.8K • Offers Equity • Offers Commission",
   "ats": "ashby",
   "location_tag": "remote-US",
   "company_tags": [
@@ -34,6 +34,24 @@
   ],
   "connections": 0,
   "first_seen": "2026-12-11T04:27:13.743881+00:00"
+ },
+ {
+  "id": "ashby:ramp:59d37975-3e84-4d55-adb7-11dccf97ad88",
+  "company": "Ramp",
+  "title": "Sales Development Representative | New Grad",
+  "location": "New York, NY (HQ) | San Francisco, CA | Remote (US) | Miami, FL | New York City, NY, USA",
+  "remote": true,
+  "url": "https://jobs.ashbyhq.com/ramp/59d37975-3e84-4d55-adb7-11dccf97ad88",
+  "posted": "2026-12-16T18:10:46.344000+00:00",
+  "comp": "$68K – $104.5K • Offers Equity • Offers Commission • 70/30 split",
+  "ats": "ashby",
+  "location_tag": "remote-US",
+  "company_tags": [
+   "fintech",
+   "linkedin-follow"
+  ],
+  "connections": 6,
+  "first_seen": "2026-12-16T20:18:53.859408+00:00"
  },
  {
   "id": "ashby:ramp:a28ae194-7b53-40b6-be8d-bd2c63859465",
@@ -108,13 +126,13 @@
   "first_seen": "2026-12-11T04:27:13.743881+00:00"
  },
  {
-  "id": "greenhouse:brex:8963126002",
+  "id": "greenhouse:brex:8963127002",
   "company": "Brex",
   "title": "Mid-Market Customer Success Manager",
-  "location": "San Francisco, California, United States | New York, NY | Salt Lake City, UT | San Francisco, CA | Seattle, WA | Vancouver | Seattle, Washington, United States | New York, NY | Salt Lake City, UT | San Francisco, CA | Seattle, WA | Vancouver | New York, New York, United States | New York, NY | Salt Lake City, UT | San Francisco, CA | Seattle, WA | Vancouver",
+  "location": "New York, New York, United States | New York, NY | Salt Lake City, UT | San Francisco, CA | Seattle, WA | Vancouver | San Francisco, California, United States | New York, NY | Salt Lake City, UT | San Francisco, CA | Seattle, WA | Vancouver | Seattle, Washington, United States | New York, NY | Salt Lake City, UT | San Francisco, CA | Seattle, WA | Vancouver",
   "remote": null,
-  "url": "https://www.brex.com/careers/8963126002?gh_jid=8963126002",
-  "posted": "2026-12-07T16:20:53+00:00",
+  "url": "https://www.brex.com/careers/8963127002?gh_jid=8963127002",
+  "posted": "2026-12-07T16:21:31+00:00",
   "comp": "$132,888 to $166,110",
   "ats": "greenhouse",
   "location_tag": "relocation-NYC/SF",
@@ -123,7 +141,7 @@
    "linkedin-follow"
   ],
   "connections": 0,
-  "first_seen": "2026-12-08T22:26:05.956210+00:00"
+  "first_seen": "2026-12-10T01:32:11.671603+00:00"
  },
  {
   "id": "greenhouse:brex:8981943002",
@@ -144,14 +162,14 @@
   "first_seen": "2026-12-11T04:27:13.743881+00:00"
  },
  {
-  "id": "greenhouse:brex:8974950002",
+  "id": "greenhouse:brex:8974935002",
   "company": "Brex",
   "title": "Senior Solutions Consultant",
-  "location": "Vancouver, British Columbia, Canada | New York, NY | San Francisco, CA | Seattle, WA | Vancouver | Seattle, Washington, United States | New York, NY | San Francisco, CA | Seattle, WA | Vancouver | New York, New York, United States | New York, NY | San Francisco, CA | Seattle, WA | Vancouver | San Francisco, California, United States | New York, NY | San Francisco, CA | Seattle, WA | Vancouver",
+  "location": "San Francisco, California, United States | New York, NY | San Francisco, CA | Seattle, WA | Vancouver | Vancouver, British Columbia, Canada | New York, NY | San Francisco, CA | Seattle, WA | Vancouver | New York, New York, United States | New York, NY | San Francisco, CA | Seattle, WA | Vancouver | Seattle, Washington, United States | New York, NY | San Francisco, CA | Seattle, WA | Vancouver",
   "remote": null,
-  "url": "https://www.brex.com/careers/8974950002?gh_jid=8974950002",
-  "posted": "2026-12-07T20:46:47+00:00",
-  "comp": "$170,400 to $213,000",
+  "url": "https://www.brex.com/careers/8974935002?gh_jid=8974935002",
+  "posted": "2026-12-07T20:42:05+00:00",
+  "comp": "$192,552 to $240,690",
   "ats": "greenhouse",
   "location_tag": "relocation-NYC/SF",
   "company_tags": [
@@ -159,7 +177,7 @@
    "linkedin-follow"
   ],
   "connections": 0,
-  "first_seen": "2026-12-10T01:32:11.671603+00:00"
+  "first_seen": "2026-12-08T22:26:05.956210+00:00"
  },
  {
   "id": "ashby:oyster:d1c2fd35-b909-4d39-919d-a6d1eec913e9",
@@ -313,6 +331,23 @@
   ],
   "connections": 0,
   "first_seen": "2026-12-11T04:27:13.743881+00:00"
+ },
+ {
+  "id": "ashby:secureframe:711b25ca-65a9-4c65-aa8b-3fb66c0d50fa",
+  "company": "Secureframe",
+  "title": "Customer Success Manager, Federal",
+  "location": "New York, NY | New York, New York, United States",
+  "remote": true,
+  "url": "https://jobs.ashbyhq.com/secureframe/711b25ca-65a9-4c65-aa8b-3fb66c0d50fa",
+  "posted": "2026-12-16T18:10:01.161000+00:00",
+  "comp": "$115K – $140K",
+  "ats": "ashby",
+  "location_tag": "remote-US",
+  "company_tags": [
+   "saas"
+  ],
+  "connections": 0,
+  "first_seen": "2026-12-16T20:18:53.859408+00:00"
  },
  {
   "id": "ashby:hex:977eca81-fdff-40f5-93df-8a0a1ffd56a8",
@@ -626,6 +661,23 @@
   "first_seen": "2026-12-16T05:03:11.313730+00:00"
  },
  {
+  "id": "greenhouse:datadog:8460526",
+  "company": "Datadog",
+  "title": "Senior Enterprise Customer Success Manager",
+  "location": "Chicago, Illinois, USA; Denver, Colorado, USA | Chicago | Denver",
+  "remote": null,
+  "url": "https://careers.datadoghq.com/detail/8460526/?gh_jid=8460526",
+  "posted": "2026-12-16T14:11:11+00:00",
+  "comp": "$110,000 — $130,000",
+  "ats": "greenhouse",
+  "location_tag": "CO",
+  "company_tags": [
+   "saas"
+  ],
+  "connections": 2,
+  "first_seen": "2026-12-16T20:18:53.859408+00:00"
+ },
+ {
   "id": "greenhouse:datadog:8443291",
   "company": "Datadog",
   "title": "Senior Partner Manager - Channels (PubSec Distribution)",
@@ -675,23 +727,6 @@
   ],
   "connections": 0,
   "first_seen": "2026-12-12T04:15:03.834159+00:00"
- },
- {
-  "id": "ashby:modal:b803aa07-a634-4424-b131-0fc27ff29db5",
-  "company": "Modal",
-  "title": "Business Development Representative",
-  "location": "San Francisco | San Francisco, California, USA",
-  "remote": false,
-  "url": "https://jobs.ashbyhq.com/modal/b803aa07-a634-4424-b131-0fc27ff29db5",
-  "posted": "2026-12-07T23:17:54.862000+00:00",
-  "comp": "$100K – $130K • Offers Equity • Offers Commission",
-  "ats": "ashby",
-  "location_tag": "relocation-NYC/SF",
-  "company_tags": [
-   "saas"
-  ],
-  "connections": 0,
-  "first_seen": "2026-12-08T00:32:58.470138+00:00"
  },
  {
   "id": "ashby:elevenlabs:09936411-899b-466d-aae7-54f6873caea0",
@@ -853,6 +888,24 @@
   "first_seen": "2026-12-12T04:15:03.834159+00:00"
  },
  {
+  "id": "greenhouse:toast:8429993",
+  "company": "Toast",
+  "title": "GTM Engineer, Payments",
+  "location": "Remote, US | Remote - USA",
+  "remote": null,
+  "url": "https://careers.toasttab.com/jobs?gh_jid=8429993",
+  "posted": "2026-12-16T19:16:48+00:00",
+  "comp": "$128,000 — $205,000",
+  "ats": "greenhouse",
+  "location_tag": "remote-US",
+  "company_tags": [
+   "saas",
+   "linkedin-follow"
+  ],
+  "connections": 2,
+  "first_seen": "2026-12-16T20:18:53.859408+00:00"
+ },
+ {
   "id": "greenhouse:toast:8477194",
   "company": "Toast",
   "title": "Onboarding Consultant III, Enterprise Hotels",
@@ -887,6 +940,24 @@
   ],
   "connections": 2,
   "first_seen": "2026-12-16T05:03:11.313730+00:00"
+ },
+ {
+  "id": "greenhouse:tines:6296215004",
+  "company": "Tines",
+  "title": "Senior Customer Success Engineer - East/Central",
+  "location": "United States",
+  "remote": null,
+  "url": "https://job-boards.greenhouse.io/tines/jobs/6296215004",
+  "posted": "2026-12-16T16:36:26+00:00",
+  "comp": "",
+  "ats": "greenhouse",
+  "location_tag": "US",
+  "company_tags": [
+   "saas",
+   "linkedin-follow"
+  ],
+  "connections": 0,
+  "first_seen": "2026-12-16T20:18:53.859408+00:00"
  },
  {
   "id": "greenhouse:omadahealth:8435153",
@@ -974,6 +1045,24 @@
   ],
   "connections": 0,
   "first_seen": "2026-12-13T02:58:30.641633+00:00"
+ },
+ {
+  "id": "greenhouse:garnerhealth:6295944004",
+  "company": "Garner Health",
+  "title": "Client Success Executive, Jumbo Market  – Central/Midwest",
+  "location": "Remote",
+  "remote": null,
+  "url": "https://job-boards.greenhouse.io/garnerhealth/jobs/6295944004",
+  "posted": "2026-12-16T19:19:26+00:00",
+  "comp": "$160,000 - $188,000",
+  "ats": "greenhouse",
+  "location_tag": "remote-unclear",
+  "company_tags": [
+   "healthtech",
+   "linkedin-follow"
+  ],
+  "connections": 0,
+  "first_seen": "2026-12-16T20:18:53.859408+00:00"
  },
  {
   "id": "greenhouse:garnerhealth:6291536004",
@@ -1114,6 +1203,40 @@
   ],
   "connections": 0,
   "first_seen": "2026-12-12T04:15:03.834159+00:00"
+ },
+ {
+  "id": "ashby:assorthealth:1985cc04-e4df-4701-b7e1-4d07780ee0ad",
+  "company": "Assort Health",
+  "title": "Senior Solutions Engineer",
+  "location": "Remote, USA | United States",
+  "remote": true,
+  "url": "https://jobs.ashbyhq.com/assorthealth/1985cc04-e4df-4701-b7e1-4d07780ee0ad",
+  "posted": "2026-12-16T18:22:58.856000+00:00",
+  "comp": "$190K – $240K • Offers Equity",
+  "ats": "ashby",
+  "location_tag": "remote-US",
+  "company_tags": [
+   "linkedin-follow"
+  ],
+  "connections": 0,
+  "first_seen": "2026-12-16T20:18:53.859408+00:00"
+ },
+ {
+  "id": "ashby:merge:7a464e87-111a-4a24-b92f-8851296521df",
+  "company": "Merge",
+  "title": "Customer Success Manager, Velocity",
+  "location": "New York, NY | New York, New York, United States",
+  "remote": false,
+  "url": "https://jobs.ashbyhq.com/merge/7a464e87-111a-4a24-b92f-8851296521df",
+  "posted": "2026-12-16T15:26:49.343000+00:00",
+  "comp": "$110,000-$125,000",
+  "ats": "ashby",
+  "location_tag": "relocation-NYC/SF",
+  "company_tags": [
+   "linkedin-follow"
+  ],
+  "connections": 0,
+  "first_seen": "2026-12-16T20:18:53.859408+00:00"
  },
  {
   "id": "ashby:perplexity:c26fe76f-68a5-411e-85a2-5c5e8203abf4",
@@ -1269,10 +1392,27 @@
   "first_seen": "2026-12-16T05:03:11.313730+00:00"
  },
  {
+  "id": "greenhouse:databricks:8971681002",
+  "company": "Databricks",
+  "title": "Senior Forward Deployed Engineer (Retail)",
+  "location": "Atlanta, Georgia; Austin, Texas; Boston, Massachusetts; Chicago, Illinois; Connecticut; Dallas, Texas; Denver, Colorado; Detroit, Michigan; Florida, United States; Indiana; Kansas City, Missouri; Los Angeles, California; Minnesota; Nevada; New Jersey; New Mexico; New York City, New York; Ohio; Phoenix, Arizona; San Francisco, California; Wisconsin | Remote - California",
+  "remote": null,
+  "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8971681002",
+  "posted": "2026-12-07T19:45:13+00:00",
+  "comp": "$152,900 — $210,155",
+  "ats": "greenhouse",
+  "location_tag": "CO",
+  "company_tags": [
+   "linkedin-follow"
+  ],
+  "connections": 0,
+  "first_seen": "2026-12-08T00:32:58.470138+00:00"
+ },
+ {
   "id": "greenhouse:databricks:8979820002",
   "company": "Databricks",
   "title": "Sr. Forward Deployed Engineer (Financial Services)",
-  "location": "Philadelphia, Pennsylvania | Remote - California | Central - United States | Remote - California | Atlanta, Georgia | Remote - California | Dallas, Texas | Remote - California | Boston, Massachusetts | Remote - California | Chicago, Illinois | Remote - California",
+  "location": "Philadelphia, Pennsylvania | Remote - California | Atlanta, Georgia | Remote - California | Dallas, Texas | Remote - California | Chicago, Illinois | Remote - California | Central - United States | Remote - California | Boston, Massachusetts | Remote - California",
   "remote": null,
   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8979820002",
   "posted": "2026-12-16T00:09:36+00:00",
@@ -1335,23 +1475,6 @@
   ],
   "connections": 1,
   "first_seen": "2026-12-08T22:26:05.956210+00:00"
- },
- {
-  "id": "greenhouse:sumologic:8444002",
-  "company": "Sumo Logic",
-  "title": "Senior Solutions Engineer",
-  "location": "Remote USA | United States",
-  "remote": null,
-  "url": "https://job-boards.greenhouse.io/sumologic/jobs/8444002",
-  "posted": "2026-12-16T00:00:07+00:00",
-  "comp": "$136,000 - $160,000",
-  "ats": "greenhouse",
-  "location_tag": "remote-US",
-  "company_tags": [
-   "linkedin-follow"
-  ],
-  "connections": 0,
-  "first_seen": "2026-12-16T05:03:11.313730+00:00"
  },
  {
   "id": "greenhouse:klaviyo:8231770003",

@@ -1,209 +1,142 @@
 [
  {
-  "id": "greenhouse:databricks:8984921002",
-  "company": "Databricks",
-  "title": "Forward Deployed Engineer",
-  "location": "Atlanta, Georgia; Austin, Texas; Bellevue, Washington; Boston, Massachusetts; Chicago, Illinois; Dallas, Texas; Denver, Colorado; Los Angeles, California; Mountain View, California; New York City, New",
-  "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8984921002",
-  "posted": "2026-12-16T01:37:45+00:00",
-  "comp": "$139,000 — $208,000",
-  "location_tag": "CO",
-  "company_tags": [
-   "linkedin-follow"
-  ],
-  "connections": 0,
-  "first_seen": "2026-12-16T05:03:11.313730+00:00",
-  "years": 5,
-  "excerpt": "P-1638 \n As a Forward Deployed Engineer (FDE), you will work with customers to build and productionize solutions to their data & AI challenges using the Databricks platform. You will own the architecture, lead design decisions, and implement end-to-end systems spanning data engineering, AI, and application development. We work cross-functionally to shape long-term strategic priorities and initiatives alongside engineering, product, and developer relations. FDEs deliver with customer empathy, integrating with client systems, training, and other technical needs to help customers get most value out of their data. \n This is a hands-on, customer-facing role for builders who thrive at the intersection of technology and business impact. The ideal candidate combines engineering expertise with adaptability, curiosity, and a passion for working with customers and teammates to solve complex problems that drive measurable outcomes. FDEs are billable and know how to complete projects according to specification with exceptional customer empathy.\n The impact you will have:\n Production Solution Delivery : Lead impactful customer technical projects by delivering production-grade systems, designing and building reference architectures, custom applications and data ingestion and ML/AI model integration\n Transformational Impact : Guide strategic customers as they implement transformational big data projects including end-to-end design, build and deployment of industry-leading big data and AI app"
- },
- {
-  "id": "greenhouse:databricks:8979820002",
-  "company": "Databricks",
-  "title": "Sr. Forward Deployed Engineer (Financial Services)",
-  "location": "Philadelphia, Pennsylvania | Remote - California | Central - United States | Remote - California | Atlanta, Georgia | Remote - California | Dallas, Texas | Remote - California | Boston, Massachusetts ",
-  "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8979820002",
-  "posted": "2026-12-16T00:09:36+00:00",
-  "comp": "$182,000 — $250,208",
+  "id": "greenhouse:garnerhealth:6295944004",
+  "company": "Garner Health",
+  "title": "Client Success Executive, Jumbo Market  – Central/Midwest",
+  "location": "Remote",
+  "url": "https://job-boards.greenhouse.io/garnerhealth/jobs/6295944004",
+  "posted": "2026-12-16T19:19:26+00:00",
+  "comp": "$160,000 - $188,000",
   "location_tag": "remote-unclear",
   "company_tags": [
+   "healthtech",
    "linkedin-follow"
   ],
   "connections": 0,
-  "first_seen": "2026-12-16T05:03:11.313730+00:00",
-  "years": 6,
-  "excerpt": "CSQ327R59\n As a Forward Deployed Engineer (FDE) you will work with customers to build and productionize solutions to their data & AI challenges using the Databricks platform. You will own the architecture, lead design decisions, and implement end-to-end systems spanning data engineering, AI, and application development. We work cross-functionally to shape long-term strategic priorities and initiatives alongside engineering, product, and developer relations. FDEs deliver with customer empathy, integrating with client systems, training, and other technical needs to help customers get most value out of their data. \n This is a hands-on, customer-facing role for builders who thrive at the intersection of technology and business impact. The ideal candidate combines engineering expertise with adaptability, curiosity, and a passion for working with customers and teammates to solve complex problems that drive measurable outcomes. FDEs are billable and know how to complete projects according to specification with exceptional customer empathy.\n The impact you will have:\n Production Solution Delivery: Lead impactful customer technical projects by delivering production-grade systems, designing and building reference architectures, custom applications and data ingestion and ML/AI model integration\n Transformational Impact: Guide strategic customers as they implement transformational big data projects including end-to-end design, build and deployment of industry-leading big data and AI appl"
+  "first_seen": "2026-12-16T20:18:53.859408+00:00",
+  "years": 7,
+  "excerpt": "What you’ll be part of \n Garner is on a mission to transform the U.S. healthcare system — and we’re the only proven player doing exactly that. We partner with employers to redesign how healthcare works: applying 550+ proprietary clinical metrics across 80+ specialties to a dataset of 320M+ patients to identify the best-performing doctors, then using compelling incentives to steer members to the ca\n...\nskills\n Has the ability to work in an ambiguous, rapidly evolving, and fast-paced startup environment with notable upside\n Expert at identifying and partnering with internal stakeholders to resolve client and member issues; experienced in working with internal executives on large client initiatives\n Possesses a proven track record of curiosity and independent problem-solving, both when na"
  },
  {
-  "id": "greenhouse:sumologic:8444002",
-  "company": "Sumo Logic",
-  "title": "Senior Solutions Engineer",
-  "location": "Remote USA | United States",
-  "url": "https://job-boards.greenhouse.io/sumologic/jobs/8444002",
-  "posted": "2026-12-16T00:00:07+00:00",
-  "comp": "$136,000 - $160,000",
-  "location_tag": "remote-US",
-  "company_tags": [
-   "linkedin-follow"
-  ],
-  "connections": 0,
-  "first_seen": "2026-12-16T05:03:11.313730+00:00",
-  "years": 3,
-  "excerpt": "Manager Mid-Market Solution Engineering\n Location: Major Metro\n As a Sumo Logic Manager of Mid-Market Solution Engineering, you will recruit and build teams of world-class Solution Engineers (a.k.a. Sales Engineers), work directly with Sales Management in a hyper-growth sales organization’s campaigns and be part of a leadership team that is on the cutting edge of what a modern Solution Engineering\n...\nRequirements \n 3+ years of experience leading Presales teams across a varied geography\n Sales history in Value Selling to Enterprise customers\n Domain knowledge in the Observability and/or Security\n Deep experience partnering with Customer Success to drive adoption and expansion in the existing customer base\n Strong written and verbal communication skills, as well as business and technical acumen, are a must.\n A broad background in technical infrastructure, including servers, networking devices, and storage is very desirable\n Experience in successful start-ups in the area of log management and security is strongly preferred.\n Ability to travel up to up to 40%\n What we do: \n We are a cloud-native SaaS machine data analytics platform, solving complex monitoring problems for DevOps, SecOps and ITOps teams. Customers love our product because it allows them to easily monitor and optimize their mission critical, large scale applications.\n Massive Scale: \n Our microservices architecture in AWS ingests hundreds of terabytes daily across many geographic regions. Millions of queries a day"
- },
- {
-  "id": "ashby:openai:795dbbc9-998d-4c9e-885a-5598553a186c",
-  "company": "OpenAI",
-  "title": "Data Scientist, Forward Deployed Engineering",
-  "location": "San Francisco | San Francisco, California, United States",
-  "url": "https://jobs.ashbyhq.com/openai/795dbbc9-998d-4c9e-885a-5598553a186c",
-  "posted": "2026-12-15T23:15:39.588000+00:00",
-  "comp": "$347K – $445K • Offers Equity",
+  "id": "greenhouse:toast:8429993",
+  "company": "Toast",
+  "title": "GTM Engineer, Payments",
+  "location": "Remote, US | Remote - USA",
+  "url": "https://careers.toasttab.com/jobs?gh_jid=8429993",
+  "posted": "2026-12-16T19:16:48+00:00",
+  "comp": "$128,000 — $205,000",
   "location_tag": "remote-US",
   "company_tags": [
    "saas",
    "linkedin-follow"
   ],
-  "connections": 0,
-  "first_seen": "2026-12-16T05:03:11.313730+00:00",
-  "years": 7,
-  "excerpt": "About the role\nOpenAI’s Forward Deployed Engineering team plays a central role in our enterprise business. Forward Deployed Engineers (FDEs) work alongside customers’ business and engineering teams to identify where AI can improve their operations, then design, build, and deploy applications using OpenAI models.\nOn our Go-to-Market Data Science team, you’ll be a strategic partner to FDE leadership\n...\nyou have:\n - 7+ years in data science or a related quantitative role, with experience using analysis to guide business decisions.\n - Strong applied statistics and causal inference skills. You know when methods like propensity score matching are useful and when a small sample or a poor comparison makes an estimate unreliable.\n - Fluency in SQL and Python and experience turning messy operational records into reliable datasets that update automatically.\n - A track record of earning trust with technical teams and explaining complex findings to leaders in clear, compelling terms.\nAbout OpenAI\nOpenAI is an AI research and deployment company dedicated to ensuring that general-purpose artificial intelligence benefits all of humanity. We push the boundaries of the capabilities of AI systems and seek to safely deploy them to the world through our products. AI is an extremely powerful tool that must be created with safety and human needs at its core, and to achieve our mission, we must encompass and value the many different perspectives, voices, and experiences that form the full spectrum "
+  "connections": 2,
+  "first_seen": "2026-12-16T20:18:53.859408+00:00",
+  "years": 2,
+  "excerpt": "Toast creates technology to help restaurants and local businesses succeed in a digital world, helping business owners operate, increase sales, engage customers, and keep employees happy.\n The Payments Team is responsible for setting competitive payments rates for customers, optimizing pricing, and running the strategy and operations behind it. We work closely with Sales, Customer Success, Product and Finance.\n As the Payments GTM Engineer Lead you will own the redesign of how the Payments team works. You will map our processes end to end, decide what to automate, and build the solutions yourself using AI tools and Toast's data and workflow systems. This is a builder role: you will prototype quickly, ship to production, measure the impact, and harden what works. Our goal is an agentic, human-in-the-loop operating model: AI handles the routine, repeatable work, and our people focus on judgment, customers and complex deals.\n A day in the life (Responsibilities) \n Own the transformation roadmap: Document the team's core processes, size the manual effort in each, and prioritize automation by impact, risk and effort, with a roadmap agreed with Payments leadership in your first 90 days.\n Build and ship automation: Design and deliver AI-assisted workflows, agents and internal tools for payments pricing analysis, payments deal support, reporting and operational requests, with several in daily use by the team within your first year.\n Redesign processes, not only tools: Simplify or remo"
  },
  {
-  "id": "ashby:linear:a8041e0e-350e-47d0-9190-454089216fb8",
-  "company": "Linear",
-  "title": "Solutions Engineer",
-  "location": "North America | United States",
-  "url": "https://jobs.ashbyhq.com/linear/a8041e0e-350e-47d0-9190-454089216fb8",
-  "posted": "2026-12-15T22:12:25.737000+00:00",
-  "comp": "",
+  "id": "ashby:assorthealth:1985cc04-e4df-4701-b7e1-4d07780ee0ad",
+  "company": "Assort Health",
+  "title": "Senior Solutions Engineer",
+  "location": "Remote, USA | United States",
+  "url": "https://jobs.ashbyhq.com/assorthealth/1985cc04-e4df-4701-b7e1-4d07780ee0ad",
+  "posted": "2026-12-16T18:22:58.856000+00:00",
+  "comp": "$190K – $240K • Offers Equity",
+  "location_tag": "remote-US",
+  "company_tags": [
+   "linkedin-follow"
+  ],
+  "connections": 0,
+  "first_seen": "2026-12-16T20:18:53.859408+00:00",
+  "years": 1,
+  "excerpt": "BUILDING HEALTHCARE THAT REMEMBERS \nEvery time you call a doctor's office, the system forgets you the moment you hang up. You wait on hold, explain everything from scratch, get bounced between lines, and hope someone follows up. Everyone has felt this. No one should have to. \nAt Assort Health, we're building one continuous conversation for every patient. An AI agent that knows who you are, remembe\n...\nWHAT YOU'LL BRING\n - 5+ years of pre-sales experience, with a track record of leading large, complex, cross-functional engagements; comfortable with a 70:30 comp split.\n - 1-3 years of healthcare or healthcare-technology experience (e.g., former healthcare operator or clinician, worked for a healthcare technology company such as an EHR, PMS, etc.)\n - High sales acumen and executive presence on customer calls, with strong discovery and objection handling.\n - Strong technical depth with the ability to translate complex concepts and drive consensus across multidisciplinary teams.\n - Experience managing, integrating, or implementing healthcare technology (PMS, RCM, EHR, Patient Engagement) or enterprise systems (ERP, CDP, CRM).\n - A strong sense of ownership, curiosity, and adaptability, with comfort operating in dynamic, high-growth environments and context-switching across priorities.\n - Must be able to overlap with PST hours as needed.\n - Expectation to travel up to 50% if neede"
+ },
+ {
+  "id": "ashby:ramp:59d37975-3e84-4d55-adb7-11dccf97ad88",
+  "company": "Ramp",
+  "title": "Sales Development Representative | New Grad",
+  "location": "New York, NY (HQ) | San Francisco, CA | Remote (US) | Miami, FL | New York City, NY, USA",
+  "url": "https://jobs.ashbyhq.com/ramp/59d37975-3e84-4d55-adb7-11dccf97ad88",
+  "posted": "2026-12-16T18:10:46.344000+00:00",
+  "comp": "$68K – $104.5K • Offers Equity • Offers Commission • 70/30 split",
+  "location_tag": "remote-US",
+  "company_tags": [
+   "fintech",
+   "linkedin-follow"
+  ],
+  "connections": 6,
+  "first_seen": "2026-12-16T20:18:53.859408+00:00",
+  "years": 4,
+  "excerpt": "ABOUT RAMP\nRamp is building the smart infrastructure for finance teams, embedded in the transaction flow of every dollar a business spends. We automate how over $275B in annualized spend flows in and out of 85,000+ companies: authorizing payments, flagging risk, categorizing spend, and closing books.\nThe problems are high-stakes, data-dense, and unforgiving.\nWe hire people with high agency and hig\n...\nskills\n - Excellent listening skills and energetic phone presence\n - High level of comfort with sales, prospecting and marketing tools & processes\n - Dedication to tracking and improving performance and efficiency on a daily basis\n - Deep interest in understanding business challenges\n - Sense of entrepreneurship: a self-starter with a high sense of urgency and ability to work within undefined processes\nNICE TO HAVES\n - Prior experience with customer-facing and/or sales roles\n - Prior CRM experience (preferably Salesforce)\n - Experience with financial services sales\n - Experience at a high-growth startup\n - Ability to understand financial services\nPlease note: This application is for students graduating in 2027 who are seeking a full-time opportunity after graduation. If you have already graduated, please apply to one of our other pipelines, such as Sales Development Representative (Commercial) or Sales Development Representative (Mid-Market).\nBENEFITS AVAILABLE TO ALL FULL-TIME RAMP EMPLOYEES (GLOBAL)\n - Flexible PTO\n - Centralized home-office equipment ordering\n - Health and we"
+ },
+ {
+  "id": "ashby:secureframe:711b25ca-65a9-4c65-aa8b-3fb66c0d50fa",
+  "company": "Secureframe",
+  "title": "Customer Success Manager, Federal",
+  "location": "New York, NY | New York, New York, United States",
+  "url": "https://jobs.ashbyhq.com/secureframe/711b25ca-65a9-4c65-aa8b-3fb66c0d50fa",
+  "posted": "2026-12-16T18:10:01.161000+00:00",
+  "comp": "$115K – $140K",
   "location_tag": "remote-US",
   "company_tags": [
    "saas"
   ],
   "connections": 0,
-  "first_seen": "2026-12-16T05:03:11.313730+00:00",
-  "years": 2,
-  "excerpt": "At Linear, we're building the product development system for teams and agents. AI is fundamentally changing how software gets built, and we’re shaping the tools this new era requires.\nFounded in 2019, Linear has become the platform of choice for more than 50,000 companies (including OpenAI, Coinbase, and Ramp) to plan, build, and ship their products. Today, our team is distributed across North Ame\n...\nWhat we’re looking for\n - 2+ years in a Solutions Engineering, Pre-Sales, or similar role at a high-growth SaaS company, with experience supporting enterprise-scale deals.\n - Strong hands-on experience with OAuth2 and GraphQL, data migrations, and product integrations\n - Excellent communication skills—able to present complex technical concepts clearly to both engineers and executives\n - Experience with Github and git; Linear and/or Jira strongly preferred\n - Proven ability to build realistic, scalable demo environments and troubleshoot production issues\n - CS degree or engineering background strongly preferred\n - Collaborative mindset with experience partnering across Sales, Product, and Customer Success teams\n - Comfort with SQL and scripting (e.g., Python or JavaScript)\nWhat we offer\nWe're a small, focused team that cares deeply about the quality of our work and the people we do it with. Here's what you can expect:\n - Competitive salary and equity\n - Employee-friendly equity terms including early exercise in the US and extended exercise windows\n - Daily meal and coffee stipend"
+  "first_seen": "2026-12-16T20:18:53.859408+00:00",
+  "years": null,
+  "excerpt": "ABOUT SECUREFRAME\nSecureframe helps organizations build, automate, and prove trust through modern security, compliance, and risk programs. Our platform helps customers manage evidence, policies, controls, vendors, personnel, assets, and audit readiness across frameworks including SOC 2, ISO 27001, NIST 800-171, CMMC, and FedRAMP.\nWe are expanding deeper into the federal market with CMMC and FedRAMP. For defense contractors, CMMC is the path to winning or retaining contracts with the Department of Defense, primes, and aerospace and defense companies. For cloud software companies, FedRAMP authorization is what lets them sell to federal agencies and the contractors that handle federal data. In both cases, compliance decides who wins the work. Our opportunity is to make CMMC and FedRAMP faster, clearer, and more operational for companies that cannot afford to turn a lean team into a full-time compliance department.\nABOUT THE ROLE\nThe Customer Success Manager, Federal owns a book of defense and federal customers from the close of the sale through implementation, renewal, and expansion. Your customers are defense contractors working toward CMMC Level 1 or 2 and cloud software companies pursuing FedRAMP authorization.\nYou'll be the customer's main point of contact from kickoff, working alongside Implementation while their environment is scoped and the platform is configured. You'll keep their readiness moving, spot risk early, and make sure they reach assessment with their evidence,"
  },
  {
-  "id": "greenhouse:newrelic:5497796008",
-  "company": "New Relic",
-  "title": "Solutions Consultant II",
-  "location": "Denver, Colorado, USA; Las Vegas, Nevada, USA; Los Angeles, California, USA; Phoenix, Arizona, USA; Portland, Oregon, USA; Salt Lake City, Utah, USA; San Diego, California, USA; San Francisco, Califor",
-  "url": "https://job-boards.greenhouse.io/newrelic/jobs/5497796008",
-  "posted": "2026-12-15T19:31:15+00:00",
-  "comp": "$177,000 — $221,000",
+  "id": "greenhouse:tines:6296215004",
+  "company": "Tines",
+  "title": "Senior Customer Success Engineer - East/Central",
+  "location": "United States",
+  "url": "https://job-boards.greenhouse.io/tines/jobs/6296215004",
+  "posted": "2026-12-16T16:36:26+00:00",
+  "comp": "",
+  "location_tag": "US",
+  "company_tags": [
+   "saas",
+   "linkedin-follow"
+  ],
+  "connections": 0,
+  "first_seen": "2026-12-16T20:18:53.859408+00:00",
+  "years": 8,
+  "excerpt": "Tines is the complete environment for enterprise AI, trusted by organizations like Reddit, SAP, Mars, Fin, and Headspace. Tines gives all teams a safe, scalable way to turn their expertise into software, whatever their technical background.\n Since its founding in 2018, Tines has enabled over 600 enterprise customers to run their most important work, where reliability and security aren't optional. From IT and business operations to security and beyond, Tines empowers teams to build apps, agents and automations to solve complex problems and bring their ideas to life.\n Founded by Eoin Hinchy and Thomas Kinsella and co-headquartered in Dublin and Boston, Tines is truly agnostic and helps organizations bring their entire technology stack – any model, any tool, any system, any infrastructure – together.\n At Tines, we're driven by our values of Simplicity, Speed, and Soundness. We're committed to delivering exceptional customer experiences while fostering a company culture that nurtures individual curiosity, growth, and integrity. We’re excited about what’s next, and we’re looking for others to join us on our journey.\n This is a remote role that must be based in EST or CST. \n As a key member of our global Customer Success organization, the Senior Customer Success Engineer acts as a strong technical expert at Tines and helps customers understand the value of workflow automation across their organization and how to use Tines to realize that value. Your role will allow you to work clos"
+ },
+ {
+  "id": "ashby:merge:7a464e87-111a-4a24-b92f-8851296521df",
+  "company": "Merge",
+  "title": "Customer Success Manager, Velocity",
+  "location": "New York, NY | New York, New York, United States",
+  "url": "https://jobs.ashbyhq.com/merge/7a464e87-111a-4a24-b92f-8851296521df",
+  "posted": "2026-12-16T15:26:49.343000+00:00",
+  "comp": "$110,000-$125,000",
+  "location_tag": "relocation-NYC/SF",
+  "company_tags": [
+   "linkedin-follow"
+  ],
+  "connections": 0,
+  "first_seen": "2026-12-16T20:18:53.859408+00:00",
+  "years": 1,
+  "excerpt": "Merge is the connectivity layer for AI. Frontier AI labs, Fortune 500 enterprises, and fast-growing software companies use Merge to connect AI to the tools and data it needs to do real work.\nOur platform has two product lines. Merge for Products gives teams shipping AI features everything they need in one setup: integrations with their customers' systems, secure tools for agents, and routing across the major LLMs. Merge for Workforce helps IT and security leaders bring AI to every employee safely, pushing approved models, tools, and skills into Claude, ChatGPT, Cursor, and more, with identity, audit logs, and spend visibility on every call. Our Universal Context Layer gives those AI tools permission-aware access to company knowledge, so agents stop starting from scratch.\nThousands of companies, including OpenAI, Perplexity, Dropbox, Zoom, Runway, and Factory, trust Merge to ship AI faster, govern it at scale, and save engineering resources so they can focus on their core product.\nMerge is looking for a Velocity Customer Success Manager to help lay the foundations for repeatable and consistent revenue growth. You should be driven, adaptable to change and creative as you help us test out new ideas and find what works in the pursuit of building a truly customer-centric process. This is a fantastic opportunity to play a key role in an organization that cares deeply about delivering an exceptional customer experience.\nWhat you will do:\n - In the role, you will work directly with t"
+ },
+ {
+  "id": "greenhouse:datadog:8460526",
+  "company": "Datadog",
+  "title": "Senior Enterprise Customer Success Manager",
+  "location": "Chicago, Illinois, USA; Denver, Colorado, USA | Chicago | Denver",
+  "url": "https://careers.datadoghq.com/detail/8460526/?gh_jid=8460526",
+  "posted": "2026-12-16T14:11:11+00:00",
+  "comp": "$110,000 — $130,000",
   "location_tag": "CO",
   "company_tags": [
-   "connection"
-  ],
-  "connections": 2,
-  "first_seen": "2026-12-16T05:03:11.313730+00:00",
-  "years": 3,
-  "excerpt": "At New Relic, we shape the future of intelligent observability, building technology that helps companies understand and optimize their complex systems. We are a collaborative, global team that values curiosity, mutual support, and solving hard technical challenges together. As we grow, we are looking for thoughtful problem-solvers ready to make a real impact.\n That open, forward-thinking approach \n...\nyou have\n Familiarity with SAP and OTEL\n Exposure to and/or interest in cloud technologies: Kubernetes, containers, microservices, DevOps, CI/CD\n Background in mobile device platforms & architectures (IOS & Android)\n Bachelor's degree in Engineering/Computer Science or equivalent desirable\n Please note that visa sponsorship is not available for this position.\n #LI-MM1 #LI-Remote\n The pay range below represents a reasonable estimate of the on target earnings (salary plus target sales incentives) for the listed position. This role is eligible for a commission plan (as defined in the sales incentive plan document). Pay within this range varies by work location and may also depend on job-related factors such as an applicant’s skills, qualifications, and experience.\n New Relic provides a variety of benefits for this role, including healthcare, dental, vision, parental leave and planning, mental health benefits, a 401(k) plan and match, flex time-off, 11 paid holidays, volunteer time off, and other compe"
- },
- {
-  "id": "greenhouse:fleetio:5325961007",
-  "company": "Fleetio",
-  "title": "Senior Customer Success Manager",
-  "location": "Remote - USA | Remote",
-  "url": "https://job-boards.greenhouse.io/fleetio/jobs/5325961007",
-  "posted": "2026-12-15T18:40:56+00:00",
-  "comp": "",
-  "location_tag": "remote-US",
-  "company_tags": [
-   "saas"
-  ],
-  "connections": 0,
-  "first_seen": "2026-12-16T05:03:11.313730+00:00",
-  "years": null,
-  "excerpt": "A little about us…Fleetio is a modern software platform that helps thousands of organizations worldwide manage their fleet operations. Transportation technology is a hot market, and we’re leading the charge with raving fans and new customers signing up every day. We raised $450M in our Series D funding round in March of 2025 and are on an exciting trajectory as a company. Fleetio is also a proud founding member of the Rails Foundation !\n More about our team and company: \n Fleetio overview video: https://www.youtube.com/watch?v=YoXyXTFWbkg \n Our careers page: https://www.fleetio.com/careers \n As a Customer Success Manager (CSM) for Key Accounts at Fleetio, you will serve as a strategic partner to our most critical customers, ensuring their long-term success and fostering strong relationships. You’ll use your deep expertise in customer success management and industry knowledge to maximize customer value and influence Fleetio’s role in their operations. Your focus will be on driving customer retention, growth, and satisfaction while supporting large, complex accounts.\n This role requires a high level of strategic thinking, leadership, and expertise, positioned above the Senior Customer Success Manager level. You’ll act as a subject matter expert in Fleetio’s product suite, providing thought leadership and mentorship within the organization, and ensuring that Fleetio is viewed as an indispensable partner to our largest customers.\n A little about us…Fleetio is a modern software pl"
- },
- {
-  "id": "ashby:zip:92a29f76-06f2-4b39-92b4-243642d1da81",
-  "company": "Zip",
-  "title": "Business Development Representative",
-  "location": "San Francisco | San Francisco, California, United States",
-  "url": "https://jobs.ashbyhq.com/zip/92a29f76-06f2-4b39-92b4-243642d1da81",
-  "posted": "2026-12-15T18:23:43.126000+00:00",
-  "comp": "$90,000 - $100,000",
-  "location_tag": "relocation-NYC/SF",
-  "company_tags": [
-   "linkedin-follow"
-  ],
-  "connections": 0,
-  "first_seen": "2026-12-16T05:03:11.313730+00:00",
-  "years": null,
-  "excerpt": "ABOUT ZIP\nZip is the AI platform for enterprise procurement — built for humans and agents working together. By orchestrating procurement across teams, tools, and suppliers with the help of AI agents, companies can secure the resources they need to innovate faster than ever before.\nThe world’s most influential enterprises trust Zip, including T-Mobile, OpenAI, AMD, Mars, Dollar Tree, and more. Together they’ve saved over $8 billion and processed over $500 billion in spend. Zip’s team includes product leaders from Apple, Airbnb, and Meta, as well as former procurement leaders from United Health, Sanofi, MGM Resorts, Discover, and NASA.\nBacked by Adams Street, Alkeon, BOND, CRV, DST, Tiger Global, and Y Combinator, Zip has raised $371 million, most recently at a $2.2 billion valuation and has been recognized by Forbes Fintech 50, Fast Company's Most Innovative Companies, Inc. Best in Business, and LinkedIn Top Startups.\nTHE ROLE\nAt Zip, AI is not the future of sales. It is how we sell today. We are an AI company that sells AI for procurement, finance, and accounting and are trying to ensure that our DNA remains AI-centric. We are hiring Business Development Representatives who treat AI as their edge and pipeline as the scoreboard. You will generate new business through outbound prospecting, partner with our Account Executives to book high-value meetings, and learn consultative selling at a company where the best reps pair great human conversations with the best AI tools availabl"
- },
- {
-  "id": "greenhouse:toast:8477194",
-  "company": "Toast",
-  "title": "Onboarding Consultant III, Enterprise Hotels",
-  "location": "Remote, US | Field Position - USA",
-  "url": "https://careers.toasttab.com/jobs?gh_jid=8477194",
-  "posted": "2026-12-15T17:13:25+00:00",
-  "comp": "$93,000 — $149,000",
-  "location_tag": "remote-US",
-  "company_tags": [
-   "saas",
-   "linkedin-follow"
-  ],
-  "connections": 2,
-  "first_seen": "2026-12-16T05:03:11.313730+00:00",
-  "years": 6,
-  "excerpt": "Toast creates technology to help restaurants and local businesses succeed in a digital world, helping business owners operate, increase sales, engage customers, and keep employees happy.\n A day in the life \n As a Hotel Enterprise Onboarding Consultant, you are the owner of the implementation experience for our largest and most complex customers and brands with 500+ locations. You will partner with Enterprise customers within hotels for years, bringing on new brands and locations onto Toast in the future. The needs of an Enterprise customer are dynamic, which means the way that we work together should be too. The competitive advantage of having an Enterprise Onboarding Consultant is a trusted partner with deep industry knowledge, strong project management skills and vested interest in the success of the customer as an extension of the brand themselves.\n What you'll do (Responsibilities) \n Lead the Customer Onboarding Journey: Serve as the primary owner and trusted advisor for the end-to-end hotel property’s onboarding experience from booking signature through Toast activation and steady-state adoption for our most complex, enterprise hotel brands (500+ locations).\n Demonstrate Autonomy & Extreme Ownership: Operate with high autonomy in a fast-paced, evolving environment. Take full responsibility for results by proactively solving problems, managing competing priorities, and delivering under pressure.\n Own Implementation Success: Oversee a robust portfolio of 50+ concurrent ent"
- },
- {
-  "id": "greenhouse:toast:8477183",
-  "company": "Toast",
-  "title": "Onboarding Consultant III, Enterprise Restaurants",
-  "location": "Remote, US | Field Position - USA",
-  "url": "https://careers.toasttab.com/jobs?gh_jid=8477183",
-  "posted": "2026-12-15T17:13:11+00:00",
-  "comp": "$93,000 — $149,000",
-  "location_tag": "remote-US",
-  "company_tags": [
-   "saas",
-   "linkedin-follow"
-  ],
-  "connections": 2,
-  "first_seen": "2026-12-16T05:03:11.313730+00:00",
-  "years": 6,
-  "excerpt": "Toast creates technology to help restaurants and local businesses succeed in a digital world, helping business owners operate, increase sales, engage customers, and keep employees happy.\n A day in the life \n As an Enterprise Onboarding Consultant, you are the owner of the implementation experience for our largest and most complex customers and brands with 500+ locations. You will partner with Enterprise customers within hotels and restaurants for years, bringing on new brands and locations onto Toast in the future. The needs of an Enterprise customer are dynamic, which means the way that we work together should be too. The competitive advantage of having an Enterprise Onboarding Consultant is a trusted partner with deep industry knowledge, strong project management skills and vested interest in the success of the customer as an extension of the brand themselves.\n What you'll do (Responsibilities) \n Lead the Customer Onboarding Journey: Serve as the primary owner and trusted advisor for the end-to-end onboarding experience from MSA signature through full rollout and steady-state adoption for our most complex, enterprise customers (500+ locations).\n Demonstrate Autonomy & Extreme Ownership: Operate with high autonomy in a fast-paced, evolving environment. Take full responsibility for results by proactively solving problems, managing competing priorities, and delivering under pressure.\n Own Implementation Success: Oversee a robust portfolio of 50+ concurrent enterprise implement"
- },
- {
-  "id": "greenhouse:datadog:8469588",
-  "company": "Datadog",
-  "title": "Enterprise Sales Engineer",
-  "location": "Indiana, USA, Remote; Kentucky, USA, Remote; Michigan, USA, Remote; Ohio, USA, Remote | Remote - Michigan",
-  "url": "https://careers.datadoghq.com/detail/8469588/?gh_jid=8469588",
-  "posted": "2026-12-15T16:55:36+00:00",
-  "comp": "$80,000 — $106,000",
-  "location_tag": "remote-US",
-  "company_tags": [
    "saas"
   ],
   "connections": 2,
-  "first_seen": "2026-12-16T05:03:11.313730+00:00",
+  "first_seen": "2026-12-16T20:18:53.859408+00:00",
   "years": 5,
-  "excerpt": "As an Enterprise Sales Engineer, you'll partner with Sales to help customers understand the value of Datadog and how it solves their most important technical and business challenges. You'll lead technical evaluations, deliver compelling demos, and guide customers through the journey from discovery to successful adoption.\n You'll act as a trusted advisor, bridging business goals with technical solu\n...\nWho You Are: \n 5+ years of experience in Sales Engineering, Solutions Engineering, or a technical customer-facing role within an enterprise environment\n Skilled at navigating multi-stakeholder environments and adapting communication style to technical, business, and executive audiences\n Proficient background in public cloud (AWS, Azure, GCP), Kubernetes, APM/tracing, security, developer experience, observability\n Strong communication skills, with the ability to explain technical concepts to a range of audiences\n A consultative approach to problem-solving and customer engagement\n Ability to manage multiple opportunities and priorities in a fast-paced environment\n Growth mindset by embracing change and AI tools\n Willingness to travel as needed to support customer engagements\n Datadog values people from all walks of life. We understand not everyone will meet all the above qualifications on day one. That's okay. If you’re passionate about technology and want to grow your skills, we encourage you to apply. \n Benefits and Growth: \n Best-in-breed onboarding\n Generous global benefits\n I"
- },
- {
-  "id": "greenhouse:datadog:8463973",
-  "company": "Datadog",
-  "title": "Enterprise Sales Engineer - NYC",
-  "location": "New York, New York, USA | New York",
-  "url": "https://careers.datadoghq.com/detail/8463973/?gh_jid=8463973",
-  "posted": "2026-12-15T10:20:04+00:00",
-  "comp": "$118,000 — $157,000",
-  "location_tag": "relocation-NYC/SF",
-  "company_tags": [
-   "saas"
-  ],
-  "connections": 2,
-  "first_seen": "2026-12-16T05:03:11.313730+00:00",
-  "years": 5,
-  "excerpt": "As an Enterprise Sales Engineer, you'll partner with Sales to help customers understand the value of Datadog and how it solves their most important technical and business challenges. You'll lead technical evaluations, deliver compelling demos, and guide customers through the journey from discovery to successful adoption.\n You'll act as a trusted advisor, bridging business goals with technical solu\n...\nWho You Are: \n 5+ years of experience in Sales Engineering, Solutions Engineering, or a technical customer-facing role within an enterprise environment\n Skilled at navigating multi-stakeholder environments and adapting communication style to technical, business, and executive audiences\n Proficient background in public cloud (AWS, Azure, GCP), Kubernetes, APM/tracing, security, developer experience, observability\n Strong communication skills, with the ability to explain technical concepts to a range of audiences\n A consultative approach to problem-solving and customer engagement\n Ability to manage multiple opportunities and priorities in a fast-paced environment\n Growth mindset by embracing change and AI tools\n Willingness to travel as needed to support customer engagements\n Datadog values people from all walks of life. We understand not everyone will meet all the above qualifications on day one. That's okay. If you’re passionate about technology and want to grow your skills, we encourage you to apply. \n Benefits and Growth: \n Best-in-breed onboarding\n Generous global benefits\n I"
+  "excerpt": "As a Senior Enterprise Customer Success Manager, you will own a portfolio of our most complex and strategically significant customers, driving adoption, retention, and expansion outcomes with a high degree of autonomy. You’ll build multi-threaded relationships across Engineering, Operational and Executive-level stakeholders, advocate for the customer internally, and help shape renewal and growth s\n...\nWho You Are: \n Customer-centric with 5+ years in a Customer Success or Account Management role\n Able to own the most complex, strategic accounts across multiple business units, rolling up to large enterprise corporate accounts\n Knowledgeable in working with Fortune 1000 companies and global brands across all industries\n A strong communicator with exceptional attention to detail and an ability to cater to a specific audience, including CTO, VP of Engineering and DevOps professionals\n Able to quickly comprehend technical concepts and architectural scenarios, and explain them to others verbally and in writing\n Experienced in the B2B tech space or with SaaS companies\n Experienced in shaping renewal and expansion strategy with sales partners and spotting churn risk early\n Willingness to travel as needed to support customer engagements \n Fluent in written and spoken English\n Growth mindset by embracing change and AI tools, with AI tooling deeply integrated into your day-to-day work\n Datadog values people from all walks of life. We understand not everyone will meet all the above qualif"
  }
 ]
