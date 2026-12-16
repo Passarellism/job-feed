@@ -558,6 +558,14 @@
   "source": "Company board",
   "url": "https://jobs.ashbyhq.com/ironcladhq/11a49de7-4a92-482e-8788-bd1dfd72aace"
  },
+ "ashby:linear:a8041e0e-350e-47d0-9190-454089216fb8": {
+  "company": "Linear",
+  "first_seen": "2026-12-16T12:45:05.089278+00:00",
+  "outcome": "Shown (fit 7, <24h, remote US, 2+ yrs, no range, OAuth2 fit, GraphQL gap)",
+  "role": "Solutions Engineer",
+  "source": "feed",
+  "url": "https://jobs.ashbyhq.com/linear/a8041e0e-350e-47d0-9190-454089216fb8"
+ },
  "ashby:livekit:7161daf1-2928-43d4-b8fa-2f20f65dab4c": {
   "alias": "ab:livekit:7161daf1-2928-43d4-b8fa-2f20f65dab4c",
   "company": "LiveKit",
@@ -665,6 +673,13 @@
   "outcome": "Excluded (learned: never FDE titles)",
   "role": "Forward Deployed Engineer (FDE) - AI Infra - SF",
   "source": "Feed"
+ },
+ "ashby:openai:795dbbc9-998d-4c9e-885a-5598553a186c": {
+  "company": "OpenAI",
+  "first_seen": "2026-12-16T12:45:05.089278+00:00",
+  "outcome": "Excluded (FDE, data science)",
+  "role": "Data Scientist, Forward Deployed Engineering",
+  "source": "feed"
  },
  "ashby:openai:7b0786b7-ee7d-494d-97a3-38b9277d8634": {
   "company": "OpenAI",
@@ -1229,6 +1244,14 @@
   "source": "Feed",
   "url": "https://jobs.ashbyhq.com/zip/40368ae2-ba55-45dd-ae58-85781a5f4fd8"
  },
+ "ashby:zip:92a29f76-06f2-4b39-92b4-243642d1da81": {
+  "company": "Zip",
+  "first_seen": "2026-12-16T12:45:05.089278+00:00",
+  "outcome": "Low fit (4, NYC/SF relocation, $90-100K; learned: relocation must pay enough)",
+  "role": "Business Development Representative",
+  "source": "feed",
+  "url": "https://jobs.ashbyhq.com/zip/92a29f76-06f2-4b39-92b4-243642d1da81"
+ },
  "ashby:zip:92c2b94a-3963-4c1e-8e5a-b83f548f8f0d": {
   "company": "Zip",
   "first_seen": "2026-11-15T12:00:00+00:00",
@@ -1620,6 +1643,13 @@
   "role": "Customer Success Manager",
   "source": "Built In",
   "url": "https://www.builtincolorado.com/job/customer-success-manager/11939010"
+ },
+ "builtin:12119371": {
+  "company": "Samsara",
+  "first_seen": "2026-12-16T12:45:05.089278+00:00",
+  "outcome": "Low fit (4, repost, resident/travel, large co)",
+  "role": "Enterprise Implementation Resident Consultant",
+  "source": "Built In"
  },
  "builtin:12120399": {
   "company": "Motive",
@@ -3032,6 +3062,13 @@
   "source": "Built In",
   "url": "https://www.builtincolorado.com/job/customer-success-manager-mid-market/13350904"
  },
+ "builtin:13352632": {
+  "company": "anecdotes",
+  "first_seen": "2026-12-16T12:45:05.089278+00:00",
+  "outcome": "Low fit (4, enterprise CSM, no pay, not read)",
+  "role": "Enterprise CSM",
+  "source": "Built In"
+ },
  "builtin:13354490": {
   "company": "Element451",
   "first_seen": "2026-12-15T12:45:31.569619+00:00",
@@ -3039,6 +3076,37 @@
   "role": "Solutions Engineer",
   "source": "Built In",
   "url": "https://www.builtincolorado.com/job/solutions-engineer/13354490"
+ },
+ "builtin:13360213": {
+  "company": "Avive Solutions",
+  "first_seen": "2026-12-16T12:45:05.089278+00:00",
+  "outcome": "Low fit (4, Central time zone residence required, 2+ yrs SDR)",
+  "role": "SDR - Central",
+  "source": "Built In",
+  "url": "https://builtin.com/job/sales-development-representative-central/13360213"
+ },
+ "builtin:13360228": {
+  "company": "Avive Solutions",
+  "first_seen": "2026-12-16T12:45:05.089278+00:00",
+  "outcome": "Low fit (4, West Coast residence likely, 2+ yrs SDR; not read)",
+  "role": "SDR - West Coast",
+  "source": "Built In",
+  "url": "https://builtin.com/job/sales-development-representative-west-coast/13360228"
+ },
+ "builtin:13362762": {
+  "company": "BusRight",
+  "first_seen": "2026-12-16T12:45:05.089278+00:00",
+  "outcome": "Low fit (4, 3-5 yrs, K-12 edtech)",
+  "role": "Scaled Customer Success Manager",
+  "source": "Built In",
+  "url": "https://builtin.com/job/scaled-customer-success-manager/13362762"
+ },
+ "builtin:13363025": {
+  "company": "Vodori",
+  "first_seen": "2026-12-16T12:45:05.089278+00:00",
+  "outcome": "Low fit (4, $30-88K range tops under OTE floor risk, not read)",
+  "role": "Sales Development Representative",
+  "source": "Built In"
  },
  "builtin:13365318": {
   "company": "Versapay",
@@ -3055,6 +3123,36 @@
   "role": "Sales Development Representative",
   "source": "Built In",
   "url": "https://www.builtincolorado.com/job/sales-development-representative/13382812"
+ },
+ "builtin:13426386": {
+  "company": "Netwrix",
+  "first_seen": "2026-12-16T12:45:05.089278+00:00",
+  "outcome": "Low fit (4, Senior SE stretch, no pay, not read)",
+  "role": "Senior Solutions Engineer",
+  "source": "Built In"
+ },
+ "builtin:13526271": {
+  "company": "Flai",
+  "first_seen": "2026-12-16T12:45:05.089278+00:00",
+  "outcome": "Low fit (3, dealership domain, 75% travel)",
+  "role": "Implementation Manager - East Coast",
+  "source": "Built In",
+  "url": "https://builtin.com/job/implementation-manager-east-coast/13526271"
+ },
+ "builtin:13537381": {
+  "company": "Corsearch",
+  "first_seen": "2026-12-16T12:45:05.089278+00:00",
+  "outcome": "Excluded (Spanish required)",
+  "role": "Customer Success Manager (English & Spanish)",
+  "source": "Built In"
+ },
+ "builtin:13583980": {
+  "company": "Amplemarket",
+  "first_seen": "2026-12-16T12:45:05.089278+00:00",
+  "outcome": "Shown (fit 6, <24h, remote, 2+ yrs B2B SaaS CS, no pay listed, HQ SF, Built In apply)",
+  "role": "Scale Customer Success Manager",
+  "source": "Built In",
+  "url": "https://www.builtincolorado.com/job/scale-customer-success-manager/13583980"
  },
  "builtin:9739501": {
   "company": "ArboStar",
@@ -3667,6 +3765,20 @@
   "role": "Senior Forward Deployed Engineer (Retail)",
   "source": "Feed"
  },
+ "greenhouse:databricks:8979820002": {
+  "company": "Databricks",
+  "first_seen": "2026-12-16T12:45:05.089278+00:00",
+  "outcome": "Excluded (learned: never FDE)",
+  "role": "Sr. Forward Deployed Engineer",
+  "source": "feed"
+ },
+ "greenhouse:databricks:8984921002": {
+  "company": "Databricks",
+  "first_seen": "2026-12-16T12:45:05.089278+00:00",
+  "outcome": "Excluded (learned: never FDE)",
+  "role": "Forward Deployed Engineer",
+  "source": "feed"
+ },
  "greenhouse:datadog:8346224": {
   "company": "Datadog",
   "first_seen": "2026-11-18T12:44:59.265722+00:00",
@@ -3771,6 +3883,22 @@
   "role": "Senior Partner Manager - Channels (PubSec Distribution)",
   "source": "Feed"
  },
+ "greenhouse:datadog:8463973": {
+  "company": "Datadog",
+  "first_seen": "2026-12-16T12:45:05.089278+00:00",
+  "outcome": "Referral - apply via referral (fit 5, <24h, NYC relocation, $118-157K, 5+ yrs gap)",
+  "role": "Enterprise Sales Engineer - NYC",
+  "source": "feed",
+  "url": "https://careers.datadoghq.com/detail/8463973/?gh_jid=8463973"
+ },
+ "greenhouse:datadog:8469588": {
+  "company": "Datadog",
+  "first_seen": "2026-12-16T12:45:05.089278+00:00",
+  "outcome": "Referral - apply via referral (fit 5, <24h, remote US, $80-106K, 5+ yrs enterprise SE gap)",
+  "role": "Enterprise Sales Engineer",
+  "source": "feed",
+  "url": "https://careers.datadoghq.com/detail/8469588/?gh_jid=8469588"
+ },
  "greenhouse:figma:6276865004": {
   "company": "Figma",
   "first_seen": "2026-12-08T12:45:01.517102+00:00",
@@ -3816,6 +3944,14 @@
   "role": "Implementation Manager - Enterprise",
   "source": "Feed",
   "url": "https://job-boards.greenhouse.io/fleetio/jobs/5308609007"
+ },
+ "greenhouse:fleetio:5325961007": {
+  "company": "Fleetio",
+  "first_seen": "2026-12-16T12:45:05.089278+00:00",
+  "outcome": "Worth a look (5, <24h, remote US, Senior stretch, no range)",
+  "role": "Senior Customer Success Manager (Key Accounts)",
+  "source": "feed",
+  "url": "https://job-boards.greenhouse.io/fleetio/jobs/5325961007"
  },
  "greenhouse:garnerhealth:6226746004": {
   "alias": "gh:garnerhealth:6226746004",
@@ -4123,6 +4259,14 @@
   "role": "Account Manager - Renewals (West)",
   "source": "Company board"
  },
+ "greenhouse:newrelic:5497796008": {
+  "company": "New Relic",
+  "first_seen": "2026-12-16T12:45:05.089278+00:00",
+  "outcome": "Low fit (5, CO, over 1000 staff, size exception needs 7+, 3 yrs, observability gap)",
+  "role": "Solutions Consultant II",
+  "source": "feed",
+  "url": "https://job-boards.greenhouse.io/newrelic/jobs/5497796008"
+ },
  "greenhouse:newrelic:5499837008": {
   "company": "New Relic",
   "first_seen": "2026-12-09T12:44:57.024855+00:00",
@@ -4360,6 +4504,14 @@
   "role": "PreSales Solutions Engineer",
   "source": "Feed"
  },
+ "greenhouse:sumologic:8444002": {
+  "company": "Sumo Logic",
+  "first_seen": "2026-12-16T12:45:05.089278+00:00",
+  "outcome": "Excluded (excerpt is Manager of SE role, leadership)",
+  "role": "Senior Solutions Engineer",
+  "source": "feed",
+  "url": "https://job-boards.greenhouse.io/sumologic/jobs/8444002"
+ },
  "greenhouse:swoogo:4760289005": {
   "company": "Swoogo",
   "first_seen": "2026-12-07T12:45:47.026492+00:00",
@@ -4446,6 +4598,22 @@
   "role": "Senior Onboarding Manager, Hotels",
   "source": "Feed",
   "url": "https://careers.toasttab.com/jobs?gh_jid=8385953"
+ },
+ "greenhouse:toast:8477183": {
+  "company": "Toast",
+  "first_seen": "2026-12-16T12:45:05.089278+00:00",
+  "outcome": "Referral - apply via referral (fit 5, <24h, remote US, $93-149K, 6 yrs gap)",
+  "role": "Onboarding Consultant III, Enterprise Restaurants",
+  "source": "feed",
+  "url": "https://careers.toasttab.com/jobs?gh_jid=8477183"
+ },
+ "greenhouse:toast:8477194": {
+  "company": "Toast",
+  "first_seen": "2026-12-16T12:45:05.089278+00:00",
+  "outcome": "Referral - apply via referral (fit 5, <24h, remote US, $93-149K, 6 yrs gap)",
+  "role": "Onboarding Consultant III, Enterprise Hotels",
+  "source": "feed",
+  "url": "https://careers.toasttab.com/jobs?gh_jid=8477194"
  },
  "greenhouse:twilio:8350195": {
   "company": "Twilio",
@@ -5063,6 +5231,13 @@
   "role": "Implementation Enablement Manager",
   "source": "LinkedIn"
  },
+ "li:gravitee-csm-1215": {
+  "company": "Gravitee",
+  "first_seen": "2026-12-16T12:45:05.089278+00:00",
+  "outcome": "Low fit (4, Denver hybrid, 5+ yrs)",
+  "role": "Customer Success Manager",
+  "source": "LinkedIn alert"
+ },
  "li:maintainx-sc-denver": {
   "company": "MaintainX",
   "first_seen": "2026-11-23T12:46:06.615970+00:00",
@@ -5169,6 +5344,27 @@
   "outcome": "Low fit (5)",
   "role": "Customer Success Manager III",
   "source": "Talentway"
+ },
+ "url:alert-collabrios-csm": {
+  "company": "Collabrios Health",
+  "first_seen": "2026-12-16T12:45:05.089278+00:00",
+  "outcome": "Low fit (unverified, no posting found)",
+  "role": "Client Success Manager",
+  "source": "Talentway alert"
+ },
+ "url:alert-ngdata-csm": {
+  "company": "NGDATA",
+  "first_seen": "2026-12-16T12:45:05.089278+00:00",
+  "outcome": "Low fit (unverified, Jobgether/aggregator only, NY remote conflict)",
+  "role": "Customer Success Manager",
+  "source": "Talentway alert"
+ },
+ "url:alert-siy-global-csm": {
+  "company": "SIY Global",
+  "first_seen": "2026-12-16T12:45:05.089278+00:00",
+  "outcome": "Low fit (unverified, no employer posting found, $85-105K)",
+  "role": "Customer Success Manager",
+  "source": "Indeed alert"
  },
  "url:apply.workable.com/vatica-health/jobs/view/0098675EA5": {
   "company": "Vatica Health",
