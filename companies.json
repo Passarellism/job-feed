@@ -3062,5 +3062,21 @@
   "tags": [
    "saas"
   ]
+ },
+ {
+  "name": "Ascend Analytics",
+  "slug": "ascendanalytics",
+  "ats": "greenhouse",
+  "tags": [
+   "boulder"
+  ]
+ },
+ {
+  "name": "RADICL",
+  "slug": "radicl-defense",
+  "ats": "rippling",
+  "tags": [
+   "boulder"
+  ]
  }
 ]
