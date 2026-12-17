@@ -1,17 +1,21 @@
 {
- "companies": 422,
- "boards_found": 281,
- "jobs_scanned": 15157,
+ "companies": 424,
+ "boards_found": 282,
+ "jobs_scanned": 15114,
  "by_ats": {
   "workable": 21,
   "greenhouse": 110,
   "ashby": 126,
   "lever": 18,
   "smartrecruiters": 3,
-  "rippling": 2,
+  "rippling": 3,
   "recruitee": 1
  },
  "failures": [
+  {
+   "company": "Polimorphic",
+   "error": "smartrecruiters/polimorphic: empty smartrecruiters board"
+  },
   {
    "company": "Paytronix",
    "error": "no board found (all 404)"
@@ -23,15 +27,19 @@
   {
    "company": "Aircall",
    "error": "no board found (all 404)"
+  },
+  {
+   "company": "Ascend Analytics",
+   "error": "no board found (all 404)"
   }
  ],
  "dropped": {
-  "title": 13693,
-  "location": 722,
-  "age": 631,
+  "title": 13667,
+  "location": 715,
+  "age": 617,
   "pay": 3
  },
- "run_at": "2026-12-16T20:18:53.859408+00:00",
- "matched_open": 95,
- "new": 8
+ "run_at": "2026-12-17T17:13:53.581328+00:00",
+ "matched_open": 99,
+ "new": 12
 }
