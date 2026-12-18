@@ -247,7 +247,7 @@
  "ashby:commure:a48d6f50-093f-4008-abb3-3fe3626381d1": {
   "company": "Commure",
   "first_seen": "2026-12-14T12:46:14.537449+00:00",
-  "outcome": "Worth a look (5, healthtech, requirements unreadable, no range, size unverified)",
+  "outcome": "Closed",
   "role": "Sales Engineer, Enterprise",
   "source": "Feed",
   "url": "https://jobs.ashbyhq.com/Commure/a48d6f50-093f-4008-abb3-3fe3626381d1"
@@ -1204,11 +1204,33 @@
   "role": "Provider Partnerships Manager - Fort Worth, TX",
   "source": "Feed"
  },
+ "ashby:talkiatry:675b39c0-9a5a-4037-8021-7d8d073a6c1b": {
+  "company": "Talkiatry",
+  "first_seen": "2026-12-18T12:45:11.580581+00:00",
+  "outcome": "Excluded (field-based territory role)",
+  "role": "Provider Partnerships Manager - Salt Lake City",
+  "source": "Feed"
+ },
+ "ashby:talkiatry:82042109-f26f-4f47-b2a2-4e21d0823d2d": {
+  "company": "Talkiatry",
+  "first_seen": "2026-12-18T12:45:11.580581+00:00",
+  "outcome": "Excluded (field-based 75% travel, Detroit territory)",
+  "role": "Provider Partnerships Manager - Detroit",
+  "source": "Feed",
+  "url": "https://jobs.ashbyhq.com/talkiatry/82042109-f26f-4f47-b2a2-4e21d0823d2d"
+ },
  "ashby:talkiatry:9d2ab9e2-972c-432b-9785-a0d0ce16af05": {
   "company": "Talkiatry",
   "first_seen": "2026-11-20T12:45:36.959418+00:00",
   "outcome": "Expired (no action)",
   "role": "Provider Partnerships Manager - Seattle, WA",
+  "source": "Feed"
+ },
+ "ashby:talkiatry:e9e2eb43-21ea-462e-a634-85d16ce1dfe4": {
+  "company": "Talkiatry",
+  "first_seen": "2026-12-18T12:45:11.580581+00:00",
+  "outcome": "Excluded (field-based territory role)",
+  "role": "Provider Partnerships Manager - Los Angeles",
   "source": "Feed"
  },
  "ashby:teleskope:0afb1aa8-27b0-4ed9-820b-046d73fc2e4f": {
@@ -1259,6 +1281,30 @@
   "role": "Sales Development Representative",
   "source": "Chat",
   "url": "https://jobs.ashbyhq.com/vitally/f74c9f35-4d7a-4082-b0fc-3a679ef5ef2a"
+ },
+ "ashby:writer:2236b10d-5bd1-4968-89b9-9a1c3d17857a": {
+  "company": "Writer",
+  "first_seen": "2026-12-18T12:45:11.580581+00:00",
+  "outcome": "Excluded (FDE-style, learned: never target FDE)",
+  "role": "AI deployment engineer (Central)",
+  "source": "Feed",
+  "url": "https://jobs.ashbyhq.com/WRITER/2236b10d-5bd1-4968-89b9-9a1c3d17857a"
+ },
+ "ashby:writer:30144ea0-2470-4a48-b3f2-dc4df798a9e5": {
+  "company": "Writer",
+  "first_seen": "2026-12-18T12:45:11.580581+00:00",
+  "outcome": "Shown (fit 7, 1d, $90-110K, 2 yrs, enterprise AI; listing shows SF/Chi/NYC - confirm remote)",
+  "role": "Sales Development Representative (US)",
+  "source": "Feed",
+  "url": "https://jobs.ashbyhq.com/WRITER/30144ea0-2470-4a48-b3f2-dc4df798a9e5"
+ },
+ "ashby:writer:f46621ab-1532-402f-9cd6-96b03f9eaec5": {
+  "company": "Writer",
+  "first_seen": "2026-12-18T12:45:11.580581+00:00",
+  "outcome": "Excluded (FDE-style, learned: never target FDE)",
+  "role": "AI deployment engineer (West)",
+  "source": "Feed",
+  "url": "https://jobs.ashbyhq.com/WRITER/f46621ab-1532-402f-9cd6-96b03f9eaec5"
  },
  "ashby:zip:2f9dc460-7f0d-4ecd-b3eb-6bc350be6dd7": {
   "company": "Zip",
@@ -3186,6 +3232,13 @@
   "source": "Built In",
   "url": "https://www.builtincolorado.com/job/scale-customer-success-manager/13583980"
  },
+ "builtin:13614633": {
+  "company": "Box",
+  "first_seen": "2026-12-18T12:45:11.580581+00:00",
+  "outcome": "Excluded (hybrid CO, >1000 staff, not screened deeper)",
+  "role": "Customer Success Manager Higher Ed",
+  "source": "Built In"
+ },
  "builtin:13618368": {
   "company": "Lyra Health",
   "first_seen": "2026-12-17T12:45:24.847395+00:00",
@@ -3297,6 +3350,60 @@
   "role": "Sr Scaled Customer Success Manager",
   "source": "builtin",
   "url": "https://builtin.com/job/sr-scaled-customer-success-manager/13698136"
+ },
+ "builtin:13733276": {
+  "company": "Cin7",
+  "first_seen": "2026-12-18T12:45:11.580581+00:00",
+  "outcome": "Excluded (hybrid, $70-75K below floor)",
+  "role": "Customer Success Manager",
+  "source": "Built In"
+ },
+ "builtin:13737405": {
+  "company": "Enumerate",
+  "first_seen": "2026-12-18T12:45:11.580581+00:00",
+  "outcome": "Shown (fit 7, 1d, remote US, $70-100K OTE, no SDR exp required, HOA/property mgmt domain, Built In apply)",
+  "role": "SDR",
+  "source": "Built In",
+  "url": "https://www.builtincolorado.com/job/sdr/13737405"
+ },
+ "builtin:13738605": {
+  "company": "Numerator",
+  "first_seen": "2026-12-18T12:45:11.580581+00:00",
+  "outcome": "Low fit (4, $65-85K, large co, not read)",
+  "role": "Implementation Manager",
+  "source": "Built In"
+ },
+ "builtin:13747728": {
+  "company": "Databricks",
+  "first_seen": "2026-12-18T12:45:11.580581+00:00",
+  "outcome": "Low fit (3, same as feed role)",
+  "role": "Sr. Solutions Engineer",
+  "source": "Built In",
+  "url": "https://www.builtincolorado.com/job/sr-solutions-engineer/13747728"
+ },
+ "builtin:13748856": {
+  "company": "Raydar",
+  "first_seen": "2026-12-18T12:45:11.580581+00:00",
+  "outcome": "Excluded (recruiter, client unnamed)",
+  "role": "Customer Success Manager",
+  "source": "Built In",
+  "url": "https://www.builtincolorado.com/job/customer-success-manager/13748856"
+ },
+ "builtin:13749500": {
+  "company": "Progyny",
+  "first_seen": "2026-12-18T12:45:11.580581+00:00",
+  "outcome": "Worth a look (5, <24h, remote Mid-West residents, $90-105K, 3-5 yrs benefits, size unclear, Built In apply)",
+  "role": "Client Success Manager, Mid Market - Mid-West",
+  "source": "Built In",
+  "url": "https://www.builtincolorado.com/job/client-success-manager-mid-market-mid-west/13749500"
+ },
+ "builtin:13750858": {
+  "company": "Opendate",
+  "first_seen": "2026-12-18T12:45:11.580581+00:00",
+  "outcome": "Worth a look (5, <24h, remote US, no range, 3-5+ yrs, 10-25% travel, Built In apply)",
+  "role": "Client Success Manager",
+  "source": "Built In",
+  "url": "https://www.builtincolorado.com/job/client-success-manager/13750858"
  },
  "builtin:9739501": {
   "company": "ArboStar",
@@ -3505,7 +3612,7 @@
  "greenhouse:brex:8963127002": {
   "company": "Brex",
   "first_seen": "2026-12-10T12:45:25.848820+00:00",
-  "outcome": "Worth a look (5, same as 8963128002, 4 yrs, relocation)",
+  "outcome": "Closed",
   "role": "Mid-Market Customer Success Manager",
   "source": "Feed",
   "url": "https://job-boards.greenhouse.io/brex/jobs/8963127002"
@@ -3790,6 +3897,14 @@
   "source": "Feed",
   "url": "https://job-boards.greenhouse.io/contentful/jobs/8393390"
  },
+ "greenhouse:cordance:5513675008": {
+  "company": "Cordance",
+  "first_seen": "2026-12-18T12:45:11.580581+00:00",
+  "outcome": "Shown (fit 7, <24h, remote US, no range, no years stated, SaaS holding co)",
+  "role": "Onboarding & Implementation Specialist",
+  "source": "Feed",
+  "url": "https://job-boards.greenhouse.io/cordance/jobs/5513675008"
+ },
  "greenhouse:cribl:6229859004": {
   "company": "Cribl",
   "first_seen": "2026-11-16T12:00:00+00:00",
@@ -3902,11 +4017,26 @@
   "role": "AI FDE Public Sector",
   "source": "Feed"
  },
+ "greenhouse:databricks:8969901002": {
+  "company": "Databricks",
+  "first_seen": "2026-12-18T12:45:11.580581+00:00",
+  "outcome": "Low fit (3, Senior, 4+ yrs, large co)",
+  "role": "Sr. Solutions Engineer",
+  "source": "Feed",
+  "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8969901002"
+ },
  "greenhouse:databricks:8971681002": {
   "company": "Databricks",
   "first_seen": "2026-12-08T12:45:01.517102+00:00",
   "outcome": "Excluded (FDE never)",
   "role": "Senior Forward Deployed Engineer (Retail)",
+  "source": "Feed"
+ },
+ "greenhouse:databricks:8979818002": {
+  "company": "Databricks",
+  "first_seen": "2026-12-18T12:45:11.580581+00:00",
+  "outcome": "Excluded (Forward Deployed Engineer, learned rule)",
+  "role": "Sr. Forward Deployed Engineer (Financial Services)",
   "source": "Feed"
  },
  "greenhouse:databricks:8979820002": {
@@ -4791,6 +4921,14 @@
   "source": "feed",
   "url": "https://careers.toasttab.com/jobs?gh_jid=8477194"
  },
+ "greenhouse:toast:8496338": {
+  "company": "Toast",
+  "first_seen": "2026-12-18T12:45:11.580581+00:00",
+  "outcome": "Referral - apply via referral (fit 5, <24h, remote US, $93-149K, 6 yrs gap, 2 connections)",
+  "role": "Enterprise Onboarding Consultant III, Sports & Entertainment",
+  "source": "Feed",
+  "url": "https://careers.toasttab.com/jobs?gh_jid=8496338"
+ },
  "greenhouse:twilio:8350195": {
   "company": "Twilio",
   "first_seen": "2026-11-25T12:45:36.352170+00:00",
@@ -5525,6 +5663,21 @@
   "first_seen": "2026-12-01T12:45:32.161331+00:00",
   "outcome": "Excluded (learned: no TAM)",
   "role": "Technical Account Manager (TAM)",
+  "source": "Feed"
+ },
+ "rippling:radicl-defense:26c570f3-8f64-43f1-a641-52cfeb9471b3": {
+  "company": "RADICL",
+  "first_seen": "2026-12-18T12:45:11.580581+00:00",
+  "outcome": "Worth a look (5, Boulder, date unclear, ~$60-80K, cybersecurity, 1-3 yrs)",
+  "role": "Business Development Representative",
+  "source": "Feed",
+  "url": "https://ats.rippling.com/radicl-defense/jobs/26c570f3-8f64-43f1-a641-52cfeb9471b3"
+ },
+ "rippling:radicl-defense:bdefd370-1470-48d4-bfb0-ccaadaad4ebc": {
+  "company": "RADICL",
+  "first_seen": "2026-12-18T12:45:11.580581+00:00",
+  "outcome": "Low fit (4, same as li:4502652593)",
+  "role": "Sales Engineer",
   "source": "Feed"
  },
  "rippling:rippling:5d9d5873-24ed-4267-92ab-1557b9c279fd": {
