@@ -1,20 +1,23 @@
 {
  "companies": 424,
- "boards_found": 282,
- "jobs_scanned": 15114,
+ "boards_found": 280,
+ "jobs_scanned": 15009,
  "by_ats": {
   "workable": 21,
   "greenhouse": 110,
   "ashby": 126,
-  "lever": 18,
+  "lever": 19,
   "smartrecruiters": 3,
-  "rippling": 3,
   "recruitee": 1
  },
  "failures": [
   {
-   "company": "Polimorphic",
-   "error": "smartrecruiters/polimorphic: empty smartrecruiters board"
+   "company": "Rippling",
+   "error": "rippling/rippling: HTTP Error 403: Forbidden"
+  },
+  {
+   "company": "AtScale",
+   "error": "rippling/atscale: HTTP Error 403: Forbidden"
   },
   {
    "company": "Paytronix",
@@ -31,15 +34,19 @@
   {
    "company": "Ascend Analytics",
    "error": "no board found (all 404)"
+  },
+  {
+   "company": "RADICL",
+   "error": "rippling/radicl-defense: HTTP Error 403: Forbidden"
   }
  ],
  "dropped": {
-  "title": 13667,
-  "location": 715,
-  "age": 617,
-  "pay": 3
+  "title": 13576,
+  "location": 710,
+  "age": 624,
+  "pay": 4
  },
- "run_at": "2026-12-17T17:13:53.581328+00:00",
- "matched_open": 99,
- "new": 12
+ "run_at": "2026-12-18T16:48:33.111592+00:00",
+ "matched_open": 92,
+ "new": 13
 }

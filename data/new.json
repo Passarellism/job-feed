@@ -1,207 +1,229 @@
 [
  {
-  "id": "rippling:radicl-defense:26c570f3-8f64-43f1-a641-52cfeb9471b3",
-  "company": "RADICL",
-  "title": "Business Development Representative",
-  "location": "Boulder, CO",
-  "url": "https://ats.rippling.com/radicl-defense/jobs/26c570f3-8f64-43f1-a641-52cfeb9471b3",
-  "posted": null,
-  "comp": "",
-  "location_tag": "CO",
-  "company_tags": [
-   "boulder"
-  ],
-  "connections": 0,
-  "first_seen": "2026-12-17T17:13:53.581328+00:00",
-  "years": null,
-  "excerpt": ""
- },
- {
-  "id": "rippling:radicl-defense:bdefd370-1470-48d4-bfb0-ccaadaad4ebc",
-  "company": "RADICL",
-  "title": "Sales Engineer",
-  "location": "Boulder, CO",
-  "url": "https://ats.rippling.com/radicl-defense/jobs/bdefd370-1470-48d4-bfb0-ccaadaad4ebc",
-  "posted": null,
-  "comp": "",
-  "location_tag": "CO",
-  "company_tags": [
-   "boulder"
-  ],
-  "connections": 0,
-  "first_seen": "2026-12-17T17:13:53.581328+00:00",
-  "years": null,
-  "excerpt": ""
- },
- {
-  "id": "ashby:talkiatry:82042109-f26f-4f47-b2a2-4e21d0823d2d",
-  "company": "Talkiatry",
-  "title": "Provider Partnerships Manager - Detroit, MI",
-  "location": "Detroit, MI | Detroit, Michigan, United States",
-  "url": "https://jobs.ashbyhq.com/talkiatry/82042109-f26f-4f47-b2a2-4e21d0823d2d",
-  "posted": "2026-12-17T17:10:28.780000+00:00",
-  "comp": "$80K – $95K • Offers Commission • Offers Bonus • Uncapped Commission",
+  "id": "ashby:ashby:17b670f6-4371-4f6b-8094-14ad36485fe9",
+  "company": "Ashby",
+  "title": "Solutions Engineer, Startup Programs",
+  "location": "Remote - US | Remote - Canada | United States",
+  "url": "https://jobs.ashbyhq.com/Ashby/17b670f6-4371-4f6b-8094-14ad36485fe9",
+  "posted": "2026-12-18T16:42:30.422000+00:00",
+  "comp": "$220,500 – $280,313 • Offers Equity • Offers Commission • Multiple Ranges",
   "location_tag": "remote-US",
   "company_tags": [
-   "healthtech"
+   "saas",
+   "linkedin-follow"
   ],
-  "connections": 0,
-  "first_seen": "2026-12-17T17:13:53.581328+00:00",
+  "connections": 1,
+  "first_seen": "2026-12-18T16:48:33.111592+00:00",
   "years": null,
-  "excerpt": "We are hiring a field-based Provider Partnerships Manager who thrives on building relationships in medical settings, driving growth, and helping practices connect their patients to timely psychiatric care.\nThis role blends new business prospecting with account ownership and field engagement. You will build relationships with medical practices and health systems in your territory, educate providers and supporting staff on Talkiatry’s services, support referral success, and grow adoption over time.\nThis is a quota-carrying, field-forward role (approximately 75% territory travel) designed for someone who loves meeting providers in person, growing partnerships, and owning market success.\nTHE IDEAL CANDIDATE:\nYou’re ambitious and thrive in dynamic environments. You seek opportunities to take ownership, move fast, and see the direct impact of your work. You’re driven by purpose, motivated by helping providers connect patients to the care they need, and you bring a builder’s mindset to every relationship, opportunity, and challenge.\nYou’re a collaborative, people person who draws energy from being in the field and building relationships. Sitting behind a desk and living in spreadsheets drains you; building trust with clinicians and staff motivates you. You’re equally at home nurturing relationships and driving results. You’re competitive in the best way, motivated by growth, inspired by goals, and proud to be accountable for outcomes.\nABOUT TALKIATRY:\nTalkiatry is transforming menta"
+  "excerpt": "ABOUT THIS ROLE\nAs a Solutions Engineer, Startup Programs, you’ll implement and optimize the technical infrastructure layer for Ashby’s startup go-to-market motion.\nThis is not a traditional SE role where success is measured by how many deals you can personally jump into. Your job is to raise the floor on technical execution across the entire startup sales team and support PLG while still showing up directly on the deals where technical depth genuinely changes the outcome.\nYour work will be split roughly 80/20 between building programs to support Startup AEs and customer-facing deal work. On the programs side, you’ll own recurring systems that make the startup team sharper: demo certification, office hours, async demo and video content, and ongoing technical enablement as the product evolves. On the customer-facing side, you’ll step into complex startup opportunities — especially Plus and Enterprise deals — when technical objections, integration questions, or configuration depth require a true SE partner.\nThis is a rare role for someone who wants to create leverage. The best person for this job is a strong pre-sales SE who gets energy from creating structure, content, and repeatable programs that make a whole team more effective — and who can still walk into a live deal and be immediately credible.\nYOU COULD BE A GREAT FIT IF:\n - 💡 You have real pre-sales Solutions Engineering experience in a SaaS sales motion, and you know what strong technical deal support looks like.\n - 🏗 "
  },
  {
-  "id": "greenhouse:databricks:8969901002",
-  "company": "Databricks",
-  "title": "Sr. Solutions Engineer",
-  "location": "Colorado; Mountain View, California; New York City, New York; Seattle, Washington; United States | New York City, New York | United States | San Francisco, California",
-  "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8969901002",
-  "posted": "2026-12-17T16:49:23+00:00",
-  "comp": "",
-  "location_tag": "CO",
+  "id": "greenhouse:zscaler:5324890007",
+  "company": "Zscaler",
+  "title": "Senior Sales Engineer - MI/OH/PA",
+  "location": "Remote - Michigan, USA; Remote - Ohio, USA; Remote - Pennsylvania, USA | Remote - USA",
+  "url": "https://job-boards.greenhouse.io/zscaler/jobs/5324890007",
+  "posted": "2026-12-18T15:21:33+00:00",
+  "comp": "$154,875 — $221,250",
+  "location_tag": "remote-US",
   "company_tags": [
+   "connection"
+  ],
+  "connections": 2,
+  "first_seen": "2026-12-18T16:48:33.111592+00:00",
+  "years": 5,
+  "excerpt": "Zscaler (NASDAQ: ZS) accelerates digital transformation so customers can be more agile, efficient, resilient, and secure. The Zscaler Zero Trust Exchange platform protects thousands of customers from cyberattacks and data loss by securely connecting users, devices, and applications in any location. Distributed across 200+ public data centers globally and thousands of private sites at the edge, the\n...\nexperience\n 5 to 8+ years of experience as a Sales Engineer or Systems integrator\n Knowledge of network security technologies\n What Will Make You Stand Out (Preferred Qualifications) \n Demonstrated ability to act as a Consultative AI Advisor, guiding customers through AI change management, including mapping manual business workflows to agentic AI systems and managing expectations around non-deterministic outputs\n Industry certifications including CCNP, JNCIP, PCNSA , CISSP, or CCSP\n Experience working with large enterprise accounts\n #LI-remote\n#LI-CW1 \n Zscaler’s salary ranges are benchmarked and are determined by role and level. The range displayed on each job posting reflects the minimum and maximum target for new hire salaries for the position across all US locations and could be higher or lower based on a multitude of factors, including job-related skills, experience, and relevant education or "
+ },
+ {
+  "id": "greenhouse:okta:8499496",
+  "company": "Okta",
+  "title": "Senior Solutions Engineer, Auth0 (TOLA or Bay Area - Sourcing)",
+  "location": "Arkansas Remote; Louisiana Remote; Oklahoma Remote; Texas Remote; US Remote West Coast | San Francisco | US Remote Central",
+  "url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8499496",
+  "posted": "2026-12-18T15:11:19+00:00",
+  "comp": "$204,000 — $280,500",
+  "location_tag": "remote-US",
+  "company_tags": [
+   "saas",
    "linkedin-follow"
   ],
   "connections": 0,
-  "first_seen": "2026-12-17T17:13:53.581328+00:00",
-  "years": 4,
-  "excerpt": "Senior Solutions Engineer \n About the role\n Req FEQ128R323\n As a Senior Solutions Engineer, you will independently lead technical engagements that help customers solve data and AI challenges with the Databricks Data Intelligence Platform. You’ll combine hands-on engineering with customer-facing skills: discovering customer needs, designing solutions, building and presenting working demonstrations,\n...\nyou’ll have\n Lead technical discovery and solution design for customer workloads across data engineering, analytics, and machine learning.\n Build and deliver proofs of concept and live demonstrations on the Databricks Platform to validate solutions and advance customer decisions.\n Develop trusted, frontline technical relationships with customer engineers, data teams, and technical leaders.\n Partner with your Account Executive to develop account-level technical strategies that support platform adoption and growth.\n Explain Databricks’ technical differentiation in competitive situations through clear, hands-on demonstrations.\n Contribute reusable notebooks, solution accelerators, and reference architectures to the broader field engineering community.\n What we look for\n 4+ years of experience in data engineering, solutions architecture, technical pre-sales, or hands-on technical consulting.\n Proficiency in Python and SQL, including the ability to debug, optimize, and write production-quality code.\n Hands-on experience designing and implementing data solutions on at least one public"
+  "first_seen": "2026-12-18T16:48:33.111592+00:00",
+  "years": null,
+  "excerpt": "Secure Every Identity, from AI to Human\n Identity is the key to unlocking the potential of AI. Okta secures AI by building the trusted, neutral infrastructure that enables organizations to safely embrace this new era. This work requires a relentless drive to solve complex challenges with real-world stakes. We are looking for builders and owners who operate with speed and urgency and execute with excellence.\nThis is an opportunity to do career-defining work. We're all in on this mission. If you are too, let's talk.\n Pipeline / Talent Sourcing Notice: Please note that this is a proactive talent pipeline requisition for upcoming Senior Solutions Engineer, Auth0 headcount opening in the new year (2027), dedicated exclusively to the Auth0 product line (Customer Identity / CIAM) supporting Strategic/Named Enterprise accounts. By applying, you will be prioritized for early evaluation and interview scheduling as roles officially open. \n The Solutions Engineering Team \n At Okta, Solutions Engineers are trusted technical advisors involved in every stage of our enterprise customers’ digital transformation and application development lifecycle. Dedicated to the Auth0 platform, our team partners with flagship enterprise prospects and customers virtually and in-person through architectural presentations, executive whiteboarding sessions, and code-level design reviews.\n We are looking for strategic, builder-minded teammates who can deliver high-impact presentations and customized, code-back"
  },
  {
-  "id": "ashby:talkiatry:e9e2eb43-21ea-462e-a634-85d16ce1dfe4",
-  "company": "Talkiatry",
-  "title": "Provider Partnerships Manager - Los Angeles, CA",
-  "location": "Los Angeles, CA | United States",
-  "url": "https://jobs.ashbyhq.com/talkiatry/e9e2eb43-21ea-462e-a634-85d16ce1dfe4",
-  "posted": "2026-12-17T16:48:47.902000+00:00",
-  "comp": "$80K – $105K • Offers Commission • Offers Bonus • Uncapped Commission",
-  "location_tag": "remote-US",
+  "id": "ashby:openai:e7562d50-063b-498e-a834-a8ff067e3b3e",
+  "company": "OpenAI",
+  "title": "Workday Integrations Engineer",
+  "location": "San Francisco | San Francisco, California, United States",
+  "url": "https://jobs.ashbyhq.com/openai/e7562d50-063b-498e-a834-a8ff067e3b3e",
+  "posted": "2026-12-18T02:00:52.994000+00:00",
+  "comp": "$270K – $300K • Offers Equity",
+  "location_tag": "relocation-NYC/SF",
   "company_tags": [
-   "healthtech"
+   "saas",
+   "linkedin-follow"
   ],
   "connections": 0,
-  "first_seen": "2026-12-17T17:13:53.581328+00:00",
-  "years": null,
-  "excerpt": "We are hiring a field-based Provider Partnerships Manager who thrives on building relationships in medical settings, driving growth, and helping practices connect their patients to timely psychiatric care.\nThis role blends new business prospecting with account ownership and field engagement. You will build relationships with medical practices and health systems in your territory, educate providers and supporting staff on Talkiatry’s services, support referral success, and grow adoption over time.\nThis is a quota-carrying, field-forward role (approximately 75% territory travel) designed for someone who loves meeting providers in person, growing partnerships, and owning market success.\nTHE IDEAL CANDIDATE:\nYou’re ambitious and thrive in dynamic environments. You seek opportunities to take ownership, move fast, and see the direct impact of your work. You’re driven by purpose, motivated by helping providers connect patients to the care they need, and you bring a builder’s mindset to every relationship, opportunity, and challenge.\nYou’re a collaborative, people person who draws energy from being in the field and building relationships. Sitting behind a desk and living in spreadsheets drains you; building trust with clinicians and staff motivates you. You’re equally at home nurturing relationships and driving results. You’re competitive in the best way, motivated by growth, inspired by goals, and proud to be accountable for outcomes.\nABOUT TALKIATRY:\nTalkiatry is transforming menta"
+  "first_seen": "2026-12-18T16:48:33.111592+00:00",
+  "years": 5,
+  "excerpt": "About the Team\nOpenAI's People team helps hire, develop, and support the people building safe and beneficial AGI. Within that team, People Systems builds the technical foundation that enables our HR, recruiting, payroll, benefits, and performance operations to scale with quality, speed, and rigor.\nWe work at the intersection of HR systems, software engineering, and internal tooling. Our goal is no\n...\nyou have:\n - 5-10 years of experience in Workday engineering, integrations, platform automation, or adjacent systems engineering roles\n - Strong hands-on experience with Workday technologies such as EIB, Studio, Cloud Connect, Extend, reporting, calculated fields, security, and business process design\n - A track record of building technical solutions beyond administration or configuration alone, including automation, scripting, debugging, and systems design\n - Comfort working in Git-based environments with modern software development practices\n - Strong fluency with CLI-based workflows and developer tools\n - Experience designing and supporting production integrations with a high bar for reliability, security, and data quality\n - Strong problem-solving skills and the ability to work through ambig"
  },
  {
-  "id": "ashby:talkiatry:675b39c0-9a5a-4037-8021-7d8d073a6c1b",
-  "company": "Talkiatry",
-  "title": "Provider Partnerships Manager - Salt Lake City, UT",
-  "location": "Salt Lake City, UT | Salt Lake City, Utah, United States",
-  "url": "https://jobs.ashbyhq.com/talkiatry/675b39c0-9a5a-4037-8021-7d8d073a6c1b",
-  "posted": "2026-12-17T15:57:30.368000+00:00",
-  "comp": "$80K – $105K • Offers Commission • Offers Bonus • Uncapped Commission",
-  "location_tag": "remote-US",
-  "company_tags": [
-   "healthtech"
-  ],
-  "connections": 0,
-  "first_seen": "2026-12-17T17:13:53.581328+00:00",
-  "years": null,
-  "excerpt": "We are hiring a field-based Provider Partnerships Manager who thrives on building relationships in medical settings, driving growth, and helping practices connect their patients to timely psychiatric care.\nThis role blends new business prospecting with account ownership and field engagement. You will build relationships with medical practices and health systems in your territory, educate providers and supporting staff on Talkiatry’s services, support referral success, and grow adoption over time.\nThis is a quota-carrying, field-forward role (approximately 75% territory travel) designed for someone who loves meeting providers in person, growing partnerships, and owning market success.\nTHE IDEAL CANDIDATE:\nYou’re ambitious and thrive in dynamic environments. You seek opportunities to take ownership, move fast, and see the direct impact of your work. You’re driven by purpose, motivated by helping providers connect patients to the care they need, and you bring a builder’s mindset to every relationship, opportunity, and challenge.\nYou’re a collaborative, people person who draws energy from being in the field and building relationships. Sitting behind a desk and living in spreadsheets drains you; building trust with clinicians and staff motivates you. You’re equally at home nurturing relationships and driving results. You’re competitive in the best way, motivated by growth, inspired by goals, and proud to be accountable for outcomes.\nABOUT TALKIATRY:\nTalkiatry is transforming menta"
- },
- {
-  "id": "greenhouse:cordance:5513675008",
-  "company": "Cordance",
-  "title": "Onboarding Specialist",
-  "location": "United States - Remote",
-  "url": "https://job-boards.greenhouse.io/cordance/jobs/5513675008",
-  "posted": "2026-12-17T15:53:56+00:00",
+  "id": "greenhouse:chainguard:4728582006",
+  "company": "Chainguard",
+  "title": "Enterprise Sales Engineer - Central",
+  "location": "United States - Remote | Remote - US",
+  "url": "https://job-boards.greenhouse.io/chainguard/jobs/4728582006",
+  "posted": "2026-12-18T01:30:38+00:00",
   "comp": "",
   "location_tag": "remote-US",
   "company_tags": [
-   "saas"
+   "connection"
   ],
-  "connections": 0,
-  "first_seen": "2026-12-17T17:13:53.581328+00:00",
-  "years": null,
-  "excerpt": "Cordance is dedicated to accelerating the growth of vertically focused business-to-business (B2B) software-as-a-service (SaaS) companies through acquisition and long-term tactical and financial guidance. We’re experienced operators and subject-matter experts with a passion for software and building businesses. We partner with founders to help them scale their businesses and realize their companies’ full potential.\n We look for businesses with strong leadership and high potential for profitable growth, and work together to increase year-over-year revenue, company efficiency, and impact. Cordance envisions that all companies we work with achieve their full potential. We embrace what makes each company great and build on those foundations. We believe in elevating a company as it scales, delivering dignity to the organization and its employees, and sharing a passion for building a legacy.\n Position Overview\n As an Onboarding & Implementation Specialist, you’ll be the bridge between our customers and our technology teams, ensuring that each customer’s onboarding experience is seamless, structured, and aligned with their business goals. You’ll manage the end-to-end implementation process for new and expanding customers, working closely with sales, product, support, and success teams to ensure successful launches with measurable outcomes.\n This is a hands-on role ideal for someone who enjoys translating business needs into action, solving complex onboarding challenges, and helping c"
- },
- {
-  "id": "ashby:writer:30144ea0-2470-4a48-b3f2-dc4df798a9e5",
-  "company": "Writer",
-  "title": "Sales development representative (US)",
-  "location": "San Francisco, CA | Chicago, IL | New York City, NY | San Francisco, California, United States",
-  "url": "https://jobs.ashbyhq.com/WRITER/30144ea0-2470-4a48-b3f2-dc4df798a9e5",
-  "posted": "2026-12-16T23:39:32.988000+00:00",
-  "comp": "$90K – $110K • Offers Equity • Offers Commission",
-  "location_tag": "remote-US",
-  "company_tags": [
-   "saas"
-  ],
-  "connections": 0,
-  "first_seen": "2026-12-17T17:13:53.581328+00:00",
-  "years": 2,
-  "excerpt": "🚀 About WRITER\nWRITER is the AI platform built for the world’s most ambitious marketing and revenue teams, bringing the frontier of AI to the people who drive enterprise growth. With WRITER, autonomous agents work across the buyer journey, continuously executing on market signals and enterprise intelligence to grow revenue faster. Every agent action and asset is grounded in trust, built on an Enterprise Brain that unites brand, product, and company knowledge with fiduciary-grade governance and compliance. \nFortune 500 companies are transforming how they go to market with WRITER, including 3 of the top 5 US banks, 2 of the 5 largest global CPG conglomerates, and 4 of the top 5 US healthcare insurers. Founded in 2020, WRITER is backed by investors including Insight Partners, ICONIQ, Radical Ventures, Premji Invest, Balderton, B Capital, Salesforce Ventures, Adobe Ventures, Accenture, Citi Ventures, IBM Ventures, WndrCo, and others. Learn more at WRITER.com http://WRITER.com.\n📐 About the role\nAs a sales development representative at WRITER, you'll be on the front lines of the enterprise AI revolution - the very first conversation many Fortune 500 buyers will ever have about our platform. You won't just be dialing for meetings; you'll be shaping how the world's largest companies understand and adopt generative AI. Every discovery call you run, every account you break into, and every qualified opportunity you hand off directly feeds the pipeline that powers WRITER's next phase of "
- },
- {
-  "id": "ashby:writer:f46621ab-1532-402f-9cd6-96b03f9eaec5",
-  "company": "Writer",
-  "title": "AI deployment engineer (West)",
-  "location": "San Francisco, CA | Seattle, WA | San Francisco, California, United States",
-  "url": "https://jobs.ashbyhq.com/WRITER/f46621ab-1532-402f-9cd6-96b03f9eaec5",
-  "posted": "2026-12-16T23:31:59.873000+00:00",
-  "comp": "$146K – $204K • Offers Equity",
-  "location_tag": "remote-US",
-  "company_tags": [
-   "saas"
-  ],
-  "connections": 0,
-  "first_seen": "2026-12-17T17:13:53.581328+00:00",
+  "connections": 1,
+  "first_seen": "2026-12-18T16:48:33.111592+00:00",
   "years": 3,
-  "excerpt": "🚀 ABOUT WRITER\nWRITER is the AI platform built for the world’s most ambitious marketing and revenue teams, bringing the frontier of AI to the people who drive enterprise growth. With WRITER, autonomous agents work across the buyer journey, continuously executing on market signals and enterprise intelligence to grow revenue faster. Every agent action and asset is grounded in trust, built on an Enterprise Brain that unites brand, product, and company knowledge with fiduciary-grade governance and compliance. \nFortune 500 companies are transforming how they go to market with WRITER, including 3 of the top 5 US banks, 2 of the 5 largest global CPG conglomerates, and 4 of the top 5 US healthcare insurers. Founded in 2020, WRITER is backed by investors including Insight Partners, ICONIQ, Radical Ventures, Premji Invest, Balderton, B Capital, Salesforce Ventures, Adobe Ventures, Accenture, Citi Ventures, IBM Ventures, WndrCo, and others. Learn more at WRITER.com http://WRITER.com.\n📐 ABOUT THE ROLE\nAs a deployment engineer at WRITER, you'll be at the forefront of expanding human capacity through superintelligence. This isn't just a technical role; it's a deeply influential one where you'll partner directly with our leading enterprise customers. Your expertise will be crucial in uncovering their unique business challenges and architecting AI-powered solutions that leverage our powerful platform and enterprise-grade LLMs. You'll transform complex needs into tangible, high-impact applica"
+  "excerpt": "Chainguard is the trusted source for open source. By delivering hardened, secure, and production-ready builds of all the open source software engineers and AI agents rely on, Chainguard helps organizations build faster, stay compliant, and eliminate risk. \nOur customers include Fortune 500 enterprises and global industry leaders, including Anduril, Canva, Fortinet, Hewlett Packard Enterprise, Open\n...\nWhat we're looking for: \n Experience as a Sales Engineer / Pre-Sales Engineer\n Experience with MEDDPICC and or Command of the Message sales frameworks\n Experience selling into Enterprise (3+ years) and Mid Market prospects\n Experience in the following areas:\n Container technologies (Kubernetes, Serverless, Docker)\n Cloud technology (AWS, Azure, Google, etc.)\n Cloud security or containers security\n App Security\n Startup experience\n Smart and passionate people that can persevere to success.\n People acting as trusted advisors, able to build credibility with customers.\n Strong team players committed to help and mentor their peers.\n *Must be located in the Central region of the US\n About Us\n We live and breathe our company values:\n We are customer obsessed — We focus on delivering solutions to our customers that create value and make their lives better.\n We have a bias for intentional action — We prioritize, plan, try things, and fail fast.\n We don't take ourselves too seriously (but we do serious work) — We are solving an important problem which takes focus, but we also like to enjo"
  },
  {
-  "id": "ashby:writer:2236b10d-5bd1-4968-89b9-9a1c3d17857a",
-  "company": "Writer",
-  "title": "AI deployment engineer (Central)",
-  "location": "Chicago, IL | Austin, TX | Chicago, Illinois , United States",
-  "url": "https://jobs.ashbyhq.com/WRITER/2236b10d-5bd1-4968-89b9-9a1c3d17857a",
-  "posted": "2026-12-16T23:31:11.364000+00:00",
-  "comp": "$132K – $184K • Offers Equity",
-  "location_tag": "remote-US",
-  "company_tags": [
-   "saas"
-  ],
-  "connections": 0,
-  "first_seen": "2026-12-17T17:13:53.581328+00:00",
-  "years": 3,
-  "excerpt": "🚀 ABOUT WRITER\nWRITER is the AI platform built for the world’s most ambitious marketing and revenue teams, bringing the frontier of AI to the people who drive enterprise growth. With WRITER, autonomous agents work across the buyer journey, continuously executing on market signals and enterprise intelligence to grow revenue faster. Every agent action and asset is grounded in trust, built on an Enterprise Brain that unites brand, product, and company knowledge with fiduciary-grade governance and compliance. \nFortune 500 companies are transforming how they go to market with WRITER, including 3 of the top 5 US banks, 2 of the 5 largest global CPG conglomerates, and 4 of the top 5 US healthcare insurers. Founded in 2020, WRITER is backed by investors including Insight Partners, ICONIQ, Radical Ventures, Premji Invest, Balderton, B Capital, Salesforce Ventures, Adobe Ventures, Accenture, Citi Ventures, IBM Ventures, WndrCo, and others. Learn more at WRITER.com http://WRITER.com.\n📐 ABOUT THE ROLE\nAs a deployment engineer at WRITER, you'll be at the forefront of expanding human capacity through superintelligence. This isn't just a technical role; it's a deeply influential one where you'll partner directly with our leading enterprise customers. Your expertise will be crucial in uncovering their unique business challenges and architecting AI-powered solutions that leverage our powerful platform and enterprise-grade LLMs. You'll transform complex needs into tangible, high-impact applica"
- },
- {
-  "id": "greenhouse:toast:8496338",
+  "id": "greenhouse:toast:8486316",
   "company": "Toast",
-  "title": "Enterprise Onboarding Consultant III, Sports & Entertainment",
-  "location": "Remote, US | Field Position - USA",
-  "url": "https://careers.toasttab.com/jobs?gh_jid=8496338",
-  "posted": "2026-12-16T20:26:28+00:00",
-  "comp": "$93,000 — $149,000",
+  "title": "Onboarding Consultant I, SMB MLO (Spanish)",
+  "location": "Remote, US | Remote - USA",
+  "url": "https://careers.toasttab.com/jobs?gh_jid=8486316",
+  "posted": "2026-12-17T23:18:50+00:00",
+  "comp": "$70,000 — $80,000",
   "location_tag": "remote-US",
   "company_tags": [
    "saas",
    "linkedin-follow"
   ],
   "connections": 2,
-  "first_seen": "2026-12-17T17:13:53.581328+00:00",
-  "years": 6,
-  "excerpt": "Toast creates technology to help restaurants and local businesses succeed in a digital world, helping business owners operate, increase sales, engage customers, and keep employees happy.\n A day in the life \n As a Sports & Entertainment Enterprise Onboarding Consultant, you are the owner of the implementation experience for our largest and most complex customers and brands with 500+ revenue centers. You will partner with Enterprise customers within Sports & Entertainment for years, bringing on new brands and locations onto Toast in the future. The needs of an Enterprise customer are dynamic, which means the way that we work together should be too. The competitive advantage of having an Enterprise Onboarding Consultant is a trusted partner with deep industry knowledge, strong project management skills and vested interest in the success of the customer as an extension of the brand themselves.\n What you'll do (Responsibilities) \n Lead the Customer Onboarding Journey: Serve as the primary owner and trusted advisor for the end-to-end onboarding experience for MSA signature from sales cycle through implementation for our most complex, and largest geographical customers.\n Demonstrate Autonomy & Extreme Ownership: Operate with high autonomy in a fast-paced, evolving environment. Take full responsibility for results by proactively solving problems, managing competing priorities, and delivering under pressure.\n Own Implementation Success: Oversee a robust portfolio of 50+ concurrent ent"
+  "first_seen": "2026-12-18T16:48:33.111592+00:00",
+  "years": 1,
+  "excerpt": "Toast creates technology to help restaurants and local businesses succeed in a digital world, helping business owners operate, increase sales, engage customers, and keep employees happy.\n A day in the life \n The Multi-Language Onboarding Team is a new venture from Toast, building out our sales and servicing capacity to customers whose primary language is Spanish. As an Onboarding Consultant with o\n...\nskills\n What will help you stand out (Nonessential Skills/Nice to Haves) \n 1+ years of experience using a POS (Point of Sale) software, ideally in the service industry \n Experience with Salesforce CRM\n Experience working in the tech industry or for a SAAS company \n Training, teaching, or development experience\n AI at Toast \n At Toast, one of our company values is that we're hungry to build and learn. We believe learning new AI tools empowers us to build for our customers faster, more independently, and with higher quality. We provide these tools across all disciplines, from Engineering and Product to Sales and Support, and are inspired by how our Toasters are already driving real value with them. The people who thrive here are those who embrace changes that let us build more for our customers; it’s a core part of our culture.\n Our Total Rewards Philosophy \n We strive to provide competitive compensation and benefits programs th"
  },
  {
-  "id": "greenhouse:databricks:8979818002",
-  "company": "Databricks",
-  "title": "Sr. Forward Deployed Engineer (Financial Services)",
-  "location": "Boston, Massachusetts | Remote - California | Philadelphia, Pennsylvania | Remote - California | Atlanta, Georgia | Remote - California | New York City, New York | Remote - California | Central - Unit",
-  "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8979818002",
-  "posted": "2026-12-16T00:09:22+00:00",
-  "comp": "$182,000 — $250,208",
+  "id": "ashby:openai:1feb4383-2671-43f1-8ab6-6b06e63104ef",
+  "company": "OpenAI",
+  "title": "Deployment Lead, Cyber",
+  "location": "San Francisco | New York City | San Francisco, California, United States",
+  "url": "https://jobs.ashbyhq.com/openai/1feb4383-2671-43f1-8ab6-6b06e63104ef",
+  "posted": "2026-12-17T22:28:13.216000+00:00",
+  "comp": "$207K – $294K • Offers Equity",
+  "location_tag": "remote-US",
+  "company_tags": [
+   "saas",
+   "linkedin-follow"
+  ],
+  "connections": 0,
+  "first_seen": "2026-12-18T16:48:33.111592+00:00",
+  "years": 7,
+  "excerpt": "About the Team\nOpenAI’s Forward Deployed Engineering (FDE) team builds with customers to bring frontier AI into production. Our Cyber FDE team partners with security and engineering teams that defend critical systems, from enterprise software to core infrastructure. We work closely with Product, Research, and Go-to-Market to adapt our products and models to customers’ most complex cybersecurity challenges.\nAbout the Role\nAs a founding Deployment Lead on our Cyber FDE team, you’ll help define our Cyber FDE strategy and lead some of OpenAI’s most strategic AI engagements from the first executive conversation through production and adoption. You’ll partner with customer security leaders, engineers, and account directors to identify high-impact opportunities, build a case for investment, and define a path to production.\nYou’ll own delivery end-to-end, embedding with customer security teams to understand workflows, establish success criteria, and drive measurable outcomes. Engagements may range from helping teams close vulnerabilities across hundreds of thousands of repositories to helping defenders uncover and respond to coordinated attacks.\nThis is a high-trust, high-autonomy role that requires deep technical delivery expertise, extreme ownership, and the ability to navigate complex engineering problems and competing priorities in high-stakes environments.\nThis role is based in New York City or San Francisco. We use a hybrid work model of 3 days in the office per week. We offer "
+ },
+ {
+  "id": "ashby:openai:e2eb2fe4-dcd3-4897-9d02-53c0b71aa54a",
+  "company": "OpenAI",
+  "title": "Deployment Lead, Physical Engineering",
+  "location": "San Francisco | San Francisco, California, United States",
+  "url": "https://jobs.ashbyhq.com/openai/e2eb2fe4-dcd3-4897-9d02-53c0b71aa54a",
+  "posted": "2026-12-17T22:27:31.137000+00:00",
+  "comp": "$207K – $294K • Offers Equity",
+  "location_tag": "remote-US",
+  "company_tags": [
+   "saas",
+   "linkedin-follow"
+  ],
+  "connections": 0,
+  "first_seen": "2026-12-18T16:48:33.111592+00:00",
+  "years": 7,
+  "excerpt": "About the Team\nOpenAI’s Forward Deployed Engineering (FDE) team for Physical Engineering partners with customers to turn research breakthroughs into production systems. Our customers design devices, manufacture products, and construct data centers. We operate at the intersection of customer delivery and core platform development.\nAbout the Role\nAs a Deployment Lead, you’ll lead some of OpenAI’s most strategic Physical AI engagements from the first executive conversation through production and adoption. You’ll work with executive sponsors to understand what they want to change, spend time with the people who do the work today, and partner with engineers to test what’s feasible. Alongside the account director, you’ll turn what you learn into a case for investment and a deployment plan both teams can commit to.\nYou will own delivery end-to-end: embedding with customers to map workflows and success criteria, ensuring components ship on time, and leading readiness and change management for adoption. You’ll track progress, manage dependencies, make sequencing decisions, and drive 0→1 prototypes through MVP and scale. You will also share field insights with Product and Research to guide roadmap and priorities.\nSuccess will be measured first and foremost by impact - deployments that deliver measurable value against customer goals, drive adoption, and become critical to their workflows. Additional measures of success include delivery reliability (milestones hit), operating leverage (p"
+ },
+ {
+  "id": "greenhouse:vercel:6297106004",
+  "company": "Vercel",
+  "title": "Senior Partner Manager",
+  "location": "Hybrid - San Francisco, New York City, Austin | Office - Austin | Office - New York City | Office - San Francisco",
+  "url": "https://job-boards.greenhouse.io/vercel/jobs/6297106004",
+  "posted": "2026-12-17T22:12:21+00:00",
+  "comp": "$170,000 - $208,000",
+  "location_tag": "relocation-NYC/SF",
+  "company_tags": [
+   "saas"
+  ],
+  "connections": 2,
+  "first_seen": "2026-12-18T16:48:33.111592+00:00",
+  "years": 6,
+  "excerpt": "About Vercel:\n Vercel is the agentic infrastructure company, freeing people and agents to ship what's next. For more than a decade we've helped builders move from idea to production with speed, security, and exceptional developer experience. \n Now we're scaling our products for both agents and people to ship and run software, built in the open and trusted by OpenAI, PayPal, Ramp, Supreme, and mill\n...\nAbout You:\n 6+ years of experience in sales, partnerships, or business development\n Owned end-to-end partner deal processes, including negotiation\n Built and sustained executive-level relationships across complex partner organizations\n Aligned cross-functional teams on shared partner goals and delivery\n Working knowledge of the developer, modern web, and AI agent ecosystem\n Can explain joint solutions to both technical and business stakeholders\n Bonus If You:\n Have partnerships or business development experience at a SaaS or developer tooling company\n Have experience working with AI native agencies or solution partners\n Compensation & Benefits:\n Competitive compensation package, including equity.\n Inclusive Healthcare Package.\n Learn and Grow - we provide mentorship and send you to events that help you build your network and skills.\n Flexible Time Off.\n We will provide you the gear you need to do your role, and a WFH budget for you to outfit your space as needed.\n The San Francisco, CA base pay range for this role is $170,000 - $208,000. Actual salary will be based on job-relate"
+ },
+ {
+  "id": "ashby:talkiatry:050c05f7-9d7e-4260-9bfe-57f09f9a28d1",
+  "company": "Talkiatry",
+  "title": "Provider Partnerships Manager - Central | Edison, NJ",
+  "location": "Edison, NJ",
+  "url": "https://jobs.ashbyhq.com/talkiatry/050c05f7-9d7e-4260-9bfe-57f09f9a28d1",
+  "posted": "2026-12-17T18:24:16.186000+00:00",
+  "comp": "$80K – $95K • Offers Commission • Offers Bonus • Uncapped Commission",
   "location_tag": "remote-unclear",
+  "company_tags": [
+   "healthtech"
+  ],
+  "connections": 0,
+  "first_seen": "2026-12-18T16:48:33.111592+00:00",
+  "years": null,
+  "excerpt": "We are hiring a field-based Provider Partnerships Manager who thrives on building relationships in medical settings, driving growth, and helping practices connect their patients to timely psychiatric care.\nThis role blends new business prospecting with account ownership and field engagement. You will build relationships with medical practices and health systems in your territory, educate providers and supporting staff on Talkiatry’s services, support referral success, and grow adoption over time.\nThis is a quota-carrying, field-forward role (approximately 75% territory travel) designed for someone who loves meeting providers in person, growing partnerships, and owning market success.\nTHE IDEAL CANDIDATE:\nYou’re ambitious and thrive in dynamic environments. You seek opportunities to take ownership, move fast, and see the direct impact of your work. You’re driven by purpose, motivated by helping providers connect patients to the care they need, and you bring a builder’s mindset to every relationship, opportunity, and challenge.\nYou’re a collaborative, people person who draws energy from being in the field and building relationships. Sitting behind a desk and living in spreadsheets drains you; building trust with clinicians and staff motivates you. You’re equally at home nurturing relationships and driving results. You’re competitive in the best way, motivated by growth, inspired by goals, and proud to be accountable for outcomes.\nABOUT TALKIATRY:\nTalkiatry is transforming menta"
+ },
+ {
+  "id": "ashby:docker:1fe084b8-bce4-4470-8263-0c95b12b510f",
+  "company": "Docker",
+  "title": "Senior Technical Account Manager",
+  "location": "Canada | United States",
+  "url": "https://jobs.ashbyhq.com/docker/1fe084b8-bce4-4470-8263-0c95b12b510f",
+  "posted": "2026-12-17T17:49:29.059000+00:00",
+  "comp": "$161,280",
+  "location_tag": "remote-US",
   "company_tags": [
    "linkedin-follow"
   ],
   "connections": 0,
-  "first_seen": "2026-12-17T17:13:53.581328+00:00",
-  "years": 6,
-  "excerpt": "CSQ327R59\n As a Forward Deployed Engineer (FDE) you will work with customers to build and productionize solutions to their data & AI challenges using the Databricks platform. You will own the architecture, lead design decisions, and implement end-to-end systems spanning data engineering, AI, and application development. We work cross-functionally to shape long-term strategic priorities and initiatives alongside engineering, product, and developer relations. FDEs deliver with customer empathy, integrating with client systems, training, and other technical needs to help customers get most value out of their data. \n This is a hands-on, customer-facing role for builders who thrive at the intersection of technology and business impact. The ideal candidate combines engineering expertise with adaptability, curiosity, and a passion for working with customers and teammates to solve complex problems that drive measurable outcomes. FDEs are billable and know how to complete projects according to specification with exceptional customer empathy.\n The impact you will have:\n Production Solution Delivery: Lead impactful customer technical projects by delivering production-grade systems, designing and building reference architectures, custom applications and data ingestion and ML/AI model integration\n Transformational Impact: Guide strategic customers as they implement transformational big data projects including end-to-end design, build and deployment of industry-leading big data and AI appl"
+  "first_seen": "2026-12-18T16:48:33.111592+00:00",
+  "years": 4,
+  "excerpt": "ABOUT DOCKER\nDocker is the platform at the center of how intelligent software gets built. For more than a decade, Docker has helped millions of developers and thousands of organizations build, ship, and run software consistently across any environment. Today, Docker extends that same trust to the AI era. Docker Hardened Images https://www.docker.com/resources/containers-are-the-new-supply-chain-at\n...\nQUALIFICATIONS\n - 4+ years in a customer-facing technical role (e.g., TAM, Solutions Architect, DevOps Consultant, Customer Engineer).\n - Strong understanding of Docker, Kubernetes, CI/CD, IaC, and cloud-native development practices.\n - Proven ability to translate technical capabilities into business outcomes and drive measurable customer value.\n - Excellent communication skills across both technical and executive audiences.\n - Skilled at identifying patterns and building long-term strategies beyond point solutions.\n - Comfortable working cross-functionally in a global, distributed organization.\nBonus Qualifications\n - Experience with developer-first platforms or PLG (product-led g"
+ },
+ {
+  "id": "ashby:talkiatry:41bcaa42-5bde-4380-bcc5-4d0f7ed89964",
+  "company": "Talkiatry",
+  "title": "Provider Partnerships Manager - Portland, OR",
+  "location": "Portland, OR | Portland, Oregon, United States",
+  "url": "https://jobs.ashbyhq.com/talkiatry/41bcaa42-5bde-4380-bcc5-4d0f7ed89964",
+  "posted": "2026-12-17T17:31:36.993000+00:00",
+  "comp": "$80K – $105K • Offers Commission • Offers Bonus • Uncapped Commission",
+  "location_tag": "remote-US",
+  "company_tags": [
+   "healthtech"
+  ],
+  "connections": 0,
+  "first_seen": "2026-12-18T16:48:33.111592+00:00",
+  "years": null,
+  "excerpt": "We are hiring a field-based Provider Partnerships Manager who thrives on building relationships in medical settings, driving growth, and helping practices connect their patients to timely psychiatric care.\nThis role blends new business prospecting with account ownership and field engagement. You will build relationships with medical practices and health systems in your territory, educate providers and supporting staff on Talkiatry’s services, support referral success, and grow adoption over time.\nThis is a quota-carrying, field-forward role (approximately 75% territory travel) designed for someone who loves meeting providers in person, growing partnerships, and owning market success.\nTHE IDEAL CANDIDATE:\nYou’re ambitious and thrive in dynamic environments. You seek opportunities to take ownership, move fast, and see the direct impact of your work. You’re driven by purpose, motivated by helping providers connect patients to the care they need, and you bring a builder’s mindset to every relationship, opportunity, and challenge.\nYou’re a collaborative, people person who draws energy from being in the field and building relationships. Sitting behind a desk and living in spreadsheets drains you; building trust with clinicians and staff motivates you. You’re equally at home nurturing relationships and driving results. You’re competitive in the best way, motivated by growth, inspired by goals, and proud to be accountable for outcomes.\nABOUT TALKIATRY:\nTalkiatry is transforming menta"
+ },
+ {
+  "id": "greenhouse:databricks:8979814002",
+  "company": "Databricks",
+  "title": "Sr. Forward Deployed Engineer (Industries)",
+  "location": "United States | Remote - California",
+  "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8979814002",
+  "posted": "2026-12-16T00:09:04+00:00",
+  "comp": "$182,000 — $250,208",
+  "location_tag": "remote-US",
+  "company_tags": [
+   "linkedin-follow"
+  ],
+  "connections": 0,
+  "first_seen": "2026-12-18T16:48:33.111592+00:00",
+  "years": 5,
+  "excerpt": "P-1636\n As a Forward Deployed Engineer (FDE) you will work with customers to build and productionize solutions to their data & AI challenges using the Databricks platform. You will own the architecture, lead design decisions, and implement end-to-end systems spanning data engineering, AI, and application development. We work cross-functionally to shape long-term strategic priorities and initiatives alongside engineering, product, and developer relations. FDEs deliver with customer empathy, integrating with client systems, training, and other technical needs to help customers get most value out of their data. \n This is a hands-on, customer-facing role for builders who thrive at the intersection of technology and business impact. The ideal candidate combines engineering expertise with adaptability, curiosity, and a passion for working with customers and teammates to solve complex problems that drive measurable outcomes. FDEs are billable and know how to complete projects according to specification with exceptional customer empathy.\n The impact you will have:\n Production Solution Delivery : Lead impactful customer technical projects by delivering production-grade systems, designing and building reference architectures, custom applications and data ingestion and ML/AI model integration\n Transformational Impact : Guide strategic customers as they implement transformational big data projects including end-to-end design, build and deployment of industry-leading big data and AI appli"
  }
 ]
