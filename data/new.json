@@ -1,5 +1,108 @@
 [
  {
+  "id": "greenhouse:lattice:8979936002",
+  "company": "Lattice",
+  "title": "GTM Engineer (Temporary)",
+  "location": "Remote - US | Remote - U.S.",
+  "url": "https://lattice.com/job?gh_jid=8979936002",
+  "posted": "2026-12-18T22:29:04+00:00",
+  "comp": "",
+  "location_tag": "remote-US",
+  "company_tags": [
+   "saas"
+  ],
+  "connections": 0,
+  "first_seen": "2026-12-19T15:55:29.139373+00:00",
+  "years": null,
+  "excerpt": "This is GTM at Lattice \n We are looking for a GTM Engineer to help modernize how our revenue organization operates through AI-powered workflows, automation, and business intelligence systems.\n This is an individual contributor role for someone who can both set the direction and do the work. You will develop and execute a strategy for applying AI across Sales, Marketing, and Customer Success—identifying high-impact opportunities, prioritizing a roadmap, managing initiatives, and personally building AI-powered workflows and applications.\n This role sits at the intersection of Go-to-Market, Revenue Operations, Data, and Business Systems. You’ll work closely with RevOps, Finance, Data, and GTM leadership to understand business needs and turn fragmented processes into scalable AI-enabled solutions.\n You’ll partner with technical teams when needed, but you should be comfortable independently designing, building, launching, and improving solutions. This is a hands-on builder role with direct responsibility for delivering results.\n What You Will Own \n GTM AI Strategy & Roadmap \n Develop and drive a practical strategy for infusing AI into the revenue organization.\n This includes:\n Partnering with GTM leaders and teams to understand their goals, workflows, and operational challenges\n Identifying opportunities where AI can improve efficiency, insights, and execution\n Evaluating and prioritizing use cases based on business impact, feasibility, and team capacity\n Developing and maintainin"
+ },
+ {
+  "id": "ashby:modal:670abc68-f1a0-415e-ac90-8bd477746d9b",
+  "company": "Modal",
+  "title": "GTM Engineer - AE Velocity",
+  "location": "San Francisco | New York | San Francisco, California, USA",
+  "url": "https://jobs.ashbyhq.com/modal/670abc68-f1a0-415e-ac90-8bd477746d9b",
+  "posted": "2026-12-18T21:58:05.272000+00:00",
+  "comp": "$230K – $265K",
+  "location_tag": "relocation-NYC/SF",
+  "company_tags": [
+   "saas"
+  ],
+  "connections": 0,
+  "first_seen": "2026-12-19T15:55:29.139373+00:00",
+  "years": null,
+  "excerpt": "ABOUT US:\nAI NEEDS A NEW INFRASTRUCTURE LAYER. WE'RE BUILDING IT AT MODAL.\nEvery era of computing brought new workloads that previous infrastructure couldn't support: mainframes, databases, and the cloud. Each time, the company that rebuilt the layer underneath defined the decade. AI is no different, except it touches everything instead of one slice, and the window to build the layer underneath it is open right now.\nOur customers include category-defining companies like Ramp https://modal.com/blog/how-ramp-built-a-full-context-background-coding-agent-on-modal, Cognition, DoorDash, and Suno. They rely on Modal for instant GPU access, sub-second container starts, and native storage, so it's simple to serve low-latency inference, fine-tune models, and access production-ready sandboxes at scale.\nWe've passed $1B in annualized run rate, up 15x from a year ago. In October 2026 we raised a $750M Series D led by Accel at a $15.75B valuation.\nOur team includes creators of popular open-source projects (e.g., Seaborn https://github.com/mwaskom/seaborn, Luigi https://github.com/spotify/luigi), academic researchers, international olympiad medalists, and experienced engineering and product leaders with decades of experience.\nABOUT GTM ENGINEERING:\nGTM Engineering is responsible for the data, business logic, workflows, and agents that enable our Marketing and Sales teams to help customers get the most out of Modal.\nLike the infrastructure beneath the Magic Kingdom https://en.wikipedia.org/w"
+ },
+ {
+  "id": "greenhouse:brex:8993786002",
+  "company": "Brex",
+  "title": "Enterprise Customer Success Manager",
+  "location": "Vancouver, British Columbia, Canada | New York, NY | San Francisco, CA | Seattle, WA | Vancouver | San Francisco, California, United States | New York, NY | San Francisco, CA | Seattle, WA | Vancouver",
+  "url": "https://www.brex.com/careers/8993786002?gh_jid=8993786002",
+  "posted": "2026-12-18T21:37:36+00:00",
+  "comp": "$130,000 - $165,000",
+  "location_tag": "relocation-NYC/SF",
+  "company_tags": [
+   "fintech",
+   "linkedin-follow"
+  ],
+  "connections": 0,
+  "first_seen": "2026-12-19T15:55:29.139373+00:00",
+  "years": 4,
+  "excerpt": "Why join us \n Brex is the intelligent finance platform that enables companies to spend smarter and move faster in more than 200 markets. By combining global corporate cards and banking with intuitive spend management, bill pay, and travel software, Brex enables founders and finance teams to accelerate operations, gain real-time visibility, and control spend effortlessly. Brex’s AI-native automatio\n...\nRequirements \n 4+ years in a customer-facing role owning account health, executive relationships, or expansion strategy.\n Direct experience with core accounting workflows, such as invoice processing, T&E tracking, budgeting, accounts payable, ERP systems (e.g., NetSuite, QuickBooks), or spend management tools.\n Experience managing complex, global enterprise accounts (10,000+ employees), with the ability to navigate nuanced org structures and build durable partnerships.\n Strong business acumen with a finance-first mindset"
+ },
+ {
+  "id": "greenhouse:talkspace:6301500004",
+  "company": "Talkspace",
+  "title": "Implementation & Operations Lead, Care Connect",
+  "location": "New York, NY (Remote) | Talkspace",
+  "url": "https://www.talkspace.com/careers/job?gh_jid=6301500004",
+  "posted": "2026-12-18T20:56:32+00:00",
+  "comp": "$90,000",
+  "location_tag": "remote-unclear",
+  "company_tags": [
+   "linkedin-follow"
+  ],
+  "connections": 0,
+  "first_seen": "2026-12-19T15:55:29.139373+00:00",
+  "years": 7,
+  "excerpt": "At Talkspace, we are committed to fostering a diverse, equitable, inclusive, and belonging-centered workplace where everyone can thrive while making a difference in mental health. Want to help over two million people receive quality mental healthcare? Come join our mission of getting therapy in the hands of everyone! \n We are looking for an experienced Implementation & Operations Lead, Care Connec\n...\nAbout You \n 7-10 years of experience in training, change management, implementation, or operations, ideally in healthcare, behavioral health, or health tech\n Proven track record leading multi-site software rollouts, including direct work with executive stakeholders (hospital or health system leadership) as well as front-line users\n Experience building rollout approaches, training curricula, or adoption frameworks from the ground up, not only running an existing process\n Proficiency in understanding and monitoring KPIs, with the ability to spot trends and make practical recommendations for areas of improvement\n Comfort learning a product deeply and teaching it to non-technical users, from front-line staff to leadership\n Clear writing and polished presentation skills, with the ability to produce training content that people use\n Strong organizational skills, and comfort managing several facility launches in parallel\n Willingness to stay hands-on, from building materials to supporting go-lives\n Bonus Points \n Experience working in or alongside a hospital setting, such as a hospital"
+ },
+ {
+  "id": "ashby:temporal:cc7bb102-f3c5-413e-a096-1eb5cfdc2882",
+  "company": "Temporal",
+  "title": "Sr. Business Development Representative",
+  "location": "San Francisco, California | San Francisco, California, United States",
+  "url": "https://jobs.ashbyhq.com/temporal/cc7bb102-f3c5-413e-a096-1eb5cfdc2882",
+  "posted": "2026-12-18T17:47:32.124000+00:00",
+  "comp": "$84K • Offers Equity • $36K Commission",
+  "location_tag": "remote-US",
+  "company_tags": [
+   "saas"
+  ],
+  "connections": 0,
+  "first_seen": "2026-12-19T15:55:29.139373+00:00",
+  "years": 2,
+  "excerpt": "ROLE SUMMARY\nWe are looking for a motivated and enthusiastic Sr. Business Development Representative to join the growing Temporal team in San Francisco. Our BDRs will work hand in hand with the Sales Team to generate leads and build customer pipelines. This is an entry-level role with a dedicated growth path and training to be a great sales professional. We are looking for self-starters with a pas\n...\nWHAT YOU'LL NEED\n - 2+ years of experience in prospecting roles.\n - Excellent in-person, phone, and written customer communication skills.\n - Must be able to interact and communicate with individuals at all levels of the organization.\n - Ability to make formal and informal presentations to staff and clients.\n - Ability to prioritize work assignments and shift work efforts based on the needs of the department or business goals.\n - Proficient PC, Spreadsheet, Salesforce.com, and Google Docs skills required.\n - Ability to manage time effectively, work independently, and be self-motivated\n - Prior track record of achievement in positions with accountability.\n - Ability to thrive in a fast-paced startup environment.\n - Proactive, independent thinker with high energy/positive attitude. \nTemporal Technologies is an Equal Opportunity Employer. Temporal Technologies does not discriminate on the basis of race, religion, color, sex, gender identity, sexual orientation, age, non-disqualifying physical or mental disability, national origin, veteran status, or any other basis covered by appro"
+ },
+ {
+  "id": "greenhouse:zscaler:5324888007",
+  "company": "Zscaler",
+  "title": "Senior Sales Engineer, Enterprise - Chicago",
+  "location": "Remote - Illinois, USA | Remote - USA",
+  "url": "https://job-boards.greenhouse.io/zscaler/jobs/5324888007",
+  "posted": "2026-12-18T16:57:19+00:00",
+  "comp": "$154,875 — $221,250",
+  "location_tag": "remote-US",
+  "company_tags": [
+   "connection"
+  ],
+  "connections": 2,
+  "first_seen": "2026-12-19T15:55:29.139373+00:00",
+  "years": 5,
+  "excerpt": "Zscaler (NASDAQ: ZS) accelerates digital transformation so customers can be more agile, efficient, resilient, and secure. The Zscaler Zero Trust Exchange platform protects thousands of customers from cyberattacks and data loss by securely connecting users, devices, and applications in any location. Distributed across 200+ public data centers globally and thousands of private sites at the edge, the\n...\nexperience\n 5 to 8+ years of experience as a Sales Engineer or Systems integrator\n Knowledge of network security technologies\n What Will Make You Stand Out (Preferred Qualifications) \n Demonstrated ability to act as a Consultative AI Advisor, guiding customers through AI change management, including mapping manual business workflows to agentic AI systems and managing expectations around non-deterministic outputs\n Industry certifications including CCNP, JNCIP, PCNSA , CISSP, or CCSP\n Experience working with large enterprise accounts\n #LI-remote\n#LI-CW1 \n Zscaler’s salary ranges are benchmarked and are determined by role and level. The range displayed on each job posting reflects the minimum and maximum target for new hire salaries for the position across all US locations and could be higher or lower based on a multitude of factors, including job-related skills, experience, and relevant education or training.\n The base salary range listed for this full-time"
+ },
+ {
   "id": "ashby:ashby:17b670f6-4371-4f6b-8094-14ad36485fe9",
   "company": "Ashby",
   "title": "Solutions Engineer, Startup Programs",
@@ -20,7 +123,7 @@
  {
   "id": "greenhouse:zscaler:5324890007",
   "company": "Zscaler",
-  "title": "Senior Sales Engineer - MI/OH/PA",
+  "title": "Senior Sales Engineer, Enterprise - MI/OH/PA",
   "location": "Remote - Michigan, USA; Remote - Ohio, USA; Remote - Pennsylvania, USA | Remote - USA",
   "url": "https://job-boards.greenhouse.io/zscaler/jobs/5324890007",
   "posted": "2026-12-18T15:21:33+00:00",

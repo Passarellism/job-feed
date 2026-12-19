@@ -1,7 +1,7 @@
 {
  "companies": 424,
  "boards_found": 280,
- "jobs_scanned": 15009,
+ "jobs_scanned": 15010,
  "by_ats": {
   "workable": 21,
   "greenhouse": 110,
@@ -11,14 +11,6 @@
   "recruitee": 1
  },
  "failures": [
-  {
-   "company": "Rippling",
-   "error": "rippling/rippling: HTTP Error 403: Forbidden"
-  },
-  {
-   "company": "AtScale",
-   "error": "rippling/atscale: HTTP Error 403: Forbidden"
-  },
   {
    "company": "Paytronix",
    "error": "no board found (all 404)"
@@ -41,12 +33,12 @@
   }
  ],
  "dropped": {
-  "title": 13576,
+  "title": 13578,
   "location": 710,
-  "age": 624,
-  "pay": 4
+  "age": 625,
+  "pay": 3
  },
- "run_at": "2026-12-18T16:48:33.111592+00:00",
- "matched_open": 92,
- "new": 13
+ "run_at": "2026-12-19T15:55:29.139373+00:00",
+ "matched_open": 88,
+ "new": 19
 }
