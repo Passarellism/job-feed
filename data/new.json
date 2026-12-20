@@ -1,5 +1,22 @@
 [
  {
+  "id": "greenhouse:anthropic:5515771008",
+  "company": "Anthropic",
+  "title": "Finance Systems Integration Engineer",
+  "location": "San Francisco, CA",
+  "url": "https://job-boards.greenhouse.io/anthropic/jobs/5515771008",
+  "posted": "2026-12-19T21:47:23+00:00",
+  "comp": "$210,000 — $270,000",
+  "location_tag": "relocation-NYC/SF",
+  "company_tags": [
+   "saas"
+  ],
+  "connections": 0,
+  "first_seen": "2026-12-20T16:10:52.762475+00:00",
+  "years": null,
+  "excerpt": "About Anthropic \n Anthropic’s mission is to create reliable, interpretable, and steerable AI systems. We want AI to be safe and beneficial for our users and for society as a whole. Our team is a quickly growing group of committed researchers, engineers, policy experts, and business leaders working together to build beneficial AI systems.\n About the role \n We're looking for a Finance Systems Integration Engineer to design, build and run the integrations that connect our finance systems with our suppliers and partners. Your primary focus is iPaaS and supply chain B2B integrations: exchanging purchase orders, acknowledgements, advance ship notices and invoices with suppliers, 3PLs and freight forwarders, and connecting those flows to Workday Financials and the rest of our finance stack.\n This role is for an engineer who writes production code, reviews other people's code, ships through CI/CD, and uses AI coding tools such as Claude Code as a normal part of building. You'll bring system design judgment to integrations that have to be correct, auditable and SOX-compliant, and help set the engineering standards that the rest of Finance Systems builds on.\n Responsibilities \n Build on iPaaS and homegrown platforms: Design and build integrations and automations on iPaaS platforms and our homegrown integration and orchestration platforms, including connectors, mappings, webhooks, API endpoints and scheduled flows, with reusable patterns that make the next partner or system faster to ad"
+ },
+ {
   "id": "greenhouse:lattice:8979936002",
   "company": "Lattice",
   "title": "GTM Engineer (Temporary)",
