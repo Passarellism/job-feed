@@ -1,7 +1,7 @@
 {
  "companies": 424,
  "boards_found": 280,
- "jobs_scanned": 14988,
+ "jobs_scanned": 14880,
  "by_ats": {
   "workable": 21,
   "greenhouse": 110,
@@ -11,6 +11,10 @@
   "recruitee": 1
  },
  "failures": [
+  {
+   "company": "Zus Health",
+   "error": "smartrecruiters/zushealth: empty smartrecruiters board; rippling/zushealth: HTTP Error 403: Forbidden"
+  },
   {
    "company": "Paytronix",
    "error": "no board found (all 404)"
@@ -33,12 +37,12 @@
   }
  ],
  "dropped": {
-  "title": 13556,
-  "location": 709,
-  "age": 637,
-  "pay": 2
+  "title": 13456,
+  "location": 721,
+  "age": 629,
+  "pay": 3
  },
- "run_at": "2026-12-20T16:10:52.762475+00:00",
- "matched_open": 79,
- "new": 20
+ "run_at": "2026-12-21T20:16:43.015499+00:00",
+ "matched_open": 67,
+ "new": 7
 }

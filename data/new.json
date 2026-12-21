@@ -1,62 +1,115 @@
 [
  {
-  "id": "greenhouse:anthropic:5515771008",
-  "company": "Anthropic",
-  "title": "Finance Systems Integration Engineer",
-  "location": "San Francisco, CA",
-  "url": "https://job-boards.greenhouse.io/anthropic/jobs/5515771008",
-  "posted": "2026-12-19T21:47:23+00:00",
-  "comp": "$210,000 — $270,000",
-  "location_tag": "relocation-NYC/SF",
+  "id": "greenhouse:datadog:8498418",
+  "company": "Datadog",
+  "title": "Enterprise Sales Engineer - TOLA",
+  "location": "Texas, USA, Remote | Remote - Texas",
+  "url": "https://careers.datadoghq.com/detail/8498418/?gh_jid=8498418",
+  "posted": "2026-12-21T19:30:44+00:00",
+  "comp": "$118,000 — $157,000",
+  "location_tag": "remote-US",
   "company_tags": [
    "saas"
   ],
-  "connections": 0,
-  "first_seen": "2026-12-20T16:10:52.762475+00:00",
-  "years": null,
-  "excerpt": "About Anthropic \n Anthropic’s mission is to create reliable, interpretable, and steerable AI systems. We want AI to be safe and beneficial for our users and for society as a whole. Our team is a quickly growing group of committed researchers, engineers, policy experts, and business leaders working together to build beneficial AI systems.\n About the role \n We're looking for a Finance Systems Integration Engineer to design, build and run the integrations that connect our finance systems with our suppliers and partners. Your primary focus is iPaaS and supply chain B2B integrations: exchanging purchase orders, acknowledgements, advance ship notices and invoices with suppliers, 3PLs and freight forwarders, and connecting those flows to Workday Financials and the rest of our finance stack.\n This role is for an engineer who writes production code, reviews other people's code, ships through CI/CD, and uses AI coding tools such as Claude Code as a normal part of building. You'll bring system design judgment to integrations that have to be correct, auditable and SOX-compliant, and help set the engineering standards that the rest of Finance Systems builds on.\n Responsibilities \n Build on iPaaS and homegrown platforms: Design and build integrations and automations on iPaaS platforms and our homegrown integration and orchestration platforms, including connectors, mappings, webhooks, API endpoints and scheduled flows, with reusable patterns that make the next partner or system faster to ad"
+  "connections": 2,
+  "first_seen": "2026-12-21T20:16:43.015499+00:00",
+  "years": 5,
+  "excerpt": "As an Enterprise Sales Engineer, you'll partner with Sales to help customers understand the value of Datadog and how it solves their most important technical and business challenges. You'll lead technical evaluations, deliver compelling demos, and guide customers through the journey from discovery to successful adoption.\n You'll act as a trusted advisor, bridging business goals with technical solu\n...\nWho You Are: \n 5+ years of experience in Sales Engineering, Solutions Engineering, or a technical customer-facing role within an enterprise environment\n Skilled at navigating multi-stakeholder environments and adapting communication style to technical, business, and executive audiences\n Proficient background in public cloud (AWS, Azure, GCP), Kubernetes, APM/tracing, security, developer experience, observability\n Strong communication skills, with the ability to explain technical concepts to a range of audiences\n A consultative approach to problem-solving and customer engagement\n Ability to manage multiple opportunities and priorities in a fast-paced environment\n Growth mindset by embracing change and AI tools\n Willingness to travel as needed to support customer engagements\n Datadog values people from all walks of life. We understand not everyone will meet all the above qualifications on day one. That's okay. If you’re passionate about technology and want to grow your skills, we encourage you to apply. \n Benefits and Growth: \n Best-in-breed onboarding\n Generous global benefits\n I"
  },
  {
-  "id": "greenhouse:lattice:8979936002",
-  "company": "Lattice",
-  "title": "GTM Engineer (Temporary)",
-  "location": "Remote - US | Remote - U.S.",
-  "url": "https://lattice.com/job?gh_jid=8979936002",
-  "posted": "2026-12-18T22:29:04+00:00",
-  "comp": "",
+  "id": "ashby:hex:7aad1dab-bcc7-4b35-8cbe-7d9d6f19189e",
+  "company": "Hex",
+  "title": "Sales Engineer, Commercial Mid-Market",
+  "location": "Remote - US | San Francisco | New York | United States",
+  "url": "https://jobs.ashbyhq.com/hex/7aad1dab-bcc7-4b35-8cbe-7d9d6f19189e",
+  "posted": "2026-12-21T19:12:50.960000+00:00",
+  "comp": "$175K – $235K • Offers Equity",
   "location_tag": "remote-US",
   "company_tags": [
    "saas"
   ],
   "connections": 0,
-  "first_seen": "2026-12-19T15:55:29.139373+00:00",
-  "years": null,
-  "excerpt": "This is GTM at Lattice \n We are looking for a GTM Engineer to help modernize how our revenue organization operates through AI-powered workflows, automation, and business intelligence systems.\n This is an individual contributor role for someone who can both set the direction and do the work. You will develop and execute a strategy for applying AI across Sales, Marketing, and Customer Success—identifying high-impact opportunities, prioritizing a roadmap, managing initiatives, and personally building AI-powered workflows and applications.\n This role sits at the intersection of Go-to-Market, Revenue Operations, Data, and Business Systems. You’ll work closely with RevOps, Finance, Data, and GTM leadership to understand business needs and turn fragmented processes into scalable AI-enabled solutions.\n You’ll partner with technical teams when needed, but you should be comfortable independently designing, building, launching, and improving solutions. This is a hands-on builder role with direct responsibility for delivering results.\n What You Will Own \n GTM AI Strategy & Roadmap \n Develop and drive a practical strategy for infusing AI into the revenue organization.\n This includes:\n Partnering with GTM leaders and teams to understand their goals, workflows, and operational challenges\n Identifying opportunities where AI can improve efficiency, insights, and execution\n Evaluating and prioritizing use cases based on business impact, feasibility, and team capacity\n Developing and maintainin"
+  "first_seen": "2026-12-21T20:16:43.015499+00:00",
+  "years": 2,
+  "excerpt": "ABOUT HEX\nHex is growing our team of builders on a mission to make everyone a data person. Our platform solves key pain points with today’s data and analytics tooling, and empowers anyone to explore data using natural language, with or without code, on trusted context. Thousands of customers like Ramp https://hex.tech/customers/ramp/, Figma https://hex.tech/customers/figma/, Stubhub https://hex.te\n...\nyou have:\n - 4+ years of professional work experience\n - 2+ years in a Sales Engineer, Solutions Engineer, or similar customer-facing technical role\n - Experience working with Mid Market customers (250-2500 employees)\n - Experience with land POC/Technical Sales Motions\n - Familiarity with data science tooling and workflows, including SQL, and BI tools "
  },
  {
-  "id": "ashby:modal:670abc68-f1a0-415e-ac90-8bd477746d9b",
-  "company": "Modal",
-  "title": "GTM Engineer - AE Velocity",
-  "location": "San Francisco | New York | San Francisco, California, USA",
-  "url": "https://jobs.ashbyhq.com/modal/670abc68-f1a0-415e-ac90-8bd477746d9b",
-  "posted": "2026-12-18T21:58:05.272000+00:00",
-  "comp": "$230K – $265K",
-  "location_tag": "relocation-NYC/SF",
+  "id": "ashby:notion:9c657032-41df-4799-99e6-28c8da06d5cb",
+  "company": "Notion",
+  "title": "Enterprise Business Development Representative",
+  "location": "New York, New York | New York, New York, United States | San Francisco, California | San Francisco, California, United States",
+  "url": "https://jobs.ashbyhq.com/notion/9c657032-41df-4799-99e6-28c8da06d5cb",
+  "posted": "2026-12-21T18:35:42.606000+00:00",
+  "comp": "$115,000 - $125,000",
+  "location_tag": "remote-US",
   "company_tags": [
    "saas"
   ],
-  "connections": 0,
-  "first_seen": "2026-12-19T15:55:29.139373+00:00",
-  "years": null,
-  "excerpt": "ABOUT US:\nAI NEEDS A NEW INFRASTRUCTURE LAYER. WE'RE BUILDING IT AT MODAL.\nEvery era of computing brought new workloads that previous infrastructure couldn't support: mainframes, databases, and the cloud. Each time, the company that rebuilt the layer underneath defined the decade. AI is no different, except it touches everything instead of one slice, and the window to build the layer underneath it is open right now.\nOur customers include category-defining companies like Ramp https://modal.com/blog/how-ramp-built-a-full-context-background-coding-agent-on-modal, Cognition, DoorDash, and Suno. They rely on Modal for instant GPU access, sub-second container starts, and native storage, so it's simple to serve low-latency inference, fine-tune models, and access production-ready sandboxes at scale.\nWe've passed $1B in annualized run rate, up 15x from a year ago. In October 2026 we raised a $750M Series D led by Accel at a $15.75B valuation.\nOur team includes creators of popular open-source projects (e.g., Seaborn https://github.com/mwaskom/seaborn, Luigi https://github.com/spotify/luigi), academic researchers, international olympiad medalists, and experienced engineering and product leaders with decades of experience.\nABOUT GTM ENGINEERING:\nGTM Engineering is responsible for the data, business logic, workflows, and agents that enable our Marketing and Sales teams to help customers get the most out of Modal.\nLike the infrastructure beneath the Magic Kingdom https://en.wikipedia.org/w"
+  "connections": 1,
+  "first_seen": "2026-12-21T20:16:43.015499+00:00",
+  "years": 2,
+  "excerpt": "WHO WE ARE\nNotion is the collaborative AI workspace where teams and agents think together https://www.youtube.com/watch?v=vkpYpWfEK5s. We're building one place where your knowledge, projects, meetings, and AI tools live side by side, so work is faster, clearer, and less fragmented. Millions of individuals, small teams, and large companies run their work on Notion.\nNotinos (our employees) are customer zero in bringing this future of work to life. We care about craft, building things that last, and the belief that great work is still fundamentally human. Our goal isn’t to ship the next feature. Each and every team of Notinos is working to set the standard for how humans work together in the AI era. From building a business’s system of record to making and managing AI agents to automating away the busy work, we care deeply about giving our customers more time for their life’s work.\nABOUT THE ROLE:\nNotion is building the context system that helps people and AI agents put company knowledge to work, and our Enterprise BDRs are at the front of it. You’ll own a book of strategic named accounts and build relationships with the leaders and teams shaping how work gets done, uncovering opportunities to turn fragmented knowledge into better business outcomes.\nThis isn’t high-volume, transactional pipeline work. Enterprise buying involves many teams, many stakeholders, and long timelines, and no one wins it alone. You’ll work hand in hand with Solutions Consultants (SCs), Field Marketing, "
  },
  {
-  "id": "greenhouse:brex:8993786002",
+  "id": "ashby:socure:10afe7ac-fe43-4a1c-afd5-2a031be575e3",
+  "company": "Socure",
+  "title": "Senior Platform Solution Consultant, Pre-Sales",
+  "location": "Hybrid - San Francisco, CA | Hybrid - Seattle, WA | New York - Remote | Hybrid - Miami, FL | San Francisco, United States",
+  "url": "https://jobs.ashbyhq.com/socure/10afe7ac-fe43-4a1c-afd5-2a031be575e3",
+  "posted": "2026-12-21T17:00:37.837000+00:00",
+  "comp": "$155K – $182.4K • Offers Equity",
+  "location_tag": "remote-US",
+  "company_tags": [
+   "fintech"
+  ],
+  "connections": 0,
+  "first_seen": "2026-12-21T20:16:43.015499+00:00",
+  "years": null,
+  "excerpt": "WHY SOCURE?\nTrust isn’t a feature—it’s infrastructure. Socure is building the trust infrastructure for the agentic economy, helping businesses, public sector teams, and AI agents transact safely in real time. Our work shapes how the digital economy verifies identities, stops AI-driven fraud, and approves more good users.\nWe hire people who want high ownership and real impact. You’ll move fast, think critically, and solve complex problems with precision alongside a collaborative team that holds a high bar for itself. If you want predictability or narrow scope, this won’t be your place. If you want to help build the trust layer for humans and AI agents alike—keep reading.\nABOUT THE ROLE\nYou'll be the technical voice in the room when Socure sells our orchestration platform to banks, fintechs, marketplaces, and more, owning every technical conversation from first discovery through signed contract, and building the decisioning workflow that ships with the deal.\nWHAT YOU’LL DO\nYou'll run point on 50+ active deals at any given time, partnered with an Account Executive. On a given week you are:\n - Leading a discovery call with a Fortune 100 bank's fraud ops team, then translating what you heard into a solution design their architects will actually implement\n - Negotiating integration architecture - REST vs. SDK, sync vs. async, endpoint-only vs. full orchestration with a technical buyer who has opinions and constraints (security reviews, model risk governance, carrier consent, latenc"
+ },
+ {
+  "id": "ashby:claylabs:6b17834a-f98b-47e7-a87a-303a705b6618",
+  "company": "Clay",
+  "title": "GTM Engineer - Systems and Infrastructure",
+  "location": "New York | San Francisco | New York, NY, United States",
+  "url": "https://jobs.ashbyhq.com/claylabs/6b17834a-f98b-47e7-a87a-303a705b6618",
+  "posted": "2026-12-21T14:06:40.766000+00:00",
+  "comp": "$170K – $220K • Offers Equity",
+  "location_tag": "remote-US",
+  "company_tags": [
+   "saas",
+   "linkedin-follow"
+  ],
+  "connections": 0,
+  "first_seen": "2026-12-21T20:16:43.015499+00:00",
+  "years": null,
+  "excerpt": "ABOUT CLAY\nAI is unleashing the biggest wave of company creation in history. Clay's mission is to be the engine those companies use to grow to their full potential.\nClay predicts the next best action for your business and then helps you take it. We started by aggregating the best data for B2B companies. Then, we built the infrastructure to run any personalized campaign on top of it, including emails, ads, landing pages, and workflows that make reps more productive. Now, we're building agents that can help grow your company for you. We're already helping thousands of customers — including Anthropic, OpenAI, Google, and Visa — go to market with unique data, signals, and AI research.\nIn 2026, we raised a $115M Series D https://www.linkedin.com/safety/go/?url=https%3A%2F%2Fwww.nytimes.com%2F2026%2F09%2F09%2Fbusiness%2Fdealbook%2Fclay-ai-fundraising.html%3Fsmid%3Durl-share%26unlocked_article_code%3D1._1A.E5rN.MeYsbgEsUKbB&urlhash=XS4q&mt=4bpSf4a8omAKuAHqAqZx6C11QpbLK_QwIhSV7gSf4Wf9aywPF_KBSiX9IkWE1AhXBEjPH8mK6fAEN7CMFlpvo0lPAtKRjs-dhgzYqHiVKUMCRtw0jScFgxWCRRfYs4HCX0YL9L6PCQz-edBLinvRdU_TaVUL2dA3&isSdui=true&lipi=urn%3Ali%3Apage%3Ad_flagship3_feed%3BoQmIsufoRJm7X2HC5Rqd%2Fw%3D%3D at $7.1B Valuation led by Wellington — and are on track to cross $200M in revenue this quarter. We also launched a $1M Scholarship fund for GTME Education.\nSome things to know about us:\n - Our community http://community.clay.com includes 17,000+ customers, 200+ integration partners, 125+ agencies, 50+ Clay"
+ },
+ {
+  "id": "greenhouse:launchdarkly:8239249003",
+  "company": "LaunchDarkly",
+  "title": "Senior Partner Solutions Engineer",
+  "location": "Remote - US Central",
+  "url": "https://job-boards.greenhouse.io/launchdarkly/jobs/8239249003",
+  "posted": "2026-12-18T23:30:38+00:00",
+  "comp": "$220,200 - $302,720",
+  "location_tag": "remote-US",
+  "company_tags": [
+   "saas",
+   "linkedin-follow"
+  ],
+  "connections": 0,
+  "first_seen": "2026-12-21T20:16:43.015499+00:00",
+  "years": null,
+  "excerpt": "About the Job: \n We’re looking for a Senior Partner Solutions Engineer to own the technical side of our ISV, SI, and AWS partnerships. In this role, you’ll sit in our SE Center of Excellence and work with partner managers, alliances, our field teams, and product and engineering to design the integrations and use cases behind each partnership and build the demos that prove them. ISV partnerships ar\n...\nAbout You:\n Self-Starter Mentality: You’re self-directed and comfortable in a role that spans several partner types, where you’ll write the playbook.\n Sound Prioritizer: You decide what to build next when several partners and teams all need something, and you can explain why.\n Influential Without Authority: You get partner engineers, product, and engineering to act when none of them report to you.\n Value Translator: You can turn a technical integration into a value story for both a developer and a buyer.\n Exceptional Communicator: You’re credible with partner engineers, AWS SAs, and our own SEs and AEs, in writing and in the room.\n Qualifications:\n Relevant Experience: Five or more years in pre-sales, solutions architecture, developer relations, or partner engineering, working independently on ambiguous problems.\n Developer Background: Hands-on experience writing and shipping code in at least one modern language, and reading others comfortably.\n Integration Experience: You’ve built against SDKs and APIs to connect products, in areas such as observability, CI/CD, or AI platforms."
+ },
+ {
+  "id": "greenhouse:brex:8993763002",
   "company": "Brex",
   "title": "Enterprise Customer Success Manager",
-  "location": "Vancouver, British Columbia, Canada | New York, NY | San Francisco, CA | Seattle, WA | Vancouver | San Francisco, California, United States | New York, NY | San Francisco, CA | Seattle, WA | Vancouver",
-  "url": "https://www.brex.com/careers/8993786002?gh_jid=8993786002",
-  "posted": "2026-12-18T21:37:36+00:00",
+  "location": "New York, New York, United States | New York, NY | San Francisco, CA | Seattle, WA | Vancouver | Seattle, Washington, United States | New York, NY | San Francisco, CA | Seattle, WA | Vancouver | San F",
+  "url": "https://www.brex.com/careers/8993763002?gh_jid=8993763002",
+  "posted": "2026-12-18T21:37:33+00:00",
   "comp": "$130,000 - $165,000",
   "location_tag": "relocation-NYC/SF",
   "company_tags": [
@@ -64,286 +117,8 @@
    "linkedin-follow"
   ],
   "connections": 0,
-  "first_seen": "2026-12-19T15:55:29.139373+00:00",
+  "first_seen": "2026-12-21T20:16:43.015499+00:00",
   "years": 4,
   "excerpt": "Why join us \n Brex is the intelligent finance platform that enables companies to spend smarter and move faster in more than 200 markets. By combining global corporate cards and banking with intuitive spend management, bill pay, and travel software, Brex enables founders and finance teams to accelerate operations, gain real-time visibility, and control spend effortlessly. Brex’s AI-native automatio\n...\nRequirements \n 4+ years in a customer-facing role owning account health, executive relationships, or expansion strategy.\n Direct experience with core accounting workflows, such as invoice processing, T&E tracking, budgeting, accounts payable, ERP systems (e.g., NetSuite, QuickBooks), or spend management tools.\n Experience managing complex, global enterprise accounts (10,000+ employees), with the ability to navigate nuanced org structures and build durable partnerships.\n Strong business acumen with a finance-first mindset"
- },
- {
-  "id": "greenhouse:talkspace:6301500004",
-  "company": "Talkspace",
-  "title": "Implementation & Operations Lead, Care Connect",
-  "location": "New York, NY (Remote) | Talkspace",
-  "url": "https://www.talkspace.com/careers/job?gh_jid=6301500004",
-  "posted": "2026-12-18T20:56:32+00:00",
-  "comp": "$90,000",
-  "location_tag": "remote-unclear",
-  "company_tags": [
-   "linkedin-follow"
-  ],
-  "connections": 0,
-  "first_seen": "2026-12-19T15:55:29.139373+00:00",
-  "years": 7,
-  "excerpt": "At Talkspace, we are committed to fostering a diverse, equitable, inclusive, and belonging-centered workplace where everyone can thrive while making a difference in mental health. Want to help over two million people receive quality mental healthcare? Come join our mission of getting therapy in the hands of everyone! \n We are looking for an experienced Implementation & Operations Lead, Care Connec\n...\nAbout You \n 7-10 years of experience in training, change management, implementation, or operations, ideally in healthcare, behavioral health, or health tech\n Proven track record leading multi-site software rollouts, including direct work with executive stakeholders (hospital or health system leadership) as well as front-line users\n Experience building rollout approaches, training curricula, or adoption frameworks from the ground up, not only running an existing process\n Proficiency in understanding and monitoring KPIs, with the ability to spot trends and make practical recommendations for areas of improvement\n Comfort learning a product deeply and teaching it to non-technical users, from front-line staff to leadership\n Clear writing and polished presentation skills, with the ability to produce training content that people use\n Strong organizational skills, and comfort managing several facility launches in parallel\n Willingness to stay hands-on, from building materials to supporting go-lives\n Bonus Points \n Experience working in or alongside a hospital setting, such as a hospital"
- },
- {
-  "id": "ashby:temporal:cc7bb102-f3c5-413e-a096-1eb5cfdc2882",
-  "company": "Temporal",
-  "title": "Sr. Business Development Representative",
-  "location": "San Francisco, California | San Francisco, California, United States",
-  "url": "https://jobs.ashbyhq.com/temporal/cc7bb102-f3c5-413e-a096-1eb5cfdc2882",
-  "posted": "2026-12-18T17:47:32.124000+00:00",
-  "comp": "$84K • Offers Equity • $36K Commission",
-  "location_tag": "remote-US",
-  "company_tags": [
-   "saas"
-  ],
-  "connections": 0,
-  "first_seen": "2026-12-19T15:55:29.139373+00:00",
-  "years": 2,
-  "excerpt": "ROLE SUMMARY\nWe are looking for a motivated and enthusiastic Sr. Business Development Representative to join the growing Temporal team in San Francisco. Our BDRs will work hand in hand with the Sales Team to generate leads and build customer pipelines. This is an entry-level role with a dedicated growth path and training to be a great sales professional. We are looking for self-starters with a pas\n...\nWHAT YOU'LL NEED\n - 2+ years of experience in prospecting roles.\n - Excellent in-person, phone, and written customer communication skills.\n - Must be able to interact and communicate with individuals at all levels of the organization.\n - Ability to make formal and informal presentations to staff and clients.\n - Ability to prioritize work assignments and shift work efforts based on the needs of the department or business goals.\n - Proficient PC, Spreadsheet, Salesforce.com, and Google Docs skills required.\n - Ability to manage time effectively, work independently, and be self-motivated\n - Prior track record of achievement in positions with accountability.\n - Ability to thrive in a fast-paced startup environment.\n - Proactive, independent thinker with high energy/positive attitude. \nTemporal Technologies is an Equal Opportunity Employer. Temporal Technologies does not discriminate on the basis of race, religion, color, sex, gender identity, sexual orientation, age, non-disqualifying physical or mental disability, national origin, veteran status, or any other basis covered by appro"
- },
- {
-  "id": "greenhouse:zscaler:5324888007",
-  "company": "Zscaler",
-  "title": "Senior Sales Engineer, Enterprise - Chicago",
-  "location": "Remote - Illinois, USA | Remote - USA",
-  "url": "https://job-boards.greenhouse.io/zscaler/jobs/5324888007",
-  "posted": "2026-12-18T16:57:19+00:00",
-  "comp": "$154,875 — $221,250",
-  "location_tag": "remote-US",
-  "company_tags": [
-   "connection"
-  ],
-  "connections": 2,
-  "first_seen": "2026-12-19T15:55:29.139373+00:00",
-  "years": 5,
-  "excerpt": "Zscaler (NASDAQ: ZS) accelerates digital transformation so customers can be more agile, efficient, resilient, and secure. The Zscaler Zero Trust Exchange platform protects thousands of customers from cyberattacks and data loss by securely connecting users, devices, and applications in any location. Distributed across 200+ public data centers globally and thousands of private sites at the edge, the\n...\nexperience\n 5 to 8+ years of experience as a Sales Engineer or Systems integrator\n Knowledge of network security technologies\n What Will Make You Stand Out (Preferred Qualifications) \n Demonstrated ability to act as a Consultative AI Advisor, guiding customers through AI change management, including mapping manual business workflows to agentic AI systems and managing expectations around non-deterministic outputs\n Industry certifications including CCNP, JNCIP, PCNSA , CISSP, or CCSP\n Experience working with large enterprise accounts\n #LI-remote\n#LI-CW1 \n Zscaler’s salary ranges are benchmarked and are determined by role and level. The range displayed on each job posting reflects the minimum and maximum target for new hire salaries for the position across all US locations and could be higher or lower based on a multitude of factors, including job-related skills, experience, and relevant education or training.\n The base salary range listed for this full-time"
- },
- {
-  "id": "ashby:ashby:17b670f6-4371-4f6b-8094-14ad36485fe9",
-  "company": "Ashby",
-  "title": "Solutions Engineer, Startup Programs",
-  "location": "Remote - US | Remote - Canada | United States",
-  "url": "https://jobs.ashbyhq.com/Ashby/17b670f6-4371-4f6b-8094-14ad36485fe9",
-  "posted": "2026-12-18T16:42:30.422000+00:00",
-  "comp": "$220,500 – $280,313 • Offers Equity • Offers Commission • Multiple Ranges",
-  "location_tag": "remote-US",
-  "company_tags": [
-   "saas",
-   "linkedin-follow"
-  ],
-  "connections": 1,
-  "first_seen": "2026-12-18T16:48:33.111592+00:00",
-  "years": null,
-  "excerpt": "ABOUT THIS ROLE\nAs a Solutions Engineer, Startup Programs, you’ll implement and optimize the technical infrastructure layer for Ashby’s startup go-to-market motion.\nThis is not a traditional SE role where success is measured by how many deals you can personally jump into. Your job is to raise the floor on technical execution across the entire startup sales team and support PLG while still showing up directly on the deals where technical depth genuinely changes the outcome.\nYour work will be split roughly 80/20 between building programs to support Startup AEs and customer-facing deal work. On the programs side, you’ll own recurring systems that make the startup team sharper: demo certification, office hours, async demo and video content, and ongoing technical enablement as the product evolves. On the customer-facing side, you’ll step into complex startup opportunities — especially Plus and Enterprise deals — when technical objections, integration questions, or configuration depth require a true SE partner.\nThis is a rare role for someone who wants to create leverage. The best person for this job is a strong pre-sales SE who gets energy from creating structure, content, and repeatable programs that make a whole team more effective — and who can still walk into a live deal and be immediately credible.\nYOU COULD BE A GREAT FIT IF:\n - 💡 You have real pre-sales Solutions Engineering experience in a SaaS sales motion, and you know what strong technical deal support looks like.\n - 🏗 "
- },
- {
-  "id": "greenhouse:zscaler:5324890007",
-  "company": "Zscaler",
-  "title": "Senior Sales Engineer, Enterprise - MI/OH/PA",
-  "location": "Remote - Michigan, USA; Remote - Ohio, USA; Remote - Pennsylvania, USA | Remote - USA",
-  "url": "https://job-boards.greenhouse.io/zscaler/jobs/5324890007",
-  "posted": "2026-12-18T15:21:33+00:00",
-  "comp": "$154,875 — $221,250",
-  "location_tag": "remote-US",
-  "company_tags": [
-   "connection"
-  ],
-  "connections": 2,
-  "first_seen": "2026-12-18T16:48:33.111592+00:00",
-  "years": 5,
-  "excerpt": "Zscaler (NASDAQ: ZS) accelerates digital transformation so customers can be more agile, efficient, resilient, and secure. The Zscaler Zero Trust Exchange platform protects thousands of customers from cyberattacks and data loss by securely connecting users, devices, and applications in any location. Distributed across 200+ public data centers globally and thousands of private sites at the edge, the\n...\nexperience\n 5 to 8+ years of experience as a Sales Engineer or Systems integrator\n Knowledge of network security technologies\n What Will Make You Stand Out (Preferred Qualifications) \n Demonstrated ability to act as a Consultative AI Advisor, guiding customers through AI change management, including mapping manual business workflows to agentic AI systems and managing expectations around non-deterministic outputs\n Industry certifications including CCNP, JNCIP, PCNSA , CISSP, or CCSP\n Experience working with large enterprise accounts\n #LI-remote\n#LI-CW1 \n Zscaler’s salary ranges are benchmarked and are determined by role and level. The range displayed on each job posting reflects the minimum and maximum target for new hire salaries for the position across all US locations and could be higher or lower based on a multitude of factors, including job-related skills, experience, and relevant education or "
- },
- {
-  "id": "greenhouse:okta:8499496",
-  "company": "Okta",
-  "title": "Senior Solutions Engineer, Auth0 (TOLA or Bay Area - Sourcing)",
-  "location": "Arkansas Remote; Louisiana Remote; Oklahoma Remote; Texas Remote; US Remote West Coast | San Francisco | US Remote Central",
-  "url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8499496",
-  "posted": "2026-12-18T15:11:19+00:00",
-  "comp": "$204,000 — $280,500",
-  "location_tag": "remote-US",
-  "company_tags": [
-   "saas",
-   "linkedin-follow"
-  ],
-  "connections": 0,
-  "first_seen": "2026-12-18T16:48:33.111592+00:00",
-  "years": null,
-  "excerpt": "Secure Every Identity, from AI to Human\n Identity is the key to unlocking the potential of AI. Okta secures AI by building the trusted, neutral infrastructure that enables organizations to safely embrace this new era. This work requires a relentless drive to solve complex challenges with real-world stakes. We are looking for builders and owners who operate with speed and urgency and execute with excellence.\nThis is an opportunity to do career-defining work. We're all in on this mission. If you are too, let's talk.\n Pipeline / Talent Sourcing Notice: Please note that this is a proactive talent pipeline requisition for upcoming Senior Solutions Engineer, Auth0 headcount opening in the new year (2027), dedicated exclusively to the Auth0 product line (Customer Identity / CIAM) supporting Strategic/Named Enterprise accounts. By applying, you will be prioritized for early evaluation and interview scheduling as roles officially open. \n The Solutions Engineering Team \n At Okta, Solutions Engineers are trusted technical advisors involved in every stage of our enterprise customers’ digital transformation and application development lifecycle. Dedicated to the Auth0 platform, our team partners with flagship enterprise prospects and customers virtually and in-person through architectural presentations, executive whiteboarding sessions, and code-level design reviews.\n We are looking for strategic, builder-minded teammates who can deliver high-impact presentations and customized, code-back"
- },
- {
-  "id": "ashby:openai:e7562d50-063b-498e-a834-a8ff067e3b3e",
-  "company": "OpenAI",
-  "title": "Workday Integrations Engineer",
-  "location": "San Francisco | San Francisco, California, United States",
-  "url": "https://jobs.ashbyhq.com/openai/e7562d50-063b-498e-a834-a8ff067e3b3e",
-  "posted": "2026-12-18T02:00:52.994000+00:00",
-  "comp": "$270K – $300K • Offers Equity",
-  "location_tag": "relocation-NYC/SF",
-  "company_tags": [
-   "saas",
-   "linkedin-follow"
-  ],
-  "connections": 0,
-  "first_seen": "2026-12-18T16:48:33.111592+00:00",
-  "years": 5,
-  "excerpt": "About the Team\nOpenAI's People team helps hire, develop, and support the people building safe and beneficial AGI. Within that team, People Systems builds the technical foundation that enables our HR, recruiting, payroll, benefits, and performance operations to scale with quality, speed, and rigor.\nWe work at the intersection of HR systems, software engineering, and internal tooling. Our goal is no\n...\nyou have:\n - 5-10 years of experience in Workday engineering, integrations, platform automation, or adjacent systems engineering roles\n - Strong hands-on experience with Workday technologies such as EIB, Studio, Cloud Connect, Extend, reporting, calculated fields, security, and business process design\n - A track record of building technical solutions beyond administration or configuration alone, including automation, scripting, debugging, and systems design\n - Comfort working in Git-based environments with modern software development practices\n - Strong fluency with CLI-based workflows and developer tools\n - Experience designing and supporting production integrations with a high bar for reliability, security, and data quality\n - Strong problem-solving skills and the ability to work through ambig"
- },
- {
-  "id": "greenhouse:chainguard:4728582006",
-  "company": "Chainguard",
-  "title": "Enterprise Sales Engineer - Central",
-  "location": "United States - Remote | Remote - US",
-  "url": "https://job-boards.greenhouse.io/chainguard/jobs/4728582006",
-  "posted": "2026-12-18T01:30:38+00:00",
-  "comp": "",
-  "location_tag": "remote-US",
-  "company_tags": [
-   "connection"
-  ],
-  "connections": 1,
-  "first_seen": "2026-12-18T16:48:33.111592+00:00",
-  "years": 3,
-  "excerpt": "Chainguard is the trusted source for open source. By delivering hardened, secure, and production-ready builds of all the open source software engineers and AI agents rely on, Chainguard helps organizations build faster, stay compliant, and eliminate risk. \nOur customers include Fortune 500 enterprises and global industry leaders, including Anduril, Canva, Fortinet, Hewlett Packard Enterprise, Open\n...\nWhat we're looking for: \n Experience as a Sales Engineer / Pre-Sales Engineer\n Experience with MEDDPICC and or Command of the Message sales frameworks\n Experience selling into Enterprise (3+ years) and Mid Market prospects\n Experience in the following areas:\n Container technologies (Kubernetes, Serverless, Docker)\n Cloud technology (AWS, Azure, Google, etc.)\n Cloud security or containers security\n App Security\n Startup experience\n Smart and passionate people that can persevere to success.\n People acting as trusted advisors, able to build credibility with customers.\n Strong team players committed to help and mentor their peers.\n *Must be located in the Central region of the US\n About Us\n We live and breathe our company values:\n We are customer obsessed — We focus on delivering solutions to our customers that create value and make their lives better.\n We have a bias for intentional action — We prioritize, plan, try things, and fail fast.\n We don't take ourselves too seriously (but we do serious work) — We are solving an important problem which takes focus, but we also like to enjo"
- },
- {
-  "id": "greenhouse:toast:8486316",
-  "company": "Toast",
-  "title": "Onboarding Consultant I, SMB MLO (Spanish)",
-  "location": "Remote, US | Remote - USA",
-  "url": "https://careers.toasttab.com/jobs?gh_jid=8486316",
-  "posted": "2026-12-17T23:18:50+00:00",
-  "comp": "$70,000 — $80,000",
-  "location_tag": "remote-US",
-  "company_tags": [
-   "saas",
-   "linkedin-follow"
-  ],
-  "connections": 2,
-  "first_seen": "2026-12-18T16:48:33.111592+00:00",
-  "years": 1,
-  "excerpt": "Toast creates technology to help restaurants and local businesses succeed in a digital world, helping business owners operate, increase sales, engage customers, and keep employees happy.\n A day in the life \n The Multi-Language Onboarding Team is a new venture from Toast, building out our sales and servicing capacity to customers whose primary language is Spanish. As an Onboarding Consultant with o\n...\nskills\n What will help you stand out (Nonessential Skills/Nice to Haves) \n 1+ years of experience using a POS (Point of Sale) software, ideally in the service industry \n Experience with Salesforce CRM\n Experience working in the tech industry or for a SAAS company \n Training, teaching, or development experience\n AI at Toast \n At Toast, one of our company values is that we're hungry to build and learn. We believe learning new AI tools empowers us to build for our customers faster, more independently, and with higher quality. We provide these tools across all disciplines, from Engineering and Product to Sales and Support, and are inspired by how our Toasters are already driving real value with them. The people who thrive here are those who embrace changes that let us build more for our customers; it’s a core part of our culture.\n Our Total Rewards Philosophy \n We strive to provide competitive compensation and benefits programs th"
- },
- {
-  "id": "ashby:openai:1feb4383-2671-43f1-8ab6-6b06e63104ef",
-  "company": "OpenAI",
-  "title": "Deployment Lead, Cyber",
-  "location": "San Francisco | New York City | San Francisco, California, United States",
-  "url": "https://jobs.ashbyhq.com/openai/1feb4383-2671-43f1-8ab6-6b06e63104ef",
-  "posted": "2026-12-17T22:28:13.216000+00:00",
-  "comp": "$207K – $294K • Offers Equity",
-  "location_tag": "remote-US",
-  "company_tags": [
-   "saas",
-   "linkedin-follow"
-  ],
-  "connections": 0,
-  "first_seen": "2026-12-18T16:48:33.111592+00:00",
-  "years": 7,
-  "excerpt": "About the Team\nOpenAI’s Forward Deployed Engineering (FDE) team builds with customers to bring frontier AI into production. Our Cyber FDE team partners with security and engineering teams that defend critical systems, from enterprise software to core infrastructure. We work closely with Product, Research, and Go-to-Market to adapt our products and models to customers’ most complex cybersecurity challenges.\nAbout the Role\nAs a founding Deployment Lead on our Cyber FDE team, you’ll help define our Cyber FDE strategy and lead some of OpenAI’s most strategic AI engagements from the first executive conversation through production and adoption. You’ll partner with customer security leaders, engineers, and account directors to identify high-impact opportunities, build a case for investment, and define a path to production.\nYou’ll own delivery end-to-end, embedding with customer security teams to understand workflows, establish success criteria, and drive measurable outcomes. Engagements may range from helping teams close vulnerabilities across hundreds of thousands of repositories to helping defenders uncover and respond to coordinated attacks.\nThis is a high-trust, high-autonomy role that requires deep technical delivery expertise, extreme ownership, and the ability to navigate complex engineering problems and competing priorities in high-stakes environments.\nThis role is based in New York City or San Francisco. We use a hybrid work model of 3 days in the office per week. We offer "
- },
- {
-  "id": "ashby:openai:e2eb2fe4-dcd3-4897-9d02-53c0b71aa54a",
-  "company": "OpenAI",
-  "title": "Deployment Lead, Physical Engineering",
-  "location": "San Francisco | San Francisco, California, United States",
-  "url": "https://jobs.ashbyhq.com/openai/e2eb2fe4-dcd3-4897-9d02-53c0b71aa54a",
-  "posted": "2026-12-17T22:27:31.137000+00:00",
-  "comp": "$207K – $294K • Offers Equity",
-  "location_tag": "remote-US",
-  "company_tags": [
-   "saas",
-   "linkedin-follow"
-  ],
-  "connections": 0,
-  "first_seen": "2026-12-18T16:48:33.111592+00:00",
-  "years": 7,
-  "excerpt": "About the Team\nOpenAI’s Forward Deployed Engineering (FDE) team for Physical Engineering partners with customers to turn research breakthroughs into production systems. Our customers design devices, manufacture products, and construct data centers. We operate at the intersection of customer delivery and core platform development.\nAbout the Role\nAs a Deployment Lead, you’ll lead some of OpenAI’s most strategic Physical AI engagements from the first executive conversation through production and adoption. You’ll work with executive sponsors to understand what they want to change, spend time with the people who do the work today, and partner with engineers to test what’s feasible. Alongside the account director, you’ll turn what you learn into a case for investment and a deployment plan both teams can commit to.\nYou will own delivery end-to-end: embedding with customers to map workflows and success criteria, ensuring components ship on time, and leading readiness and change management for adoption. You’ll track progress, manage dependencies, make sequencing decisions, and drive 0→1 prototypes through MVP and scale. You will also share field insights with Product and Research to guide roadmap and priorities.\nSuccess will be measured first and foremost by impact - deployments that deliver measurable value against customer goals, drive adoption, and become critical to their workflows. Additional measures of success include delivery reliability (milestones hit), operating leverage (p"
- },
- {
-  "id": "greenhouse:vercel:6297106004",
-  "company": "Vercel",
-  "title": "Senior Partner Manager",
-  "location": "Hybrid - San Francisco, New York City, Austin | Office - Austin | Office - New York City | Office - San Francisco",
-  "url": "https://job-boards.greenhouse.io/vercel/jobs/6297106004",
-  "posted": "2026-12-17T22:12:21+00:00",
-  "comp": "$170,000 - $208,000",
-  "location_tag": "relocation-NYC/SF",
-  "company_tags": [
-   "saas"
-  ],
-  "connections": 2,
-  "first_seen": "2026-12-18T16:48:33.111592+00:00",
-  "years": 6,
-  "excerpt": "About Vercel:\n Vercel is the agentic infrastructure company, freeing people and agents to ship what's next. For more than a decade we've helped builders move from idea to production with speed, security, and exceptional developer experience. \n Now we're scaling our products for both agents and people to ship and run software, built in the open and trusted by OpenAI, PayPal, Ramp, Supreme, and mill\n...\nAbout You:\n 6+ years of experience in sales, partnerships, or business development\n Owned end-to-end partner deal processes, including negotiation\n Built and sustained executive-level relationships across complex partner organizations\n Aligned cross-functional teams on shared partner goals and delivery\n Working knowledge of the developer, modern web, and AI agent ecosystem\n Can explain joint solutions to both technical and business stakeholders\n Bonus If You:\n Have partnerships or business development experience at a SaaS or developer tooling company\n Have experience working with AI native agencies or solution partners\n Compensation & Benefits:\n Competitive compensation package, including equity.\n Inclusive Healthcare Package.\n Learn and Grow - we provide mentorship and send you to events that help you build your network and skills.\n Flexible Time Off.\n We will provide you the gear you need to do your role, and a WFH budget for you to outfit your space as needed.\n The San Francisco, CA base pay range for this role is $170,000 - $208,000. Actual salary will be based on job-relate"
- },
- {
-  "id": "ashby:talkiatry:050c05f7-9d7e-4260-9bfe-57f09f9a28d1",
-  "company": "Talkiatry",
-  "title": "Provider Partnerships Manager - Central | Edison, NJ",
-  "location": "Edison, NJ",
-  "url": "https://jobs.ashbyhq.com/talkiatry/050c05f7-9d7e-4260-9bfe-57f09f9a28d1",
-  "posted": "2026-12-17T18:24:16.186000+00:00",
-  "comp": "$80K – $95K • Offers Commission • Offers Bonus • Uncapped Commission",
-  "location_tag": "remote-unclear",
-  "company_tags": [
-   "healthtech"
-  ],
-  "connections": 0,
-  "first_seen": "2026-12-18T16:48:33.111592+00:00",
-  "years": null,
-  "excerpt": "We are hiring a field-based Provider Partnerships Manager who thrives on building relationships in medical settings, driving growth, and helping practices connect their patients to timely psychiatric care.\nThis role blends new business prospecting with account ownership and field engagement. You will build relationships with medical practices and health systems in your territory, educate providers and supporting staff on Talkiatry’s services, support referral success, and grow adoption over time.\nThis is a quota-carrying, field-forward role (approximately 75% territory travel) designed for someone who loves meeting providers in person, growing partnerships, and owning market success.\nTHE IDEAL CANDIDATE:\nYou’re ambitious and thrive in dynamic environments. You seek opportunities to take ownership, move fast, and see the direct impact of your work. You’re driven by purpose, motivated by helping providers connect patients to the care they need, and you bring a builder’s mindset to every relationship, opportunity, and challenge.\nYou’re a collaborative, people person who draws energy from being in the field and building relationships. Sitting behind a desk and living in spreadsheets drains you; building trust with clinicians and staff motivates you. You’re equally at home nurturing relationships and driving results. You’re competitive in the best way, motivated by growth, inspired by goals, and proud to be accountable for outcomes.\nABOUT TALKIATRY:\nTalkiatry is transforming menta"
- },
- {
-  "id": "ashby:docker:1fe084b8-bce4-4470-8263-0c95b12b510f",
-  "company": "Docker",
-  "title": "Senior Technical Account Manager",
-  "location": "Canada | United States",
-  "url": "https://jobs.ashbyhq.com/docker/1fe084b8-bce4-4470-8263-0c95b12b510f",
-  "posted": "2026-12-17T17:49:29.059000+00:00",
-  "comp": "$161,280",
-  "location_tag": "remote-US",
-  "company_tags": [
-   "linkedin-follow"
-  ],
-  "connections": 0,
-  "first_seen": "2026-12-18T16:48:33.111592+00:00",
-  "years": 4,
-  "excerpt": "ABOUT DOCKER\nDocker is the platform at the center of how intelligent software gets built. For more than a decade, Docker has helped millions of developers and thousands of organizations build, ship, and run software consistently across any environment. Today, Docker extends that same trust to the AI era. Docker Hardened Images https://www.docker.com/resources/containers-are-the-new-supply-chain-at\n...\nQUALIFICATIONS\n - 4+ years in a customer-facing technical role (e.g., TAM, Solutions Architect, DevOps Consultant, Customer Engineer).\n - Strong understanding of Docker, Kubernetes, CI/CD, IaC, and cloud-native development practices.\n - Proven ability to translate technical capabilities into business outcomes and drive measurable customer value.\n - Excellent communication skills across both technical and executive audiences.\n - Skilled at identifying patterns and building long-term strategies beyond point solutions.\n - Comfortable working cross-functionally in a global, distributed organization.\nBonus Qualifications\n - Experience with developer-first platforms or PLG (product-led g"
- },
- {
-  "id": "ashby:talkiatry:41bcaa42-5bde-4380-bcc5-4d0f7ed89964",
-  "company": "Talkiatry",
-  "title": "Provider Partnerships Manager - Portland, OR",
-  "location": "Portland, OR | Portland, Oregon, United States",
-  "url": "https://jobs.ashbyhq.com/talkiatry/41bcaa42-5bde-4380-bcc5-4d0f7ed89964",
-  "posted": "2026-12-17T17:31:36.993000+00:00",
-  "comp": "$80K – $105K • Offers Commission • Offers Bonus • Uncapped Commission",
-  "location_tag": "remote-US",
-  "company_tags": [
-   "healthtech"
-  ],
-  "connections": 0,
-  "first_seen": "2026-12-18T16:48:33.111592+00:00",
-  "years": null,
-  "excerpt": "We are hiring a field-based Provider Partnerships Manager who thrives on building relationships in medical settings, driving growth, and helping practices connect their patients to timely psychiatric care.\nThis role blends new business prospecting with account ownership and field engagement. You will build relationships with medical practices and health systems in your territory, educate providers and supporting staff on Talkiatry’s services, support referral success, and grow adoption over time.\nThis is a quota-carrying, field-forward role (approximately 75% territory travel) designed for someone who loves meeting providers in person, growing partnerships, and owning market success.\nTHE IDEAL CANDIDATE:\nYou’re ambitious and thrive in dynamic environments. You seek opportunities to take ownership, move fast, and see the direct impact of your work. You’re driven by purpose, motivated by helping providers connect patients to the care they need, and you bring a builder’s mindset to every relationship, opportunity, and challenge.\nYou’re a collaborative, people person who draws energy from being in the field and building relationships. Sitting behind a desk and living in spreadsheets drains you; building trust with clinicians and staff motivates you. You’re equally at home nurturing relationships and driving results. You’re competitive in the best way, motivated by growth, inspired by goals, and proud to be accountable for outcomes.\nABOUT TALKIATRY:\nTalkiatry is transforming menta"
- },
- {
-  "id": "greenhouse:databricks:8979814002",
-  "company": "Databricks",
-  "title": "Sr. Forward Deployed Engineer (Industries)",
-  "location": "United States | Remote - California",
-  "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8979814002",
-  "posted": "2026-12-16T00:09:04+00:00",
-  "comp": "$182,000 — $250,208",
-  "location_tag": "remote-US",
-  "company_tags": [
-   "linkedin-follow"
-  ],
-  "connections": 0,
-  "first_seen": "2026-12-18T16:48:33.111592+00:00",
-  "years": 5,
-  "excerpt": "P-1636\n As a Forward Deployed Engineer (FDE) you will work with customers to build and productionize solutions to their data & AI challenges using the Databricks platform. You will own the architecture, lead design decisions, and implement end-to-end systems spanning data engineering, AI, and application development. We work cross-functionally to shape long-term strategic priorities and initiatives alongside engineering, product, and developer relations. FDEs deliver with customer empathy, integrating with client systems, training, and other technical needs to help customers get most value out of their data. \n This is a hands-on, customer-facing role for builders who thrive at the intersection of technology and business impact. The ideal candidate combines engineering expertise with adaptability, curiosity, and a passion for working with customers and teammates to solve complex problems that drive measurable outcomes. FDEs are billable and know how to complete projects according to specification with exceptional customer empathy.\n The impact you will have:\n Production Solution Delivery : Lead impactful customer technical projects by delivering production-grade systems, designing and building reference architectures, custom applications and data ingestion and ML/AI model integration\n Transformational Impact : Guide strategic customers as they implement transformational big data projects including end-to-end design, build and deployment of industry-leading big data and AI appli"
  }
 ]
