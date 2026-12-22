@@ -35,31 +35,13 @@
   "first_seen": "2026-12-16T20:18:53.859408+00:00"
  },
  {
-  "id": "ashby:ramp:f9549c76-1a7b-4463-aae2-0733c15c1455",
-  "company": "Ramp",
-  "title": "Associate Product Partnerships Manager",
-  "location": "New York, NY (HQ) | San Francisco, CA | Remote (US) | New York City, NY, USA",
-  "remote": true,
-  "url": "https://jobs.ashbyhq.com/ramp/f9549c76-1a7b-4463-aae2-0733c15c1455",
-  "posted": "2026-12-11T20:58:28.804000+00:00",
-  "comp": "$115K – $176K • Offers Equity • Offers Bonus • Multiple Ranges",
-  "ats": "ashby",
-  "location_tag": "remote-US",
-  "company_tags": [
-   "fintech",
-   "linkedin-follow"
-  ],
-  "connections": 6,
-  "first_seen": "2026-12-12T04:15:03.834159+00:00"
- },
- {
-  "id": "greenhouse:brex:8993763002",
+  "id": "greenhouse:brex:8993786002",
   "company": "Brex",
   "title": "Enterprise Customer Success Manager",
-  "location": "New York, New York, United States | New York, NY | San Francisco, CA | Seattle, WA | Vancouver | Seattle, Washington, United States | New York, NY | San Francisco, CA | Seattle, WA | Vancouver | San Francisco, California, United States | New York, NY | San Francisco, CA | Seattle, WA | Vancouver | Vancouver, British Columbia, Canada | New York, NY | San Francisco, CA | Seattle, WA | Vancouver",
+  "location": "Vancouver, British Columbia, Canada | New York, NY | San Francisco, CA | Seattle, WA | Vancouver | San Francisco, California, United States | New York, NY | San Francisco, CA | Seattle, WA | Vancouver | Seattle, Washington, United States | New York, NY | San Francisco, CA | Seattle, WA | Vancouver | New York, New York, United States | New York, NY | San Francisco, CA | Seattle, WA | Vancouver",
   "remote": null,
-  "url": "https://www.brex.com/careers/8993763002?gh_jid=8993763002",
-  "posted": "2026-12-18T21:37:33+00:00",
+  "url": "https://www.brex.com/careers/8993786002?gh_jid=8993786002",
+  "posted": "2026-12-18T21:37:36+00:00",
   "comp": "$130,000 - $165,000",
   "ats": "greenhouse",
   "location_tag": "relocation-NYC/SF",
@@ -68,7 +50,7 @@
    "linkedin-follow"
   ],
   "connections": 0,
-  "first_seen": "2026-12-21T20:16:43.015499+00:00"
+  "first_seen": "2026-12-19T15:55:29.139373+00:00"
  },
  {
   "id": "ashby:socure:10afe7ac-fe43-4a1c-afd5-2a031be575e3",
@@ -95,7 +77,7 @@
   "remote": true,
   "url": "https://jobs.ashbyhq.com/socure/f2330d9e-1c1d-493e-adb7-e7602efc789f",
   "posted": "2026-12-17T15:08:31.621000+00:00",
-  "comp": "$105K – $132K • Offers Equity • Offers Commission • Multiple Ranges",
+  "comp": "$105K – $132K • Offers Equity • $50K Commission • Multiple Ranges",
   "ats": "ashby",
   "location_tag": "remote-US",
   "company_tags": [
@@ -225,6 +207,23 @@
   "first_seen": "2026-12-17T17:13:53.581328+00:00"
  },
  {
+  "id": "ashby:harvey:161de0e8-7def-4650-8205-7c8566489453",
+  "company": "Harvey",
+  "title": "Customer Success Manager, Enterprise Public Sector",
+  "location": "New York | New York, New York, USA",
+  "remote": true,
+  "url": "https://jobs.ashbyhq.com/harvey/161de0e8-7def-4650-8205-7c8566489453",
+  "posted": "2026-12-21T21:09:45.130000+00:00",
+  "comp": "$165K – $185K • Offers Equity • OTE 80/20",
+  "ats": "ashby",
+  "location_tag": "remote-US",
+  "company_tags": [
+   "saas"
+  ],
+  "connections": 0,
+  "first_seen": "2026-12-15T08:42:35.111965+00:00"
+ },
+ {
   "id": "greenhouse:lattice:8979936002",
   "company": "Lattice",
   "title": "GTM Engineer (Temporary)",
@@ -311,6 +310,42 @@
   "first_seen": "2026-12-16T05:03:11.313730+00:00"
  },
  {
+  "id": "ashby:amplitude:9a1c7a02-43ec-4c50-b769-861e36333d80",
+  "company": "Amplitude",
+  "title": "Senior Solutions Consultant, Emerging Enterprise - West",
+  "location": "San Francisco  | Seattle | Remote - Colorado | Remote - Missouri | Remote-California | Remote - Illinois | Remote - Arizona | Salt Lake City | Remote - Nevada | Remote - Texas | Minneapolis | Remote - Indiana | San Diego | Portland | Remote - Oregon | Scottsdale | Dallas | Austin | Denver | Los Angeles | Remote - Washington | Phoenix | Houston | Indianapolis | Chicago | San Francisco, California, United States",
+  "remote": true,
+  "url": "https://jobs.ashbyhq.com/amplitude/9a1c7a02-43ec-4c50-b769-861e36333d80",
+  "posted": "2026-12-22T14:48:17.946000+00:00",
+  "comp": "$174K – $291K • Offers Equity • Offers Commission • Multiple Ranges",
+  "ats": "ashby",
+  "location_tag": "CO",
+  "company_tags": [
+   "saas",
+   "linkedin-follow"
+  ],
+  "connections": 0,
+  "first_seen": "2026-12-22T17:59:11.785132+00:00"
+ },
+ {
+  "id": "ashby:amplitude:07945e8c-e957-43d0-a563-b5912be838ae",
+  "company": "Amplitude",
+  "title": "Solutions Consultant, Emerging Enterprise - West",
+  "location": "San Francisco  | Seattle | Remote - Colorado | Remote - Missouri | Remote - Minnesota | Remote-California | Remote - Illinois | Remote - Arizona | Salt Lake City | Las Vegas | Remote - Nevada | Remote - Texas | Remote - Indiana | Washington DC | San Diego | Portland | Remote - Oregon | Scottsdale | Dallas | Austin | Denver | Los Angeles | St Louis | Phoenix | Houston | Indianapolis | Chicago | San Francisco, California, United States",
+  "remote": false,
+  "url": "https://jobs.ashbyhq.com/amplitude/07945e8c-e957-43d0-a563-b5912be838ae",
+  "posted": "2026-12-22T15:46:38.640000+00:00",
+  "comp": "$151K – $252K • Offers Equity • Offers Commission • Multiple Ranges",
+  "ats": "ashby",
+  "location_tag": "CO",
+  "company_tags": [
+   "saas",
+   "linkedin-follow"
+  ],
+  "connections": 0,
+  "first_seen": "2026-12-22T17:59:11.785132+00:00"
+ },
+ {
   "id": "greenhouse:launchdarkly:8239249003",
   "company": "LaunchDarkly",
   "title": "Senior Partner Solutions Engineer",
@@ -395,6 +430,23 @@
   ],
   "connections": 2,
   "first_seen": "2026-12-16T20:18:53.859408+00:00"
+ },
+ {
+  "id": "greenhouse:datadog:8443104",
+  "company": "Datadog",
+  "title": "Senior Sales Engineer - Key Accounts",
+  "location": "New York, USA, Remote | Remote - New York",
+  "remote": null,
+  "url": "https://careers.datadoghq.com/detail/8443104/?gh_jid=8443104",
+  "posted": "2026-12-22T17:02:55+00:00",
+  "comp": "$149,000 — $198,000",
+  "ats": "greenhouse",
+  "location_tag": "remote-US",
+  "company_tags": [
+   "saas"
+  ],
+  "connections": 2,
+  "first_seen": "2026-12-22T17:59:11.785132+00:00"
  },
  {
   "id": "ashby:temporal:cc7bb102-f3c5-413e-a096-1eb5cfdc2882",
@@ -734,23 +786,6 @@
   "first_seen": "2026-11-19T19:30:00.086965+00:00"
  },
  {
-  "id": "ashby:commure:61965fb1-439b-4d66-9d75-ab7b0197b705",
-  "company": "Commure",
-  "title": "Senior Forward Deployed Engineer",
-  "location": "Mountain View, CA | Phoenix, AZ | Austin, TX | Los Angeles, CA | Boston, MA | New York City, NY | San Francisco, CA | Mountain View, CA, USA",
-  "remote": true,
-  "url": "https://jobs.ashbyhq.com/Commure/61965fb1-439b-4d66-9d75-ab7b0197b705",
-  "posted": "2026-12-11T22:06:32.306000+00:00",
-  "comp": "$180K – $230K • Offers Equity",
-  "ats": "ashby",
-  "location_tag": "remote-US",
-  "company_tags": [
-   "healthtech"
-  ],
-  "connections": 0,
-  "first_seen": "2026-12-12T04:15:03.834159+00:00"
- },
- {
   "id": "ashby:talkiatry:e9e2eb43-21ea-462e-a634-85d16ce1dfe4",
   "company": "Talkiatry",
   "title": "Provider Partnerships Manager - Los Angeles, CA",
@@ -872,13 +907,13 @@
   "first_seen": "2026-12-15T08:42:35.111965+00:00"
  },
  {
-  "id": "ashby:cognition:c02a6c62-ddec-4b46-8f99-321d839da47d",
+  "id": "ashby:cognition:1c199b6b-0d6a-4dac-b1cc-f8d9894fe24b",
   "company": "Cognition",
-  "title": "GTM Onboarding Program Manager",
-  "location": "San Francisco | New York City | San Francisco, California, United States",
+  "title": "GTM Engineer",
+  "location": "San Francisco | United States",
   "remote": false,
-  "url": "https://jobs.ashbyhq.com/cognition/c02a6c62-ddec-4b46-8f99-321d839da47d",
-  "posted": "2026-12-11T22:26:50.315000+00:00",
+  "url": "https://jobs.ashbyhq.com/cognition/1c199b6b-0d6a-4dac-b1cc-f8d9894fe24b",
+  "posted": "2026-12-22T02:04:48.227000+00:00",
   "comp": "",
   "ats": "ashby",
   "location_tag": "relocation-NYC/SF",
@@ -886,7 +921,7 @@
    "linkedin-follow"
   ],
   "connections": 0,
-  "first_seen": "2026-12-12T04:15:03.834159+00:00"
+  "first_seen": "2026-12-22T17:59:11.785132+00:00"
  },
  {
   "id": "ashby:assorthealth:1985cc04-e4df-4701-b7e1-4d07780ee0ad",
@@ -1059,6 +1094,23 @@
   "first_seen": "2026-12-16T05:03:11.313730+00:00"
  },
  {
+  "id": "greenhouse:sumologic:8444002",
+  "company": "Sumo Logic",
+  "title": "Senior Solutions Engineer",
+  "location": "Remote USA | United States",
+  "remote": null,
+  "url": "https://job-boards.greenhouse.io/sumologic/jobs/8444002",
+  "posted": "2026-12-16T00:00:07+00:00",
+  "comp": "$136,000 - $160,000",
+  "ats": "greenhouse",
+  "location_tag": "remote-US",
+  "company_tags": [
+   "linkedin-follow"
+  ],
+  "connections": 0,
+  "first_seen": "2026-12-16T05:03:11.313730+00:00"
+ },
+ {
   "id": "greenhouse:klaviyo:8231770003",
   "company": "Klaviyo",
   "title": "Sr. Customer Success Manager",
@@ -1110,6 +1162,23 @@
   "first_seen": "2026-12-18T16:48:33.111592+00:00"
  },
  {
+  "id": "greenhouse:newrelic:5517239008",
+  "company": "New Relic",
+  "title": "Technical Success Manager I - Onboarding & Value Realization (West)",
+  "location": "Las Vegas, Nevada, USA; Los Angeles, California, USA; Phoenix, Arizona, USA; Portland, Oregon, USA; San Diego, California, USA; San Francisco, California, USA; Seattle, Washington, USA | Pennsylvania",
+  "remote": null,
+  "url": "https://job-boards.greenhouse.io/newrelic/jobs/5517239008",
+  "posted": "2026-12-21T20:45:43+00:00",
+  "comp": "$149,000 — $186,000",
+  "ats": "greenhouse",
+  "location_tag": "relocation-NYC/SF",
+  "company_tags": [
+   "connection"
+  ],
+  "connections": 2,
+  "first_seen": "2026-12-22T17:59:11.785132+00:00"
+ },
+ {
   "id": "greenhouse:chainguard:4728582006",
   "company": "Chainguard",
   "title": "Enterprise Sales Engineer - Central",
@@ -1159,5 +1228,39 @@
   ],
   "connections": 0,
   "first_seen": "2026-12-17T17:13:53.581328+00:00"
+ },
+ {
+  "id": "ashby:sereact:6b930054-a810-4321-8709-5863474c2ba0",
+  "company": "Sereact",
+  "title": "Customer Success Manager - North America",
+  "location": "United States | Boston, Massachusetts, US",
+  "remote": true,
+  "url": "https://jobs.ashbyhq.com/sereact/6b930054-a810-4321-8709-5863474c2ba0",
+  "posted": "2026-12-22T08:34:58.957000+00:00",
+  "comp": "$85,000-$110,000",
+  "ats": "ashby",
+  "location_tag": "remote-US",
+  "company_tags": [
+   "saas"
+  ],
+  "connections": 0,
+  "first_seen": "2026-12-22T17:59:11.785132+00:00"
+ },
+ {
+  "id": "ashby:sereact:3fafeec3-7498-422d-90e4-e90b1cc0249d",
+  "company": "Sereact",
+  "title": "Business Development Representative - North America",
+  "location": "United States | Boston, Massachusetts, US",
+  "remote": true,
+  "url": "https://jobs.ashbyhq.com/sereact/3fafeec3-7498-422d-90e4-e90b1cc0249d",
+  "posted": "2026-12-21T16:05:27.621000+00:00",
+  "comp": "",
+  "ats": "ashby",
+  "location_tag": "remote-US",
+  "company_tags": [
+   "saas"
+  ],
+  "connections": 0,
+  "first_seen": "2026-12-22T17:59:11.785132+00:00"
  }
 ]
