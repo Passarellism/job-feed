@@ -3078,5 +3078,29 @@
   "tags": [
    "boulder"
   ]
+ },
+ {
+  "name": "Sereact",
+  "slug": "sereact",
+  "ats": "ashby",
+  "tags": [
+   "saas"
+  ]
+ },
+ {
+  "name": "Givebacks",
+  "slug": "givebacks",
+  "ats": "rippling",
+  "tags": [
+   "saas"
+  ]
+ },
+ {
+  "name": "Pear Suite",
+  "slug": "pear-suites-career-page",
+  "ats": "rippling",
+  "tags": [
+   "healthtech"
+  ]
  }
 ]
