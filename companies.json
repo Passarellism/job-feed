@@ -3102,5 +3102,88 @@
   "tags": [
    "healthtech"
   ]
+ },
+ {
+  "name": "Solera Health",
+  "slug": "solera",
+  "ats": "greenhouse",
+  "tags": [
+   "healthtech"
+  ]
+ },
+ {
+  "name": "Appfire",
+  "slug": "appfire",
+  "ats": "greenhouse",
+  "tags": [
+   "saas"
+  ]
+ },
+ {
+  "name": "Archera",
+  "slug": "archera",
+  "ats": "greenhouse",
+  "tags": [
+   "fintech",
+   "saas"
+  ]
+ },
+ {
+  "name": "iManage",
+  "slug": "imanage",
+  "ats": "greenhouse",
+  "tags": [
+   "saas"
+  ]
+ },
+ {
+  "name": "BrightHire",
+  "slug": "brighthire",
+  "ats": "greenhouse",
+  "tags": [
+   "saas"
+  ]
+ },
+ {
+  "name": "Serval",
+  "slug": "serval",
+  "ats": "ashby",
+  "tags": [
+   "saas"
+  ]
+ },
+ {
+  "name": "Quo",
+  "slug": "quo",
+  "ats": "ashby",
+  "tags": [
+   "saas"
+  ]
+ },
+ {
+  "name": "Warp",
+  "slug": "warp",
+  "ats": "ashby",
+  "tags": [
+   "saas",
+   "fintech"
+  ]
+ },
+ {
+  "name": "LlamaIndex",
+  "slug": "llamaindex",
+  "ats": "ashby",
+  "tags": [
+   "saas"
+  ]
+ },
+ {
+  "name": "Anrok",
+  "slug": "anrok",
+  "ats": "ashby",
+  "tags": [
+   "saas",
+   "fintech"
+  ]
  }
 ]
