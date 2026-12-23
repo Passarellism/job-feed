@@ -35,13 +35,13 @@
   "first_seen": "2026-12-16T20:18:53.859408+00:00"
  },
  {
-  "id": "greenhouse:brex:8993786002",
+  "id": "greenhouse:brex:8993783002",
   "company": "Brex",
   "title": "Enterprise Customer Success Manager",
-  "location": "Vancouver, British Columbia, Canada | New York, NY | San Francisco, CA | Seattle, WA | Vancouver | San Francisco, California, United States | New York, NY | San Francisco, CA | Seattle, WA | Vancouver | Seattle, Washington, United States | New York, NY | San Francisco, CA | Seattle, WA | Vancouver | New York, New York, United States | New York, NY | San Francisco, CA | Seattle, WA | Vancouver",
+  "location": "Seattle, Washington, United States | New York, NY | San Francisco, CA | Seattle, WA | Vancouver | San Francisco, California, United States | New York, NY | San Francisco, CA | Seattle, WA | Vancouver | New York, New York, United States | New York, NY | San Francisco, CA | Seattle, WA | Vancouver | Vancouver, British Columbia, Canada | New York, NY | San Francisco, CA | Seattle, WA | Vancouver",
   "remote": null,
-  "url": "https://www.brex.com/careers/8993786002?gh_jid=8993786002",
-  "posted": "2026-12-18T21:37:36+00:00",
+  "url": "https://www.brex.com/careers/8993783002?gh_jid=8993783002",
+  "posted": "2026-12-18T21:37:34+00:00",
   "comp": "$130,000 - $165,000",
   "ats": "greenhouse",
   "location_tag": "relocation-NYC/SF",
@@ -50,7 +50,24 @@
    "linkedin-follow"
   ],
   "connections": 0,
-  "first_seen": "2026-12-19T15:55:29.139373+00:00"
+  "first_seen": "2026-12-23T17:55:03.593142+00:00"
+ },
+ {
+  "id": "ashby:socure:b48276fa-198f-4928-bdba-04ea3a8b1537",
+  "company": "Socure",
+  "title": "Senior Solution Consultant – Post-Sales, Platform",
+  "location": "Hybrid - San Francisco, CA | Hybrid - Seattle, WA | San Francisco, United States",
+  "remote": true,
+  "url": "https://jobs.ashbyhq.com/socure/b48276fa-198f-4928-bdba-04ea3a8b1537",
+  "posted": "2026-12-22T21:36:48.814000+00:00",
+  "comp": "$155K – $180K • Offers Equity • $75K – $85K Commission",
+  "ats": "ashby",
+  "location_tag": "remote-US",
+  "company_tags": [
+   "fintech"
+  ],
+  "connections": 0,
+  "first_seen": "2026-12-23T17:55:03.593142+00:00"
  },
  {
   "id": "ashby:socure:10afe7ac-fe43-4a1c-afd5-2a031be575e3",
@@ -85,6 +102,23 @@
   ],
   "connections": 0,
   "first_seen": "2026-11-15T20:19:26.903438+00:00"
+ },
+ {
+  "id": "ashby:socure:0dbf0789-e0fd-4e73-a897-cd2285e3af2a",
+  "company": "Socure",
+  "title": "Senior Strategic Customer Success Manager",
+  "location": "Remote - USA | Incline Village, Nevada, United States",
+  "remote": true,
+  "url": "https://jobs.ashbyhq.com/socure/0dbf0789-e0fd-4e73-a897-cd2285e3af2a",
+  "posted": "2026-12-22T21:37:44.271000+00:00",
+  "comp": "$145K – $165K • $75K Commission",
+  "ats": "ashby",
+  "location_tag": "remote-US",
+  "company_tags": [
+   "fintech"
+  ],
+  "connections": 0,
+  "first_seen": "2026-12-23T17:55:03.593142+00:00"
  },
  {
   "id": "ashby:secureframe:711b25ca-65a9-4c65-aa8b-3fb66c0d50fa",
@@ -207,6 +241,23 @@
   "first_seen": "2026-12-17T17:13:53.581328+00:00"
  },
  {
+  "id": "ashby:harvey:2aaa1dab-b27a-4f4d-b4ac-ca8886d37411",
+  "company": "Harvey",
+  "title": "Enterprise Customer Success Manager",
+  "location": "Dallas | Dallas, Texas, United States",
+  "remote": true,
+  "url": "https://jobs.ashbyhq.com/harvey/2aaa1dab-b27a-4f4d-b4ac-ca8886d37411",
+  "posted": "2026-12-22T18:09:22.597000+00:00",
+  "comp": "$160K – $185K • Offers Equity • OTE 80/20",
+  "ats": "ashby",
+  "location_tag": "remote-US",
+  "company_tags": [
+   "saas"
+  ],
+  "connections": 0,
+  "first_seen": "2026-12-23T17:55:03.593142+00:00"
+ },
+ {
   "id": "ashby:harvey:161de0e8-7def-4650-8205-7c8566489453",
   "company": "Harvey",
   "title": "Customer Success Manager, Enterprise Public Sector",
@@ -291,6 +342,23 @@
   ],
   "connections": 1,
   "first_seen": "2026-12-21T20:16:43.015499+00:00"
+ },
+ {
+  "id": "ashby:notion:c95e9307-edfd-4c4d-8020-1b6eef7c1e26",
+  "company": "Notion",
+  "title": "GTM Engineer, Marketing Systems",
+  "location": "San Francisco, California | New York, New York | San Francisco, California, United States",
+  "remote": true,
+  "url": "https://jobs.ashbyhq.com/notion/c95e9307-edfd-4c4d-8020-1b6eef7c1e26",
+  "posted": "2026-12-23T14:11:09.797000+00:00",
+  "comp": "$183,000 - $225,000",
+  "ats": "ashby",
+  "location_tag": "remote-US",
+  "company_tags": [
+   "saas"
+  ],
+  "connections": 1,
+  "first_seen": "2026-12-23T17:55:03.593142+00:00"
  },
  {
   "id": "ashby:linear:a8041e0e-350e-47d0-9190-454089216fb8",
@@ -418,7 +486,7 @@
   "id": "greenhouse:datadog:8460526",
   "company": "Datadog",
   "title": "Senior Enterprise Customer Success Manager",
-  "location": "Chicago, Illinois, USA; Denver, Colorado, USA | Chicago | Denver",
+  "location": "Denver, Colorado, USA | Denver",
   "remote": null,
   "url": "https://careers.datadoghq.com/detail/8460526/?gh_jid=8460526",
   "posted": "2026-12-16T14:11:11+00:00",
@@ -498,6 +566,23 @@
   ],
   "connections": 0,
   "first_seen": "2026-12-12T04:15:03.834159+00:00"
+ },
+ {
+  "id": "greenhouse:anthropic:5517985008",
+  "company": "Anthropic",
+  "title": "Commercial Counsel, Forward Deployed Engineering (FDE)",
+  "location": "New York City, NY; San Francisco, CA; Seattle, WA | New York City, NY | San Francisco, CA | Seattle, WA",
+  "remote": null,
+  "url": "https://job-boards.greenhouse.io/anthropic/jobs/5517985008",
+  "posted": "2026-12-22T21:29:53+00:00",
+  "comp": "$335,000 — $400,000",
+  "ats": "greenhouse",
+  "location_tag": "relocation-NYC/SF",
+  "company_tags": [
+   "saas"
+  ],
+  "connections": 0,
+  "first_seen": "2026-12-23T17:55:03.593142+00:00"
  },
  {
   "id": "greenhouse:anthropic:5515771008",
@@ -697,24 +782,6 @@
   "first_seen": "2026-12-16T05:03:11.313730+00:00"
  },
  {
-  "id": "greenhouse:toast:8486316",
-  "company": "Toast",
-  "title": "Onboarding Consultant I, SMB MLO (Spanish)",
-  "location": "Remote, US | Field Position - USA",
-  "remote": null,
-  "url": "https://careers.toasttab.com/jobs?gh_jid=8486316",
-  "posted": "2026-12-17T23:18:50+00:00",
-  "comp": "$70,000 — $80,000",
-  "ats": "greenhouse",
-  "location_tag": "remote-US",
-  "company_tags": [
-   "saas",
-   "linkedin-follow"
-  ],
-  "connections": 2,
-  "first_seen": "2026-12-18T16:48:33.111592+00:00"
- },
- {
   "id": "greenhouse:okta:8499496",
   "company": "Okta",
   "title": "Senior Solutions Engineer, Auth0 (TOLA or Bay Area - Sourcing)",
@@ -731,6 +798,24 @@
   ],
   "connections": 0,
   "first_seen": "2026-12-18T16:48:33.111592+00:00"
+ },
+ {
+  "id": "greenhouse:okta:8511390",
+  "company": "Okta",
+  "title": "Senior Solutions Engineer, Okta",
+  "location": "San Francisco, CA, United States; US Remote West Coast | New York Remote | US Remote East Coast",
+  "remote": null,
+  "url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8511390",
+  "posted": "2026-12-23T14:37:21+00:00",
+  "comp": "$204,000 — $306,000",
+  "ats": "greenhouse",
+  "location_tag": "remote-US",
+  "company_tags": [
+   "saas",
+   "linkedin-follow"
+  ],
+  "connections": 0,
+  "first_seen": "2026-12-23T17:55:03.593142+00:00"
  },
  {
   "id": "greenhouse:tines:6296215004",
@@ -784,6 +869,23 @@
   ],
   "connections": 0,
   "first_seen": "2026-11-19T19:30:00.086965+00:00"
+ },
+ {
+  "id": "greenhouse:zocdoc:8503389",
+  "company": "Zocdoc",
+  "title": "Technical Implementation Specialist II",
+  "location": "New York, NY | New York",
+  "remote": null,
+  "url": "https://job-boards.greenhouse.io/zocdoc/jobs/8503389",
+  "posted": "2026-12-22T22:28:34+00:00",
+  "comp": "$86,300 - $104,500",
+  "ats": "greenhouse",
+  "location_tag": "relocation-NYC/SF",
+  "company_tags": [
+   "healthtech"
+  ],
+  "connections": 0,
+  "first_seen": "2026-12-23T17:55:03.593142+00:00"
  },
  {
   "id": "ashby:talkiatry:e9e2eb43-21ea-462e-a634-85d16ce1dfe4",
@@ -907,6 +1009,23 @@
   "first_seen": "2026-12-15T08:42:35.111965+00:00"
  },
  {
+  "id": "ashby:cognition:31d6fdfd-4395-40a2-8ead-33c7ceb6d06b",
+  "company": "Cognition",
+  "title": "Onboarding Coordinator",
+  "location": "San Francisco | San Francisco, California, United States",
+  "remote": false,
+  "url": "https://jobs.ashbyhq.com/cognition/31d6fdfd-4395-40a2-8ead-33c7ceb6d06b",
+  "posted": "2026-12-23T00:20:19.736000+00:00",
+  "comp": "",
+  "ats": "ashby",
+  "location_tag": "relocation-NYC/SF",
+  "company_tags": [
+   "linkedin-follow"
+  ],
+  "connections": 0,
+  "first_seen": "2026-12-23T17:55:03.593142+00:00"
+ },
+ {
   "id": "ashby:cognition:1c199b6b-0d6a-4dac-b1cc-f8d9894fe24b",
   "company": "Cognition",
   "title": "GTM Engineer",
@@ -990,6 +1109,193 @@
   ],
   "connections": 0,
   "first_seen": "2026-12-19T15:55:29.139373+00:00"
+ },
+ {
+  "id": "ashby:grow-therapy:6e00d02a-6939-4fef-ab90-2016a954c574",
+  "company": "Grow Therapy",
+  "title": "Physician Partnerships Manager, Dallas",
+  "location": "Remote | United States",
+  "remote": true,
+  "url": "https://jobs.ashbyhq.com/grow-therapy/6e00d02a-6939-4fef-ab90-2016a954c574",
+  "posted": "2026-12-23T16:59:10.397000+00:00",
+  "comp": "$80,000 – $100,000 • $34,290 – $42,870 Commission",
+  "ats": "ashby",
+  "location_tag": "remote-US",
+  "company_tags": [
+   "linkedin-follow"
+  ],
+  "connections": 1,
+  "first_seen": "2026-12-23T17:55:03.593142+00:00"
+ },
+ {
+  "id": "ashby:grow-therapy:15b65870-cd3a-4d8a-b45f-3d6d6cb90fdf",
+  "company": "Grow Therapy",
+  "title": "Physician Partnerships Manager, Los Angeles",
+  "location": "Remote | United States",
+  "remote": true,
+  "url": "https://jobs.ashbyhq.com/grow-therapy/15b65870-cd3a-4d8a-b45f-3d6d6cb90fdf",
+  "posted": "2026-12-23T17:09:19.125000+00:00",
+  "comp": "$87,400 – $109,300 • $37,470 – $46,830 Commission",
+  "ats": "ashby",
+  "location_tag": "remote-US",
+  "company_tags": [
+   "linkedin-follow"
+  ],
+  "connections": 1,
+  "first_seen": "2026-12-23T17:55:03.593142+00:00"
+ },
+ {
+  "id": "ashby:grow-therapy:a0072340-8181-455d-9ebe-0b3fa0d1afae",
+  "company": "Grow Therapy",
+  "title": "Physician Partnerships Manager, NYC",
+  "location": "Remote | United States",
+  "remote": true,
+  "url": "https://jobs.ashbyhq.com/grow-therapy/a0072340-8181-455d-9ebe-0b3fa0d1afae",
+  "posted": "2026-12-23T16:53:14.153000+00:00",
+  "comp": "$87,400 – $109,300 • $37,470 – $46,830 Commission",
+  "ats": "ashby",
+  "location_tag": "remote-US",
+  "company_tags": [
+   "linkedin-follow"
+  ],
+  "connections": 1,
+  "first_seen": "2026-12-23T17:55:03.593142+00:00"
+ },
+ {
+  "id": "ashby:grow-therapy:f746a172-350a-4222-a608-ed88a573cdad",
+  "company": "Grow Therapy",
+  "title": "Physician Partnerships Manager, Tampa",
+  "location": "Remote | United States",
+  "remote": true,
+  "url": "https://jobs.ashbyhq.com/grow-therapy/f746a172-350a-4222-a608-ed88a573cdad",
+  "posted": "2026-12-23T16:59:42.197000+00:00",
+  "comp": "$80,000 – $100,000 • $34,290 – $42,870 Commission",
+  "ats": "ashby",
+  "location_tag": "remote-US",
+  "company_tags": [
+   "linkedin-follow"
+  ],
+  "connections": 1,
+  "first_seen": "2026-12-23T17:55:03.593142+00:00"
+ },
+ {
+  "id": "ashby:grow-therapy:6d472809-7887-45f1-bfbf-d824c06792b6",
+  "company": "Grow Therapy",
+  "title": "Physician Partnerships Manager, Orlando",
+  "location": "Remote | United States",
+  "remote": true,
+  "url": "https://jobs.ashbyhq.com/grow-therapy/6d472809-7887-45f1-bfbf-d824c06792b6",
+  "posted": "2026-12-23T17:00:04.619000+00:00",
+  "comp": "$80,000 – $100,000 • $34,290 – $42,870 Commission",
+  "ats": "ashby",
+  "location_tag": "remote-US",
+  "company_tags": [
+   "linkedin-follow"
+  ],
+  "connections": 1,
+  "first_seen": "2026-12-23T17:55:03.593142+00:00"
+ },
+ {
+  "id": "ashby:grow-therapy:cecfc202-3887-47df-91be-c39169d6030c",
+  "company": "Grow Therapy",
+  "title": "Physician Partnerships Manager, Phoenix",
+  "location": "Remote | United States",
+  "remote": true,
+  "url": "https://jobs.ashbyhq.com/grow-therapy/cecfc202-3887-47df-91be-c39169d6030c",
+  "posted": "2026-12-23T17:00:17.981000+00:00",
+  "comp": "$80,000 – $100,000 • $34,290 – $42,870 Commission",
+  "ats": "ashby",
+  "location_tag": "remote-US",
+  "company_tags": [
+   "linkedin-follow"
+  ],
+  "connections": 1,
+  "first_seen": "2026-12-23T17:55:03.593142+00:00"
+ },
+ {
+  "id": "ashby:grow-therapy:b23e0d55-7c07-4041-9a42-1a8e2fad42a8",
+  "company": "Grow Therapy",
+  "title": "Physician Partnerships Manager, Houston",
+  "location": "Remote | United States",
+  "remote": true,
+  "url": "https://jobs.ashbyhq.com/grow-therapy/b23e0d55-7c07-4041-9a42-1a8e2fad42a8",
+  "posted": "2026-12-23T17:00:40.415000+00:00",
+  "comp": "$80,000 – $100,000 • $34,290 – $42,870 Commission",
+  "ats": "ashby",
+  "location_tag": "remote-US",
+  "company_tags": [
+   "linkedin-follow"
+  ],
+  "connections": 1,
+  "first_seen": "2026-12-23T17:55:03.593142+00:00"
+ },
+ {
+  "id": "ashby:grow-therapy:766a58af-6b47-4fc1-b85d-4acc00129478",
+  "company": "Grow Therapy",
+  "title": "Physician Partnerships Manager, Boston",
+  "location": "Remote | United States",
+  "remote": true,
+  "url": "https://jobs.ashbyhq.com/grow-therapy/766a58af-6b47-4fc1-b85d-4acc00129478",
+  "posted": "2026-12-23T17:08:09.327000+00:00",
+  "comp": "$87,400 – $109,300 • $37,470 – $46,830 Commission",
+  "ats": "ashby",
+  "location_tag": "remote-US",
+  "company_tags": [
+   "linkedin-follow"
+  ],
+  "connections": 1,
+  "first_seen": "2026-12-23T17:55:03.593142+00:00"
+ },
+ {
+  "id": "ashby:grow-therapy:6a8104b1-fbee-43ff-a705-00b99bdc1abd",
+  "company": "Grow Therapy",
+  "title": "Physician Partnerships Manager, Philadelphia",
+  "location": "Remote | United States",
+  "remote": true,
+  "url": "https://jobs.ashbyhq.com/grow-therapy/6a8104b1-fbee-43ff-a705-00b99bdc1abd",
+  "posted": "2026-12-23T17:08:33.976000+00:00",
+  "comp": "$87,400 – $109,300 • $37,470 – $46,830 Commission",
+  "ats": "ashby",
+  "location_tag": "remote-US",
+  "company_tags": [
+   "linkedin-follow"
+  ],
+  "connections": 1,
+  "first_seen": "2026-12-23T17:55:03.593142+00:00"
+ },
+ {
+  "id": "ashby:grow-therapy:bb03a6e9-e68b-4e73-9885-594694b5394a",
+  "company": "Grow Therapy",
+  "title": "Physician Partnerships Manager, San Diego",
+  "location": "Remote | United States",
+  "remote": true,
+  "url": "https://jobs.ashbyhq.com/grow-therapy/bb03a6e9-e68b-4e73-9885-594694b5394a",
+  "posted": "2026-12-23T17:09:36.696000+00:00",
+  "comp": "$87,400 – $109,300 • $37,470 – $46,830 Commission",
+  "ats": "ashby",
+  "location_tag": "remote-US",
+  "company_tags": [
+   "linkedin-follow"
+  ],
+  "connections": 1,
+  "first_seen": "2026-12-23T17:55:03.593142+00:00"
+ },
+ {
+  "id": "ashby:grow-therapy:32ae2e06-8c49-4b2d-a722-db1699055b67",
+  "company": "Grow Therapy",
+  "title": "Physician Partnerships Manager, Chicago",
+  "location": "Remote | United States",
+  "remote": true,
+  "url": "https://jobs.ashbyhq.com/grow-therapy/32ae2e06-8c49-4b2d-a722-db1699055b67",
+  "posted": "2026-12-23T17:10:00.041000+00:00",
+  "comp": "$87,400 – $109,300 • $37,470 – $46,830 Commission",
+  "ats": "ashby",
+  "location_tag": "remote-US",
+  "company_tags": [
+   "linkedin-follow"
+  ],
+  "connections": 1,
+  "first_seen": "2026-12-23T17:55:03.593142+00:00"
  },
  {
   "id": "ashby:docker:1fe084b8-bce4-4470-8263-0c95b12b510f",
@@ -1196,6 +1502,23 @@
   "first_seen": "2026-12-18T16:48:33.111592+00:00"
  },
  {
+  "id": "greenhouse:assetwatch:4749966005",
+  "company": "AssetWatch",
+  "title": "Business Development Representative",
+  "location": "United States",
+  "remote": null,
+  "url": "https://job-boards.greenhouse.io/assetwatch/jobs/4749966005",
+  "posted": "2026-12-23T16:05:03+00:00",
+  "comp": "$100,000 - $130,000",
+  "ats": "greenhouse",
+  "location_tag": "US",
+  "company_tags": [
+   "connection"
+  ],
+  "connections": 1,
+  "first_seen": "2026-12-23T17:55:03.593142+00:00"
+ },
+ {
   "id": "greenhouse:assetwatch:4762904005",
   "company": "AssetWatch",
   "title": "Implementation Manager",
@@ -1262,5 +1585,193 @@
   ],
   "connections": 0,
   "first_seen": "2026-12-22T17:59:11.785132+00:00"
+ },
+ {
+  "id": "greenhouse:solera:8508306",
+  "company": "Solera Health",
+  "title": "Client Success Manager",
+  "location": "Remote - United States | Solera",
+  "remote": null,
+  "url": "https://job-boards.greenhouse.io/solera/jobs/8508306",
+  "posted": "2026-12-22T23:36:32+00:00",
+  "comp": "",
+  "ats": "greenhouse",
+  "location_tag": "remote-US",
+  "company_tags": [
+   "healthtech"
+  ],
+  "connections": 0,
+  "first_seen": "2026-12-23T17:55:03.593142+00:00"
+ },
+ {
+  "id": "greenhouse:appfire:4766281005",
+  "company": "Appfire",
+  "title": "Customer Success Manager",
+  "location": "United States",
+  "remote": null,
+  "url": "https://job-boards.greenhouse.io/appfire/jobs/4766281005",
+  "posted": "2026-12-23T09:53:19+00:00",
+  "comp": "$71,925 — $102,750",
+  "ats": "greenhouse",
+  "location_tag": "US",
+  "company_tags": [
+   "saas"
+  ],
+  "connections": 0,
+  "first_seen": "2026-12-23T17:55:03.593142+00:00"
+ },
+ {
+  "id": "greenhouse:archera:5519086008",
+  "company": "Archera",
+  "title": "Sales Development Representative",
+  "location": "United States | HQ | Remote-USA",
+  "remote": null,
+  "url": "https://job-boards.greenhouse.io/archera/jobs/5519086008",
+  "posted": "2026-12-22T23:56:36+00:00",
+  "comp": "",
+  "ats": "greenhouse",
+  "location_tag": "remote-US",
+  "company_tags": [
+   "fintech",
+   "saas"
+  ],
+  "connections": 0,
+  "first_seen": "2026-12-23T17:55:03.593142+00:00"
+ },
+ {
+  "id": "greenhouse:imanage:4564988009",
+  "company": "iManage",
+  "title": "Customer Success Manager, Closing Folders",
+  "location": "Remote, Canada | Remote - United States",
+  "remote": null,
+  "url": "https://job-boards.greenhouse.io/imanage/jobs/4564988009",
+  "posted": "2026-12-22T15:22:37+00:00",
+  "comp": "",
+  "ats": "greenhouse",
+  "location_tag": "remote-US",
+  "company_tags": [
+   "saas"
+  ],
+  "connections": 0,
+  "first_seen": "2026-12-23T17:55:03.593142+00:00"
+ },
+ {
+  "id": "greenhouse:imanage:4563437009",
+  "company": "iManage",
+  "title": "Customer Success Manager, Closing Folders (West Coast)",
+  "location": "Remote, United States | Remote - United States",
+  "remote": null,
+  "url": "https://job-boards.greenhouse.io/imanage/jobs/4563437009",
+  "posted": "2026-12-22T15:20:23+00:00",
+  "comp": "$90,000 — $125,000",
+  "ats": "greenhouse",
+  "location_tag": "remote-US",
+  "company_tags": [
+   "saas"
+  ],
+  "connections": 0,
+  "first_seen": "2026-12-23T17:55:03.593142+00:00"
+ },
+ {
+  "id": "greenhouse:brighthire:6304757004",
+  "company": "BrightHire",
+  "title": "Founding Solutions Engineer",
+  "location": "Remote - US",
+  "remote": null,
+  "url": "https://job-boards.greenhouse.io/brighthire/jobs/6304757004",
+  "posted": "2026-12-22T20:23:07+00:00",
+  "comp": "",
+  "ats": "greenhouse",
+  "location_tag": "remote-US",
+  "company_tags": [
+   "saas"
+  ],
+  "connections": 0,
+  "first_seen": "2026-12-23T17:55:03.593142+00:00"
+ },
+ {
+  "id": "greenhouse:brighthire:6293515004",
+  "company": "BrightHire",
+  "title": "Sales Development Representative",
+  "location": "Remote - Canada | Remote - US",
+  "remote": null,
+  "url": "https://job-boards.greenhouse.io/brighthire/jobs/6293515004",
+  "posted": "2026-12-15T18:48:59+00:00",
+  "comp": "",
+  "ats": "greenhouse",
+  "location_tag": "remote-US",
+  "company_tags": [
+   "saas"
+  ],
+  "connections": 0,
+  "first_seen": "2026-12-23T17:55:03.593142+00:00"
+ },
+ {
+  "id": "ashby:serval:e023c4b2-2c19-4f53-a93f-b6d944723d66",
+  "company": "Serval",
+  "title": "Solutions Engineer, Federal",
+  "location": "Remote | Washington DC | United States",
+  "remote": true,
+  "url": "https://jobs.ashbyhq.com/Serval/e023c4b2-2c19-4f53-a93f-b6d944723d66",
+  "posted": "2026-12-22T17:46:21.130000+00:00",
+  "comp": "$300K • Offers Equity",
+  "ats": "ashby",
+  "location_tag": "remote-US",
+  "company_tags": [
+   "saas"
+  ],
+  "connections": 0,
+  "first_seen": "2026-12-23T17:55:03.593142+00:00"
+ },
+ {
+  "id": "ashby:serval:cdb273c1-5e82-483b-ad4e-625796fc8c0a",
+  "company": "Serval",
+  "title": "Solutions Engineering Leader, Enterprise",
+  "location": "San Francisco | New York | Austin | San Francisco, California, United States",
+  "remote": false,
+  "url": "https://jobs.ashbyhq.com/Serval/cdb273c1-5e82-483b-ad4e-625796fc8c0a",
+  "posted": "2026-12-23T01:47:19.766000+00:00",
+  "comp": "",
+  "ats": "ashby",
+  "location_tag": "relocation-NYC/SF",
+  "company_tags": [
+   "saas"
+  ],
+  "connections": 0,
+  "first_seen": "2026-12-23T17:55:03.593142+00:00"
+ },
+ {
+  "id": "ashby:serval:4009a80d-9b5b-4a54-98f4-388f73e4f215",
+  "company": "Serval",
+  "title": "Solutions Engineering Leader, Mid-Market",
+  "location": "San Francisco | New York | Austin | San Francisco, California, United States",
+  "remote": false,
+  "url": "https://jobs.ashbyhq.com/Serval/4009a80d-9b5b-4a54-98f4-388f73e4f215",
+  "posted": "2026-12-23T01:45:36.685000+00:00",
+  "comp": "",
+  "ats": "ashby",
+  "location_tag": "relocation-NYC/SF",
+  "company_tags": [
+   "saas"
+  ],
+  "connections": 0,
+  "first_seen": "2026-12-23T17:55:03.593142+00:00"
+ },
+ {
+  "id": "ashby:serval:89674c69-da44-4847-8f9a-b43bad312fee",
+  "company": "Serval",
+  "title": "Solutions Engineer, SLED",
+  "location": "Remote | United States",
+  "remote": true,
+  "url": "https://jobs.ashbyhq.com/Serval/89674c69-da44-4847-8f9a-b43bad312fee",
+  "posted": "2026-12-22T17:59:26.017000+00:00",
+  "comp": "",
+  "ats": "ashby",
+  "location_tag": "remote-US",
+  "company_tags": [
+   "saas"
+  ],
+  "connections": 0,
+  "first_seen": "2026-12-23T17:55:03.593142+00:00"
  }
 ]

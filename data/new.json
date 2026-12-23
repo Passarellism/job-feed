@@ -1,89 +1,446 @@
 [
  {
-  "id": "greenhouse:datadog:8443104",
-  "company": "Datadog",
-  "title": "Senior Sales Engineer - Key Accounts",
-  "location": "New York, USA, Remote | Remote - New York",
-  "url": "https://careers.datadoghq.com/detail/8443104/?gh_jid=8443104",
-  "posted": "2026-12-22T17:02:55+00:00",
-  "comp": "$149,000 — $198,000",
+  "id": "ashby:grow-therapy:32ae2e06-8c49-4b2d-a722-db1699055b67",
+  "company": "Grow Therapy",
+  "title": "Physician Partnerships Manager, Chicago",
+  "location": "Remote | United States",
+  "url": "https://jobs.ashbyhq.com/grow-therapy/32ae2e06-8c49-4b2d-a722-db1699055b67",
+  "posted": "2026-12-23T17:10:00.041000+00:00",
+  "comp": "$87,400 – $109,300 • $37,470 – $46,830 Commission",
+  "location_tag": "remote-US",
+  "company_tags": [
+   "linkedin-follow"
+  ],
+  "connections": 1,
+  "first_seen": "2026-12-23T17:55:03.593142+00:00",
+  "years": 2,
+  "excerpt": "About Us:\nGrow was born to tackle a critical challenge: making mental health care more effective and accessible for everyone. Since launching in 2020, 15 million sessions have started on Grow, and we've barely scratched the surface. We do it through a three-sided marketplace that empowers providers, augments insurance payors, and serves patients. Every solution we build reveals ten more waiting to\n...\nWhat You’ll Bring:\n - You have 2+ years of sales, partnerships, business development, or account management experience in healthcare, digital health, pharma, medical device, provider services, o"
+ },
+ {
+  "id": "ashby:grow-therapy:bb03a6e9-e68b-4e73-9885-594694b5394a",
+  "company": "Grow Therapy",
+  "title": "Physician Partnerships Manager, San Diego",
+  "location": "Remote | United States",
+  "url": "https://jobs.ashbyhq.com/grow-therapy/bb03a6e9-e68b-4e73-9885-594694b5394a",
+  "posted": "2026-12-23T17:09:36.696000+00:00",
+  "comp": "$87,400 – $109,300 • $37,470 – $46,830 Commission",
+  "location_tag": "remote-US",
+  "company_tags": [
+   "linkedin-follow"
+  ],
+  "connections": 1,
+  "first_seen": "2026-12-23T17:55:03.593142+00:00",
+  "years": 2,
+  "excerpt": "About Us:\nGrow was born to tackle a critical challenge: making mental health care more effective and accessible for everyone. Since launching in 2020, 15 million sessions have started on Grow, and we've barely scratched the surface. We do it through a three-sided marketplace that empowers providers, augments insurance payors, and serves patients. Every solution we build reveals ten more waiting to\n...\nWhat You’ll Bring:\n - You have 2+ years of sales, partnerships, business development, or account management experience in healthcare, digital health, pharma, medical device, provider services, o"
+ },
+ {
+  "id": "ashby:grow-therapy:15b65870-cd3a-4d8a-b45f-3d6d6cb90fdf",
+  "company": "Grow Therapy",
+  "title": "Physician Partnerships Manager, Los Angeles",
+  "location": "Remote | United States",
+  "url": "https://jobs.ashbyhq.com/grow-therapy/15b65870-cd3a-4d8a-b45f-3d6d6cb90fdf",
+  "posted": "2026-12-23T17:09:19.125000+00:00",
+  "comp": "$87,400 – $109,300 • $37,470 – $46,830 Commission",
+  "location_tag": "remote-US",
+  "company_tags": [
+   "linkedin-follow"
+  ],
+  "connections": 1,
+  "first_seen": "2026-12-23T17:55:03.593142+00:00",
+  "years": 2,
+  "excerpt": "About Us:\nGrow was born to tackle a critical challenge: making mental health care more effective and accessible for everyone. Since launching in 2020, 15 million sessions have started on Grow, and we've barely scratched the surface. We do it through a three-sided marketplace that empowers providers, augments insurance payors, and serves patients. Every solution we build reveals ten more waiting to\n...\nWhat You’ll Bring:\n - You have 2+ years of sales, partnerships, business development, or account management experience in healthcare, digital health, pharma, medical device, provider services, o"
+ },
+ {
+  "id": "ashby:grow-therapy:6a8104b1-fbee-43ff-a705-00b99bdc1abd",
+  "company": "Grow Therapy",
+  "title": "Physician Partnerships Manager, Philadelphia",
+  "location": "Remote | United States",
+  "url": "https://jobs.ashbyhq.com/grow-therapy/6a8104b1-fbee-43ff-a705-00b99bdc1abd",
+  "posted": "2026-12-23T17:08:33.976000+00:00",
+  "comp": "$87,400 – $109,300 • $37,470 – $46,830 Commission",
+  "location_tag": "remote-US",
+  "company_tags": [
+   "linkedin-follow"
+  ],
+  "connections": 1,
+  "first_seen": "2026-12-23T17:55:03.593142+00:00",
+  "years": 2,
+  "excerpt": "About Us:\nGrow was born to tackle a critical challenge: making mental health care more effective and accessible for everyone. Since launching in 2020, 15 million sessions have started on Grow, and we've barely scratched the surface. We do it through a three-sided marketplace that empowers providers, augments insurance payors, and serves patients. Every solution we build reveals ten more waiting to\n...\nWhat You’ll Bring:\n - You have 2+ years of sales, partnerships, business development, or account management experience in healthcare, digital health, pharma, medical device, provider services, o"
+ },
+ {
+  "id": "ashby:grow-therapy:766a58af-6b47-4fc1-b85d-4acc00129478",
+  "company": "Grow Therapy",
+  "title": "Physician Partnerships Manager, Boston",
+  "location": "Remote | United States",
+  "url": "https://jobs.ashbyhq.com/grow-therapy/766a58af-6b47-4fc1-b85d-4acc00129478",
+  "posted": "2026-12-23T17:08:09.327000+00:00",
+  "comp": "$87,400 – $109,300 • $37,470 – $46,830 Commission",
+  "location_tag": "remote-US",
+  "company_tags": [
+   "linkedin-follow"
+  ],
+  "connections": 1,
+  "first_seen": "2026-12-23T17:55:03.593142+00:00",
+  "years": 2,
+  "excerpt": "About Us:\nGrow was born to tackle a critical challenge: making mental health care more effective and accessible for everyone. Since launching in 2020, 15 million sessions have started on Grow, and we've barely scratched the surface. We do it through a three-sided marketplace that empowers providers, augments insurance payors, and serves patients. Every solution we build reveals ten more waiting to\n...\nWhat You’ll Bring:\n - You have 2+ years of sales, partnerships, business development, or account management experience in healthcare, digital health, pharma, medical device, provider services, o"
+ },
+ {
+  "id": "ashby:grow-therapy:b23e0d55-7c07-4041-9a42-1a8e2fad42a8",
+  "company": "Grow Therapy",
+  "title": "Physician Partnerships Manager, Houston",
+  "location": "Remote | United States",
+  "url": "https://jobs.ashbyhq.com/grow-therapy/b23e0d55-7c07-4041-9a42-1a8e2fad42a8",
+  "posted": "2026-12-23T17:00:40.415000+00:00",
+  "comp": "$80,000 – $100,000 • $34,290 – $42,870 Commission",
+  "location_tag": "remote-US",
+  "company_tags": [
+   "linkedin-follow"
+  ],
+  "connections": 1,
+  "first_seen": "2026-12-23T17:55:03.593142+00:00",
+  "years": 2,
+  "excerpt": "About Us:\nGrow was born to tackle a critical challenge: making mental health care more effective and accessible for everyone. Since launching in 2020, 15 million sessions have started on Grow, and we've barely scratched the surface. We do it through a three-sided marketplace that empowers providers, augments insurance payors, and serves patients. Every solution we build reveals ten more waiting to\n...\nWhat You’ll Bring:\n - You have 2+ years of sales, partnerships, business development, or account management experience in healthcare, digital health, pharma, medical device, provider services, o"
+ },
+ {
+  "id": "ashby:grow-therapy:cecfc202-3887-47df-91be-c39169d6030c",
+  "company": "Grow Therapy",
+  "title": "Physician Partnerships Manager, Phoenix",
+  "location": "Remote | United States",
+  "url": "https://jobs.ashbyhq.com/grow-therapy/cecfc202-3887-47df-91be-c39169d6030c",
+  "posted": "2026-12-23T17:00:17.981000+00:00",
+  "comp": "$80,000 – $100,000 • $34,290 – $42,870 Commission",
+  "location_tag": "remote-US",
+  "company_tags": [
+   "linkedin-follow"
+  ],
+  "connections": 1,
+  "first_seen": "2026-12-23T17:55:03.593142+00:00",
+  "years": 2,
+  "excerpt": "About Us:\nGrow was born to tackle a critical challenge: making mental health care more effective and accessible for everyone. Since launching in 2020, 15 million sessions have started on Grow, and we've barely scratched the surface. We do it through a three-sided marketplace that empowers providers, augments insurance payors, and serves patients. Every solution we build reveals ten more waiting to\n...\nWhat You’ll Bring:\n - You have 2+ years of sales, partnerships, business development, or account management experience in healthcare, digital health, pharma, medical device, provider services, o"
+ },
+ {
+  "id": "ashby:grow-therapy:6d472809-7887-45f1-bfbf-d824c06792b6",
+  "company": "Grow Therapy",
+  "title": "Physician Partnerships Manager, Orlando",
+  "location": "Remote | United States",
+  "url": "https://jobs.ashbyhq.com/grow-therapy/6d472809-7887-45f1-bfbf-d824c06792b6",
+  "posted": "2026-12-23T17:00:04.619000+00:00",
+  "comp": "$80,000 – $100,000 • $34,290 – $42,870 Commission",
+  "location_tag": "remote-US",
+  "company_tags": [
+   "linkedin-follow"
+  ],
+  "connections": 1,
+  "first_seen": "2026-12-23T17:55:03.593142+00:00",
+  "years": 2,
+  "excerpt": "About Us:\nGrow was born to tackle a critical challenge: making mental health care more effective and accessible for everyone. Since launching in 2020, 15 million sessions have started on Grow, and we've barely scratched the surface. We do it through a three-sided marketplace that empowers providers, augments insurance payors, and serves patients. Every solution we build reveals ten more waiting to\n...\nWhat You’ll Bring:\n - You have 2+ years of sales, partnerships, business development, or account management experience in healthcare, digital health, pharma, medical device, provider services, o"
+ },
+ {
+  "id": "ashby:grow-therapy:f746a172-350a-4222-a608-ed88a573cdad",
+  "company": "Grow Therapy",
+  "title": "Physician Partnerships Manager, Tampa",
+  "location": "Remote | United States",
+  "url": "https://jobs.ashbyhq.com/grow-therapy/f746a172-350a-4222-a608-ed88a573cdad",
+  "posted": "2026-12-23T16:59:42.197000+00:00",
+  "comp": "$80,000 – $100,000 • $34,290 – $42,870 Commission",
+  "location_tag": "remote-US",
+  "company_tags": [
+   "linkedin-follow"
+  ],
+  "connections": 1,
+  "first_seen": "2026-12-23T17:55:03.593142+00:00",
+  "years": 2,
+  "excerpt": "About Us:\nGrow was born to tackle a critical challenge: making mental health care more effective and accessible for everyone. Since launching in 2020, 15 million sessions have started on Grow, and we've barely scratched the surface. We do it through a three-sided marketplace that empowers providers, augments insurance payors, and serves patients. Every solution we build reveals ten more waiting to\n...\nWhat You’ll Bring:\n - You have 2+ years of sales, partnerships, business development, or account management experience in healthcare, digital health, pharma, medical device, provider services, o"
+ },
+ {
+  "id": "ashby:grow-therapy:6e00d02a-6939-4fef-ab90-2016a954c574",
+  "company": "Grow Therapy",
+  "title": "Physician Partnerships Manager, Dallas",
+  "location": "Remote | United States",
+  "url": "https://jobs.ashbyhq.com/grow-therapy/6e00d02a-6939-4fef-ab90-2016a954c574",
+  "posted": "2026-12-23T16:59:10.397000+00:00",
+  "comp": "$80,000 – $100,000 • $34,290 – $42,870 Commission",
+  "location_tag": "remote-US",
+  "company_tags": [
+   "linkedin-follow"
+  ],
+  "connections": 1,
+  "first_seen": "2026-12-23T17:55:03.593142+00:00",
+  "years": 2,
+  "excerpt": "About Us:\nGrow was born to tackle a critical challenge: making mental health care more effective and accessible for everyone. Since launching in 2020, 15 million sessions have started on Grow, and we've barely scratched the surface. We do it through a three-sided marketplace that empowers providers, augments insurance payors, and serves patients. Every solution we build reveals ten more waiting to\n...\nWhat You’ll Bring:\n - You have 2+ years of sales, partnerships, business development, or account management experience in healthcare, digital health, pharma, medical device, provider services, o"
+ },
+ {
+  "id": "ashby:grow-therapy:a0072340-8181-455d-9ebe-0b3fa0d1afae",
+  "company": "Grow Therapy",
+  "title": "Physician Partnerships Manager, NYC",
+  "location": "Remote | United States",
+  "url": "https://jobs.ashbyhq.com/grow-therapy/a0072340-8181-455d-9ebe-0b3fa0d1afae",
+  "posted": "2026-12-23T16:53:14.153000+00:00",
+  "comp": "$87,400 – $109,300 • $37,470 – $46,830 Commission",
+  "location_tag": "remote-US",
+  "company_tags": [
+   "linkedin-follow"
+  ],
+  "connections": 1,
+  "first_seen": "2026-12-23T17:55:03.593142+00:00",
+  "years": 2,
+  "excerpt": "About Us:\nGrow was born to tackle a critical challenge: making mental health care more effective and accessible for everyone. Since launching in 2020, 15 million sessions have started on Grow, and we've barely scratched the surface. We do it through a three-sided marketplace that empowers providers, augments insurance payors, and serves patients. Every solution we build reveals ten more waiting to\n...\nWhat You’ll Bring:\n - You have 2+ years of sales, partnerships, business development, or account management experience in healthcare, digital health, pharma, medical device, provider services, o"
+ },
+ {
+  "id": "greenhouse:assetwatch:4749966005",
+  "company": "AssetWatch",
+  "title": "Business Development Representative",
+  "location": "United States",
+  "url": "https://job-boards.greenhouse.io/assetwatch/jobs/4749966005",
+  "posted": "2026-12-23T16:05:03+00:00",
+  "comp": "$100,000 - $130,000",
+  "location_tag": "US",
+  "company_tags": [
+   "connection"
+  ],
+  "connections": 1,
+  "first_seen": "2026-12-23T17:55:03.593142+00:00",
+  "years": 1,
+  "excerpt": "AssetWatch serves global manufacturers by powering manufacturing uptime through the delivery of an unparalleled condition monitoring experience, with a passion to care about the assets our customers care for every day. We are a devoted and capable team that includes world-renowned engineers and distinguished business leaders united by a common goal – To build the future of predictive maintenance. \n...\nQualifications: \n 1+ years of proven sales experience in manufacturing.\n Track record of over-achieving in deliverables.\n Strong phone presence and ability to perform high-volume outbound calls per day and account-focused. \n Experience working with Salesforce or similar CRM along with additional platforms such as: Gong, Orum, Outreach, Chili Piper, ZoomInfo, LinkedIn Sales Navigator, Outlook, Zoom, Slack and more.\n Excellent verbal and written communications skills.\n Strong listening and presentation skills.\n Ability to multi-task, prioritize, and manage time effectively.\n Team player and collaborator.\n Must bring a high level of enthusiasm, energy, and desire to be successful.\n Always represent AssetWatch in a professional and appropriate manner.\n Fluency in both French and English preferred but not required. \n AssetWatch Salary Range (US) \n$100,000 - $130,000 OTE\n #LI-REMOTE\n What We Offer: \nAssetWatch is a remote-first company that puts people at the center of everything we do. We want our team members to thrive - that’s why we offer a range of benefits and perks designed to "
+ },
+ {
+  "id": "greenhouse:okta:8511390",
+  "company": "Okta",
+  "title": "Senior Solutions Engineer, Okta",
+  "location": "San Francisco, CA, United States; US Remote West Coast | New York Remote | US Remote East Coast",
+  "url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8511390",
+  "posted": "2026-12-23T14:37:21+00:00",
+  "comp": "$204,000 — $306,000",
+  "location_tag": "remote-US",
+  "company_tags": [
+   "saas",
+   "linkedin-follow"
+  ],
+  "connections": 0,
+  "first_seen": "2026-12-23T17:55:03.593142+00:00",
+  "years": null,
+  "excerpt": "Secure Every Identity, from AI to Human\n Identity is the key to unlocking the potential of AI. Okta secures AI by building the trusted, neutral infrastructure that enables organizations to safely embrace this new era. This work requires a relentless drive to solve complex challenges with real-world stakes. We are looking for builders and owners who operate with speed and urgency and execute with excellence.\nThis is an opportunity to do career-defining work. We're all in on this mission. If you are too, let's talk.\n Pipeline / Talent Sourcing Notice: Please note that this is a proactive talent pipeline requisition for upcoming Solutions Engineering headcount opening in the new year (2027). By applying, you will be prioritized for early evaluation and interview scheduling as roles officially open. \n The Solutions Engineering Team\n At Okta, Solutions Engineers are trusted advisors involved in every stage of our enterprise customers’ digital transformation. Dedicated to the core Okta platform, we are looking for strategic, consultative teammates who can build and deliver high-impact architectural presentations and customized product demonstrations to educate Okta’s largest customers—from enterprise architects and IAM engineers to C-level executives (CIOs, CISOs, CTOs)—on best practices during their cloud identity and security journey.\n Okta’s Strategic Solutions Engineers deeply empathize with complex enterprise challenges, quickly uncovering true technical and business requireme"
+ },
+ {
+  "id": "ashby:notion:c95e9307-edfd-4c4d-8020-1b6eef7c1e26",
+  "company": "Notion",
+  "title": "GTM Engineer, Marketing Systems",
+  "location": "San Francisco, California | New York, New York | San Francisco, California, United States",
+  "url": "https://jobs.ashbyhq.com/notion/c95e9307-edfd-4c4d-8020-1b6eef7c1e26",
+  "posted": "2026-12-23T14:11:09.797000+00:00",
+  "comp": "$183,000 - $225,000",
   "location_tag": "remote-US",
   "company_tags": [
    "saas"
   ],
-  "connections": 2,
-  "first_seen": "2026-12-22T17:59:11.785132+00:00",
-  "years": 7,
-  "excerpt": "As a Senior Enterprise Sales Engineer, you’ll serve as a trusted technical advisor and strategic partner to both customers and Sales. You’ll lead complex technical evaluations, align solutions to business outcomes, and help shape deal strategy in high-impact opportunities.\n This role goes beyond delivering demos - you’ll own the evaluation experience end-to-end, influence key stakeholders, and hel\n...\nWho You Are: \n 7+ years of experience in Sales Engineering, Solutions Engineering, or a technical customer-facing role within an enterprise environment\n Skilled at influencing and adapting communication across technical, business, and executive audiences \n Advanced background in public cloud (AWS, Azure, GCP), Kubernetes, APM/tracing, security, developer experience, observability\n Strong communication skills, with the ability to explain technical concepts to a range of audiences\n Resilient in the face of sustained non-response. Early in a Key Account, calls go unanswered and emails go nowhere for a long time. You need to be someone who finds the grind interesting rather than demoralising, and who can keep the quality of the twentieth attempt as high as the first.\n Actively coachable. The strongest people we hire ask for a dry run, take the feedback, and change what they do - visibly, in the next attempt.\n A consultative, outcome - oriented approach to problem-solving and customer engagement\n Comfortable operating where attempts are scarce. You will work a small portfolio of very"
+  "connections": 1,
+  "first_seen": "2026-12-23T17:55:03.593142+00:00",
+  "years": null,
+  "excerpt": "WHO WE ARE\nNotion is the collaborative AI workspace where teams and agents think together https://www.youtube.com/watch?v=vkpYpWfEK5s. We're building one place where your knowledge, projects, meetings, and AI tools live side by side, so work is faster, clearer, and less fragmented. Millions of individuals, small teams, and large companies run their work on Notion.\nNotinos (our employees) are customer zero in bringing this future of work to life. We care about craft, building things that last, and the belief that great work is still fundamentally human. Our goal isn’t to ship the next feature. Each and every team of Notinos is working to set the standard for how humans work together in the AI era. From building a business’s system of record to making and managing AI agents to automating away the busy work, we care deeply about giving our customers more time for their life’s work.\nABOUT THE ROLE:\nA GTM Engineer, Marketing Systems will own the technical architecture of our marketing systems and build innovative capabilities that help our marketing teams work more effectively and drive growth. Working closely with Marketing, Marketing Operations, Business Technology, Data Science, and Automations Engineering, you'll connect the systems, data, and workflows that power our marketing motion.\nYou'll partner with marketing leadership to identify opportunities where better systems, automation, and AI can improve how we reach, engage, and convert customers. Your role will span foundatio"
  },
  {
-  "id": "ashby:amplitude:07945e8c-e957-43d0-a563-b5912be838ae",
-  "company": "Amplitude",
-  "title": "Solutions Consultant, Emerging Enterprise - West",
-  "location": "San Francisco  | Seattle | Remote - Colorado | Remote - Missouri | Remote - Minnesota | Remote-California | Remote - Illinois | Remote - Arizona | Salt Lake City | Las Vegas | Remote - Nevada | Remote",
-  "url": "https://jobs.ashbyhq.com/amplitude/07945e8c-e957-43d0-a563-b5912be838ae",
-  "posted": "2026-12-22T15:46:38.640000+00:00",
-  "comp": "$151K – $252K • Offers Equity • Offers Commission • Multiple Ranges",
-  "location_tag": "CO",
+  "id": "ashby:serval:cdb273c1-5e82-483b-ad4e-625796fc8c0a",
+  "company": "Serval",
+  "title": "Solutions Engineering Leader, Enterprise",
+  "location": "San Francisco | New York | Austin | San Francisco, California, United States",
+  "url": "https://jobs.ashbyhq.com/Serval/cdb273c1-5e82-483b-ad4e-625796fc8c0a",
+  "posted": "2026-12-23T01:47:19.766000+00:00",
+  "comp": "",
+  "location_tag": "relocation-NYC/SF",
   "company_tags": [
-   "saas",
-   "linkedin-follow"
+   "saas"
   ],
   "connections": 0,
-  "first_seen": "2026-12-22T17:59:11.785132+00:00",
-  "years": 2,
-  "excerpt": "Amplitude is the leading AI analytics platform, helping over 5,200 customers—including Atlassian, Burger King, NBCUniversal, and Square—build better products and digital experiences. With powerful AI Agents embedded across our platform, teams can analyze, test, and optimize user experiences faster than ever. Ranked #1 across multiple categories in G2’s Winter 2026 Report, Amplitude is the best-in-\n...\nexperience\n - You have a deep understanding of the software development lifecycle, modern product and engineering org structures, and the challenges of measuring and improving digital products\n - You have hands-on technical ability—you don’t need to be a full-time engineer, but you should be fluent in SDKs, APIs, data workflows, and debugging complex environments\n - You have experience with product analytics, A/B testing, feature flags, or the data infrastructure that supports them\n - You are cust"
+  "first_seen": "2026-12-23T17:55:03.593142+00:00",
+  "years": null,
+  "excerpt": "WHO WE ARE\nServal http://serval.com/ is the AI-native enterprise service management platform that automates the work legacy IT service management tools only track. Our AI agents build the automations that power employee support, then resolve requests against them instantly—helping teams across IT, HR, finance, legal, and beyond automate work within one governed platform.\nCompanies including Fox, L\n...\nWHO YOU ARE\n - A builder and a leader: you can scope a deal, stand up a demo, and win the technical decision yourself, and you're energized by turning that instinct into a team that does it at scale.\n - Deeply technical and credible, the kind of person who earns the respect of CIOs, Heads of IT, and security leaders in the first meeting, and who can coach others to do the same.\n - A talent magnet who has hired, developed, and retained strong technical sellers, with a clear point of view on what great looks like and a high bar for it.\n - Living on the AI frontier, fluent in how agents and LLM-powered systems get deployed and governed inside the enterprise.\n - A systems thinker who builds repeatable processes: demo standards, evaluation frameworks, enablement, and metrics that make the function predictable.\n - Comfortable in ambiguity, owning outcomes end-to-end, and moving without waiting to be told what to build next.\nWHAT YOU'LL DO\n - Hire, manage, and develop the SE team, and set the standard for technical selling that the next generation of SEs will inherit.\n - Operate as a p"
  },
  {
-  "id": "ashby:amplitude:9a1c7a02-43ec-4c50-b769-861e36333d80",
-  "company": "Amplitude",
-  "title": "Senior Solutions Consultant, Emerging Enterprise - West",
-  "location": "San Francisco  | Seattle | Remote - Colorado | Remote - Missouri | Remote-California | Remote - Illinois | Remote - Arizona | Salt Lake City | Remote - Nevada | Remote - Texas | Minneapolis | Remote -",
-  "url": "https://jobs.ashbyhq.com/amplitude/9a1c7a02-43ec-4c50-b769-861e36333d80",
-  "posted": "2026-12-22T14:48:17.946000+00:00",
-  "comp": "$174K – $291K • Offers Equity • Offers Commission • Multiple Ranges",
-  "location_tag": "CO",
+  "id": "ashby:serval:4009a80d-9b5b-4a54-98f4-388f73e4f215",
+  "company": "Serval",
+  "title": "Solutions Engineering Leader, Mid-Market",
+  "location": "San Francisco | New York | Austin | San Francisco, California, United States",
+  "url": "https://jobs.ashbyhq.com/Serval/4009a80d-9b5b-4a54-98f4-388f73e4f215",
+  "posted": "2026-12-23T01:45:36.685000+00:00",
+  "comp": "",
+  "location_tag": "relocation-NYC/SF",
   "company_tags": [
-   "saas",
-   "linkedin-follow"
+   "saas"
   ],
   "connections": 0,
-  "first_seen": "2026-12-22T17:59:11.785132+00:00",
-  "years": 4,
-  "excerpt": "Amplitude is the leading AI analytics platform, helping over 5,200 customers—including Atlassian, Burger King, NBCUniversal, and Square—build better products and digital experiences. With powerful AI Agents embedded across our platform, teams can analyze, test, and optimize user experiences faster than ever. Ranked #1 across multiple categories in G2’s Winter 2026 Report, Amplitude is the best-in-\n...\nexperience\n - You have a deep understanding of the software development lifecycle, modern product and engineering org structures, and the challenges of measuring and improving digital products\n - You have hands-on technical ability—you don’t need to be a full-time engineer, but you should be fluent in SDKs, APIs, data workflows, and debugging complex environments\n - You have experience with product analytics, A/B testing, feature flags, or the data infrastructure that supports them\n - You are "
+  "first_seen": "2026-12-23T17:55:03.593142+00:00",
+  "years": null,
+  "excerpt": "WHO WE ARE\nServal http://serval.com/ is the AI-native enterprise service management platform that automates the work legacy IT service management tools only track. Our AI agents build the automations that power employee support, then resolve requests against them instantly—helping teams across IT, HR, finance, legal, and beyond automate work within one governed platform.\nCompanies including Fox, L\n...\nWHO YOU ARE\n - A builder and a leader: you can scope a deal, stand up a demo, and win the technical decision yourself, and you're energized by turning that instinct into a team that does it at scale.\n - Deeply technical and credible, the kind of person who earns the respect of CIOs, Heads of IT, and security leaders in the first meeting, and who can coach others to do the same.\n - A talent magnet who has hired, developed, and retained strong technical sellers, with a clear point of view on what great looks like and a high bar for it.\n - Living on the AI frontier, fluent in how agents and LLM-powered systems get deployed and governed inside the enterprise.\n - A systems thinker who builds repeatable processes: demo standards, evaluation frameworks, enablement, and metrics that make the function predictable.\n - Comfortable in ambiguity, owning outcomes end-to-end, and moving without waiting to be told what to build next.\nWHAT YOU'LL DO\n - Hire, manage, and develop the SE team, and set the standard for technical selling that the next generation of SEs will inherit.\n - Operate as a p"
  },
  {
-  "id": "ashby:cognition:1c199b6b-0d6a-4dac-b1cc-f8d9894fe24b",
+  "id": "ashby:cognition:31d6fdfd-4395-40a2-8ead-33c7ceb6d06b",
   "company": "Cognition",
-  "title": "GTM Engineer",
-  "location": "San Francisco | United States",
-  "url": "https://jobs.ashbyhq.com/cognition/1c199b6b-0d6a-4dac-b1cc-f8d9894fe24b",
-  "posted": "2026-12-22T02:04:48.227000+00:00",
+  "title": "Onboarding Coordinator",
+  "location": "San Francisco | San Francisco, California, United States",
+  "url": "https://jobs.ashbyhq.com/cognition/31d6fdfd-4395-40a2-8ead-33c7ceb6d06b",
+  "posted": "2026-12-23T00:20:19.736000+00:00",
   "comp": "",
   "location_tag": "relocation-NYC/SF",
   "company_tags": [
    "linkedin-follow"
   ],
   "connections": 0,
-  "first_seen": "2026-12-22T17:59:11.785132+00:00",
+  "first_seen": "2026-12-23T17:55:03.593142+00:00",
   "years": null,
-  "excerpt": "WE ARE AN APPLIED AI LAB BUILDING END-TO-END SOFTWARE AGENTS.\nWe're the makers of Devin, the first AI software engineer. \nOur team is extremely talent-dense. Among our founding team, we have world-class competitive programmers, former founders, and leaders from companies at the cutting edge of AI including Scale AI, Palantir, Cursor, Waymo, Tesla, Lunchclub, Modal, Google DeepMind, and Nuro.\nBuilding Devin is just the first step—our hardest challenges still lie ahead. If you’re excited to solve some of the world’s biggest problems and build AI that can reason on real-world tasks, apply to join us.\nABOUT THE ROLE\nWe're hiring a GTM Engineer to build the agents, data pipelines, and internal products that generate revenue and make our Sales and Marketing teams faster. This is a generalist builder role at the edge of go-to-market: you sit with marketers, sellers, and operators, find the highest-leverage problem, and ship the thing that solves it.\nYou'll act as both product manager and engineer. You gather requirements from the people who will use what you build, ship a first version quickly, measure whether it moved a number, and then scale it or kill it. The work spans the whole funnel: account and contact data, intent signals, inbound and outbound, paid and lifecycle marketing, and the tools reps use every day.\nYou don't necessarily need a background in sales or marketing. You do need to be technical enough to build agents and data pipelines from scratch, and business-minded en"
+  "excerpt": "WE ARE AN APPLIED AI LAB BUILDING END-TO-END SOFTWARE AGENTS.\nWe're the makers of Devin, the first AI software engineer. \nOur team is extremely talent-dense. Among our founding team, we have world-class competitive programmers, former founders, and leaders from companies at the cutting edge of AI including Scale AI, Palantir, Cursor, Waymo, Tesla, Lunchclub, Modal, Google DeepMind, and Nuro.\nBuild\n...\nexperience\n - Immigration and visa needs are identified early, routed to the right people, and tracked through the next step.\n - Recruiting, IT, managers, and office teams know what they own. You spot delays, follow up proactively, and resolve issues before they affect a new hire’s start.\n - Trackers, checklists, and communications stay current as hiring grows.\nWHAT ARE THE CRITICAL COMPETENCIES?\n - Proactive coordination. You can juggle many starts, owners, and deadlines without losing track of the details. You anticipate what could go wrong, follow up before someone has to ask, and keep each start moving.\n - Care for the employee experience. You know a warm welcome is built through both thoughtful communication and reliable execution. You make new hires feel expected, check that they have what they need, and respond quickly when something isn’t working.\n - HR onboarding operations. You can manage background checks, I-9 verification, employee records, and HR system setup accurately and on time. You handle sensitive information with care.\n - Cross-functional follow-through. You "
  },
  {
-  "id": "greenhouse:newrelic:5517239008",
-  "company": "New Relic",
-  "title": "Technical Success Manager I - Onboarding & Value Realization (West)",
-  "location": "Las Vegas, Nevada, USA; Los Angeles, California, USA; Phoenix, Arizona, USA; Portland, Oregon, USA; San Diego, California, USA; San Francisco, California, USA; Seattle, Washington, USA | Pennsylvania",
-  "url": "https://job-boards.greenhouse.io/newrelic/jobs/5517239008",
-  "posted": "2026-12-21T20:45:43+00:00",
-  "comp": "$149,000 — $186,000",
+  "id": "greenhouse:zocdoc:8503389",
+  "company": "Zocdoc",
+  "title": "Technical Implementation Specialist II",
+  "location": "New York, NY | New York",
+  "url": "https://job-boards.greenhouse.io/zocdoc/jobs/8503389",
+  "posted": "2026-12-22T22:28:34+00:00",
+  "comp": "$86,300 - $104,500",
   "location_tag": "relocation-NYC/SF",
   "company_tags": [
-   "connection"
+   "healthtech"
   ],
-  "connections": 2,
-  "first_seen": "2026-12-22T17:59:11.785132+00:00",
-  "years": 2,
-  "excerpt": "At New Relic, we shape the future of intelligent observability, building technology that helps companies understand and optimize their complex systems. We are a collaborative, global team that values curiosity, mutual support, and solving hard technical challenges together. As we grow, we are looking for thoughtful problem-solvers ready to make a real impact.\n That open, forward-thinking approach extends to how we hire. We actively work with modern AI tools every day and support candidates using them to prepare for interviews. To keep our process authentic and fair, please review our Candidate AI Interview Guide to see our general guidelines, including where AI is encouraged and what practices are prohibited before you apply.\n Your opportunity\n The Technical Success Manager I (TSM I), Onboarding & Value Realization on the Solutions Consulting team is the critical bridge between the pre-sales technical win and realized customer value. Sitting directly within Technical Solution Sales, you will pick up newly acquired enterprise accounts at closed-won and lead their technical onboarding journey so that they experience demonstrable, production-level value within their first 90 days.\n You will be customer-obsessed to ensure our customers become lifelong proponents of the New Relic platform and will help achieve this by owning technical relationships, solving technical problems in real-time, and owning own your account base from a technical perspective.\n What you'll do\n Accelerate T"
+  "connections": 0,
+  "first_seen": "2026-12-23T17:55:03.593142+00:00",
+  "years": 20,
+  "excerpt": "Our Mission\n You call. You wait. You call again. In every other part of your life, you book in seconds. In healthcare, you’re blocked. \n We’re here to give power to the patient. \n For nearly 20 years, we’ve built the leading healthcare marketplace - helping tens of millions of people find and book the care they need. Now, we’re going further: building our infrastructure beyond Zocdoc’s marketplace to power access to care wherever patients search, from provider websites and insurance directories to search engines, AI platforms, and more.\n Healthcare still lacks something every other major consumer industry takes for granted: a seamless way to go from seeking to getting . We don’t want to own the front door to care; there isn't one. We want to make sure all of those doors open when patients are knocking.\n Fixing healthcare starts with fixing access to it. And we're still just getting started.\n Your impact on our mission \n Zocdoc helps patients find and book the care they need. As a Senior Technical Implementation Specialist, you will lead Zocdoc’s most complex technical implementations for enterprise health systems and large provider groups. Once a contract is signed, you will own the technical experience end to end, from initial discovery and technical validation through launch and the first 90 days post-launch.\n You’ll personally execute the technical work required to launch successfully, including configuring and validating integrations, supporting data and workflow testing,"
+ },
+ {
+  "id": "ashby:socure:0dbf0789-e0fd-4e73-a897-cd2285e3af2a",
+  "company": "Socure",
+  "title": "Senior Strategic Customer Success Manager",
+  "location": "Remote - USA | Incline Village, Nevada, United States",
+  "url": "https://jobs.ashbyhq.com/socure/0dbf0789-e0fd-4e73-a897-cd2285e3af2a",
+  "posted": "2026-12-22T21:37:44.271000+00:00",
+  "comp": "$145K – $165K • $75K Commission",
+  "location_tag": "remote-US",
+  "company_tags": [
+   "fintech"
+  ],
+  "connections": 0,
+  "first_seen": "2026-12-23T17:55:03.593142+00:00",
+  "years": 8,
+  "excerpt": "WHY SOCURE?\nTrust isn’t a feature—it’s infrastructure. Socure is building the trust infrastructure for the agentic economy, helping businesses, public sector teams, and AI agents transact safely in real time. Our work shapes how the digital economy verifies identities, stops AI-driven fraud, and approves more good users.\nWe hire people who want high ownership and real impact. You’ll move fast, thi\n...\nWHAT YOU’LL BRING\n - Bachelor’s degree in Business, Marketing, Communications, or a related field.\n - 8+ years of experience in customer success, account management, or a related field—preferably in B2B technology, fintech, or SaaS.\n - Proven ability to build and manage relationships with customers and act as a trusted advisor.\n - Strong written and verbal communication skills.\n - Analytical skills to interpret customer data, identify trends or risks, and drive action.\n - Project management and organizational abilities; able to manage multiple projects and adapt to shifting priorities.\n - Technical aptitude to understand and explain Socure’s solutions.\n - Collaboration and relationship-building skills across cross-functional teams.\n - Adaptability, creativity, and a proactive approach to challenges.\nSocure is an equal opportunity employer that values diversity in all its forms within our company. We do not discriminate based on race, religion, color, national origin, gender, sexual orientation, age, marital status, veteran status, or disability status.\nIf you need an accommodati"
+ },
+ {
+  "id": "ashby:socure:b48276fa-198f-4928-bdba-04ea3a8b1537",
+  "company": "Socure",
+  "title": "Senior Solution Consultant – Post-Sales, Platform",
+  "location": "Hybrid - San Francisco, CA | Hybrid - Seattle, WA | San Francisco, United States",
+  "url": "https://jobs.ashbyhq.com/socure/b48276fa-198f-4928-bdba-04ea3a8b1537",
+  "posted": "2026-12-22T21:36:48.814000+00:00",
+  "comp": "$155K – $180K • Offers Equity • $75K – $85K Commission",
+  "location_tag": "remote-US",
+  "company_tags": [
+   "fintech"
+  ],
+  "connections": 0,
+  "first_seen": "2026-12-23T17:55:03.593142+00:00",
+  "years": null,
+  "excerpt": "WHY SOCURE?\nTrust isn’t a feature—it’s infrastructure. Socure is building the trust infrastructure for the agentic economy, helping businesses, public sector teams, and AI agents transact safely in real time. Our work shapes how the digital economy verifies identities, stops AI-driven fraud, and approves more good users.\nWe hire people who want high ownership and real impact. You’ll move fast, think critically, and solve complex problems with precision alongside a collaborative team that holds a high bar for itself. If you want predictability or narrow scope, this won’t be your place. If you want to help build the trust layer for humans and AI agents alike—keep reading.\nAbout the Role\nWe're looking for a Senior Solution Consultant, Post-Sales to drive the successful onboarding and measurable outcomes for clients leveraging Socure's AI-powered identity verification and fraud prevention platform RiskOS. In this role, you'll sit at the intersection of cutting-edge product, machine learning and AI tools and real-world client implementation — helping organizations unlock the full potential of Socure's predictive models, automated decisioning workflows, and data-driven intelligence.\nThis role is ideal for someone who is self motivated, energized by AI and automation, comfortable working with data-driven decisionmaking, and eager to translate technical sophistication into tangible client value in a fast-paced, high-growth environment.\nWhat You'll Do\nImplementation & Solution Deliver"
+ },
+ {
+  "id": "greenhouse:anthropic:5517985008",
+  "company": "Anthropic",
+  "title": "Commercial Counsel, Forward Deployed Engineering (FDE)",
+  "location": "New York City, NY; San Francisco, CA; Seattle, WA | New York City, NY | San Francisco, CA | Seattle, WA",
+  "url": "https://job-boards.greenhouse.io/anthropic/jobs/5517985008",
+  "posted": "2026-12-22T21:29:53+00:00",
+  "comp": "$335,000 — $400,000",
+  "location_tag": "relocation-NYC/SF",
+  "company_tags": [
+   "saas"
+  ],
+  "connections": 0,
+  "first_seen": "2026-12-23T17:55:03.593142+00:00",
+  "years": 8,
+  "excerpt": "About Anthropic \n Anthropic’s mission is to create reliable, interpretable, and steerable AI systems. We want AI to be safe and beneficial for our users and for society as a whole. Our team is a quickly growing group of committed researchers, engineers, policy experts, and business leaders working together to build beneficial AI systems.\n About the role\n As Commercial Counsel, Forward Deployed Eng\n...\nqualifications \n Hold a law degree (JD, LLB, or equivalent) and meet the local licensing requirements to work as in-house counsel where you'll be based\n A track record of closing high-value technology transaction deals with bespoke commercial terms\n Superior judgment in balancing urgency with thoroughness, spotting legal issues, and crisply briefing and escalating matters to executives\n The ability to explain complex technical and legal concepts simply\n Comfort with ambiguity – you like inventing new approaches more than applying templates\n A low-ego, hands-on approach\n Curiosity about AI and commitment to responsible AI deployment\n Preferred qualifications \n 8+ years of relevant legal experience, with substantial focus on complex enterprise technology or professional services transactions\n Experience supporting a professional services, consulting, systems integration, managed services or forward deployed engineering business, such as at a cloud provider, consulting firm or enterprise software company\n Experience building a legal function or contracting model from scratch\n Manag"
+ },
+ {
+  "id": "ashby:harvey:2aaa1dab-b27a-4f4d-b4ac-ca8886d37411",
+  "company": "Harvey",
+  "title": "Enterprise Customer Success Manager",
+  "location": "Dallas | Dallas, Texas, United States",
+  "url": "https://jobs.ashbyhq.com/harvey/2aaa1dab-b27a-4f4d-b4ac-ca8886d37411",
+  "posted": "2026-12-22T18:09:22.597000+00:00",
+  "comp": "$160K – $185K • Offers Equity • OTE 80/20",
+  "location_tag": "remote-US",
+  "company_tags": [
+   "saas"
+  ],
+  "connections": 0,
+  "first_seen": "2026-12-23T17:55:03.593142+00:00",
+  "years": null,
+  "excerpt": "WHY HARVEY\nAt Harvey, we’re transforming how legal and professional services operate. By combining frontier agentic AI, an enterprise-grade platform, and deep domain expertise, we’re reshaping how critical knowledge work gets done for decades to come.\nThis is a rare chance to help build a generational company at a true inflection point. We have strong product-market fit and world-class investor su\n...\nYOU HAVE\n - Experienced professionals with a background in Enterprise SaaS, legal (big law) or top tier management consulting firms and direct experience managing large-scale technology projects.\n - Individuals with excellent communication and strategic planning skills, capable of influencing stakeholders at various levels.\n - Results driven candidates who are able to ruthlessly prioritize competing tasks and demanding customers seamlessly\n - Team players described as committed, collaborative and proactive with a team-first mentality.\nWHAT WE OFFER\n - A chance to be at the forefront of AI technology and innovation, directly impacting how our clients' businesses operate and thrive.\n - An opportunity to contribute to the growth and direction of our rapidly-evolving Customer Success program, building out best-in-class playbooks and processes.\n - A collaborative work environment that promotes growth, learning, and development.\nCOMPENSATION\n$165,000-185,000 USD OTE 80/20\nDEPENDING ON YOUR LOCATION, AN APPLICANT PRIVACY NOTICE MAY APPLY TO YOU. YOU CAN FIND ALL OF OUR APPLICANT PRIVAC"
+ },
+ {
+  "id": "ashby:serval:89674c69-da44-4847-8f9a-b43bad312fee",
+  "company": "Serval",
+  "title": "Solutions Engineer, SLED",
+  "location": "Remote | United States",
+  "url": "https://jobs.ashbyhq.com/Serval/89674c69-da44-4847-8f9a-b43bad312fee",
+  "posted": "2026-12-22T17:59:26.017000+00:00",
+  "comp": "",
+  "location_tag": "remote-US",
+  "company_tags": [
+   "saas"
+  ],
+  "connections": 0,
+  "first_seen": "2026-12-23T17:55:03.593142+00:00",
+  "years": 5,
+  "excerpt": "WHO WE ARE\nServal http://serval.com/ is the AI-native enterprise service management platform that automates the work legacy IT service management tools only track. Our AI agents build the automations that power employee support, then resolve requests against them instantly—helping teams across IT, HR, finance, legal, and beyond automate work within one governed platform.\nCompanies including Fox, L\n...\nWHO YOU ARE\n - A builder at heart, able to scope what matters, stand up a tailored demo or proof of value yourself, and ship it.\n - Credible with public sector IT and security leaders from the first meeting, and patient with the pace and process of government buying.\n - A trusted advisor by instinct, who listens for the real problem and proves value in the sales cycle rather than pitching features.\n - Living on the AI frontier, fluent in how agents and LLM-powered systems get deployed and governed inside regulated environments.\n - Comfortable in ambiguity, owning your work end to end, and moving without waiting to be told what to build next.\nWHAT YOU'LL DO\n - Run the technical sales motion with AEs: Lead discovery, architecture sessions, demos, executive briefings, and the security review that wins technical buy-in across agencies and districts.\n - Tailor demos to the mission: Build custom environments for each customer's line of business, such as city and county services, K-12 and higher-ed IT, courts, and public safety back offices.\n - Run technical proofs of concept: Scope pi"
+ },
+ {
+  "id": "ashby:serval:e023c4b2-2c19-4f53-a93f-b6d944723d66",
+  "company": "Serval",
+  "title": "Solutions Engineer, Federal",
+  "location": "Remote | Washington DC | United States",
+  "url": "https://jobs.ashbyhq.com/Serval/e023c4b2-2c19-4f53-a93f-b6d944723d66",
+  "posted": "2026-12-22T17:46:21.130000+00:00",
+  "comp": "$300K • Offers Equity",
+  "location_tag": "remote-US",
+  "company_tags": [
+   "saas"
+  ],
+  "connections": 0,
+  "first_seen": "2026-12-23T17:55:03.593142+00:00",
+  "years": 5,
+  "excerpt": "WHO WE ARE\nServal http://serval.com/ is the AI-native enterprise service management platform that automates the work legacy IT service management tools only track. Our AI agents build the automations that power employee support, then resolve requests against them instantly—helping teams across IT, HR, finance, legal, and beyond automate work within one governed platform.\nCompanies including Fox, L\n...\nWHO YOU ARE\n - A builder at heart, able to scope what matters, stand up a tailored demo or proof of value yourself, and ship it.\n - Credible with federal IT and security leaders from the first meeting, and at ease with the pace, process, and vocabulary of government buying.\n - A trusted advisor by instinct, who ties technology to mission outcomes rather than pitching features.\n - Living on the AI frontier, fluent in how agents and LLM-powered systems get deployed and governed in high-assurance environments.\n - Comfortable in ambiguity, owning your work end to end, and moving without waiting to be told what to build next.\nWHAT YOU'LL DO\n - Run the technical sales motion with AEs: Lead discovery, architecture sessions, demos, and executive briefings with agency CIOs, CISOs, and program offices, and the security review that wins technical buy-in.\n - Tailor demos to the mission: Build custom environments for civilian, defense, and intelligence community workflows such as service desk, access management, and onboarding.\n - Run technical proofs of concept: Scope pilots with clear succ"
+ },
+ {
+  "id": "greenhouse:imanage:4564988009",
+  "company": "iManage",
+  "title": "Customer Success Manager, Closing Folders",
+  "location": "Remote, Canada | Remote - United States",
+  "url": "https://job-boards.greenhouse.io/imanage/jobs/4564988009",
+  "posted": "2026-12-22T15:22:37+00:00",
+  "comp": "",
+  "location_tag": "remote-US",
+  "company_tags": [
+   "saas"
+  ],
+  "connections": 0,
+  "first_seen": "2026-12-23T17:55:03.593142+00:00",
+  "years": null,
+  "excerpt": "About iManage \n iManage is a technology platform that helps organizations securely manage, protect, and get more value out of their most important information. We’re talking documents, emails, and the institutional knowledge that businesses rely on every day. \n With over 30 years of industry experience, 4,000+ customers and more than one million users across 70+ countries, iManage is a recognized leader in knowledge work technology. Our customers include some of the world’s largest law firms, financial institutions, and global corporations. \n Headquartered in Chicago, with teams across the UK, US, Canada, India and Australia, we’re a growing global business with an ambitious vision for the future of AI and knowledge work. \n Our culture is built around ownership, continuous learning, collaboration, respect, and putting customers first. We’re passionate about creating an environment where talented people can make an impact, develop their careers, and help shape what’s next. \n Whoever you are, whatever you do, however you work, make it mean something at iManage. \n *This is a remote role within a global team. We are flexible to location, but are looking for an individual that located within the pacific standard time zone, or is to cover some of the pacific standard time (PST) hours*\n Being a Customer Success Manager (Closing Folders) at iManage Means… \n You are passionate about building meaningful relationships and helping people work smarter, and you are ready to bring that ener"
+ },
+ {
+  "id": "greenhouse:brex:8993783002",
+  "company": "Brex",
+  "title": "Enterprise Customer Success Manager",
+  "location": "Seattle, Washington, United States | New York, NY | San Francisco, CA | Seattle, WA | Vancouver | San Francisco, California, United States | New York, NY | San Francisco, CA | Seattle, WA | Vancouver ",
+  "url": "https://www.brex.com/careers/8993783002?gh_jid=8993783002",
+  "posted": "2026-12-18T21:37:34+00:00",
+  "comp": "$130,000 - $165,000",
+  "location_tag": "relocation-NYC/SF",
+  "company_tags": [
+   "fintech",
+   "linkedin-follow"
+  ],
+  "connections": 0,
+  "first_seen": "2026-12-23T17:55:03.593142+00:00",
+  "years": 4,
+  "excerpt": "Why join us \n Brex is the intelligent finance platform that enables companies to spend smarter and move faster in more than 200 markets. By combining global corporate cards and banking with intuitive spend management, bill pay, and travel software, Brex enables founders and finance teams to accelerate operations, gain real-time visibility, and control spend effortlessly. Brex’s AI-native automatio\n...\nRequirements \n 4+ years in a customer-facing role owning account health, executive relationships, or expansion strategy.\n Direct experience with core accounting workflows, such as invoice processing, T&E tracking, budgeting, accounts payable, ERP systems (e.g., NetSuite, QuickBooks), or spend management tools.\n Experience managing complex, global enterprise accounts (10,000+ employees), with the ability to navigate nuanced org structures and build durable partnerships.\n Strong business acumen with a finance-first mindset"
  }
 ]
