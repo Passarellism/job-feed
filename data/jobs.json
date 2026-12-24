@@ -35,13 +35,13 @@
   "first_seen": "2026-12-16T20:18:53.859408+00:00"
  },
  {
-  "id": "greenhouse:brex:8993783002",
+  "id": "greenhouse:brex:8993763002",
   "company": "Brex",
   "title": "Enterprise Customer Success Manager",
-  "location": "Seattle, Washington, United States | New York, NY | San Francisco, CA | Seattle, WA | Vancouver | San Francisco, California, United States | New York, NY | San Francisco, CA | Seattle, WA | Vancouver | New York, New York, United States | New York, NY | San Francisco, CA | Seattle, WA | Vancouver | Vancouver, British Columbia, Canada | New York, NY | San Francisco, CA | Seattle, WA | Vancouver",
+  "location": "New York, New York, United States | New York, NY | San Francisco, CA | Seattle, WA | Vancouver | Seattle, Washington, United States | New York, NY | San Francisco, CA | Seattle, WA | Vancouver | Vancouver, British Columbia, Canada | New York, NY | San Francisco, CA | Seattle, WA | Vancouver | San Francisco, California, United States | New York, NY | San Francisco, CA | Seattle, WA | Vancouver",
   "remote": null,
-  "url": "https://www.brex.com/careers/8993783002?gh_jid=8993783002",
-  "posted": "2026-12-18T21:37:34+00:00",
+  "url": "https://www.brex.com/careers/8993763002?gh_jid=8993763002",
+  "posted": "2026-12-18T21:37:33+00:00",
   "comp": "$130,000 - $165,000",
   "ats": "greenhouse",
   "location_tag": "relocation-NYC/SF",
@@ -50,7 +50,24 @@
    "linkedin-follow"
   ],
   "connections": 0,
-  "first_seen": "2026-12-23T17:55:03.593142+00:00"
+  "first_seen": "2026-12-21T20:16:43.015499+00:00"
+ },
+ {
+  "id": "ashby:airwallex:ded2dd49-2b6c-4a1e-af73-9fc4003b9310",
+  "company": "Airwallex",
+  "title": "Customer Success Manager",
+  "location": "US - San Francisco | San Francisco, California, United States",
+  "remote": true,
+  "url": "https://jobs.ashbyhq.com/airwallex/ded2dd49-2b6c-4a1e-af73-9fc4003b9310",
+  "posted": "2026-12-23T21:33:04.007000+00:00",
+  "comp": "$100K – $140K • Offers Equity • Offers Bonus",
+  "ats": "ashby",
+  "location_tag": "remote-US",
+  "company_tags": [
+   "fintech"
+  ],
+  "connections": 0,
+  "first_seen": "2026-12-24T17:47:16.835555+00:00"
  },
  {
   "id": "ashby:socure:b48276fa-198f-4928-bdba-04ea3a8b1537",
@@ -188,6 +205,23 @@
   ],
   "connections": 0,
   "first_seen": "2026-12-21T20:16:43.015499+00:00"
+ },
+ {
+  "id": "ashby:attio:ce226be1-8237-41ce-b5ca-97c18d3ca8e6",
+  "company": "Attio",
+  "title": "Solutions Engineer [Pre and Post-Sales] - SMB",
+  "location": "New York | New York, New York, US",
+  "remote": true,
+  "url": "https://jobs.ashbyhq.com/attio/ce226be1-8237-41ce-b5ca-97c18d3ca8e6",
+  "posted": "2026-12-23T19:44:01.058000+00:00",
+  "comp": "$110K – $130K • Offers Equity",
+  "ats": "ashby",
+  "location_tag": "remote-US",
+  "company_tags": [
+   "saas"
+  ],
+  "connections": 0,
+  "first_seen": "2026-12-24T17:47:16.835555+00:00"
  },
  {
   "id": "ashby:writer:2236b10d-5bd1-4968-89b9-9a1c3d17857a",
@@ -378,6 +412,23 @@
   "first_seen": "2026-12-16T05:03:11.313730+00:00"
  },
  {
+  "id": "greenhouse:asana:8304422",
+  "company": "Asana",
+  "title": "Sales Engineer, L3",
+  "location": "Chicago | US IL Chicago - Remote",
+  "remote": null,
+  "url": "https://www.asana.com/jobs/apply/8304422?gh_jid=8304422",
+  "posted": "2026-12-23T19:29:22+00:00",
+  "comp": "$114,000",
+  "ats": "greenhouse",
+  "location_tag": "remote-US",
+  "company_tags": [
+   "saas"
+  ],
+  "connections": 0,
+  "first_seen": "2026-12-24T17:47:16.835555+00:00"
+ },
+ {
   "id": "ashby:amplitude:9a1c7a02-43ec-4c50-b769-861e36333d80",
   "company": "Amplitude",
   "title": "Senior Solutions Consultant, Emerging Enterprise - West",
@@ -432,6 +483,23 @@
   "first_seen": "2026-12-21T20:16:43.015499+00:00"
  },
  {
+  "id": "greenhouse:datadog:8460526",
+  "company": "Datadog",
+  "title": "Enterprise Customer Success Manager",
+  "location": "Denver, Colorado, USA | Denver",
+  "remote": null,
+  "url": "https://careers.datadoghq.com/detail/8460526/?gh_jid=8460526",
+  "posted": "2026-12-16T14:11:11+00:00",
+  "comp": "$90,000 — $120,000",
+  "ats": "greenhouse",
+  "location_tag": "CO",
+  "company_tags": [
+   "saas"
+  ],
+  "connections": 2,
+  "first_seen": "2026-12-16T20:18:53.859408+00:00"
+ },
+ {
   "id": "greenhouse:datadog:8469588",
   "company": "Datadog",
   "title": "Enterprise Sales Engineer",
@@ -481,23 +549,6 @@
   ],
   "connections": 2,
   "first_seen": "2026-12-21T20:16:43.015499+00:00"
- },
- {
-  "id": "greenhouse:datadog:8460526",
-  "company": "Datadog",
-  "title": "Senior Enterprise Customer Success Manager",
-  "location": "Denver, Colorado, USA | Denver",
-  "remote": null,
-  "url": "https://careers.datadoghq.com/detail/8460526/?gh_jid=8460526",
-  "posted": "2026-12-16T14:11:11+00:00",
-  "comp": "$110,000 — $130,000",
-  "ats": "greenhouse",
-  "location_tag": "CO",
-  "company_tags": [
-   "saas"
-  ],
-  "connections": 2,
-  "first_seen": "2026-12-16T20:18:53.859408+00:00"
  },
  {
   "id": "greenhouse:datadog:8443104",
@@ -618,42 +669,6 @@
   ],
   "connections": 0,
   "first_seen": "2026-12-16T05:03:11.313730+00:00"
- },
- {
-  "id": "ashby:openai:d2389bb3-5c37-46cb-b171-855193b7f149",
-  "company": "OpenAI",
-  "title": "Forward Deployed Engineer (FDE), Physical Engineering - NYC",
-  "location": "New York City | San Francisco | New York, New York, United States",
-  "remote": true,
-  "url": "https://jobs.ashbyhq.com/openai/d2389bb3-5c37-46cb-b171-855193b7f149",
-  "posted": "2026-12-14T16:41:49.336000+00:00",
-  "comp": "$302K – $335K • Offers Equity",
-  "ats": "ashby",
-  "location_tag": "remote-US",
-  "company_tags": [
-   "saas",
-   "linkedin-follow"
-  ],
-  "connections": 0,
-  "first_seen": "2026-12-15T08:42:35.111965+00:00"
- },
- {
-  "id": "ashby:openai:e0064896-6918-4b6c-8e85-13f13fecbde8",
-  "company": "OpenAI",
-  "title": "Forward Deployed Engineer (FDE), Physical Engineering - SF",
-  "location": "New York City | San Francisco | New York, New York, United States",
-  "remote": true,
-  "url": "https://jobs.ashbyhq.com/openai/e0064896-6918-4b6c-8e85-13f13fecbde8",
-  "posted": "2026-12-14T16:42:04.222000+00:00",
-  "comp": "$302K – $335K • Offers Equity",
-  "ats": "ashby",
-  "location_tag": "remote-US",
-  "company_tags": [
-   "saas",
-   "linkedin-follow"
-  ],
-  "connections": 0,
-  "first_seen": "2026-12-15T08:42:35.111965+00:00"
  },
  {
   "id": "ashby:openai:1feb4383-2671-43f1-8ab6-6b06e63104ef",
@@ -780,6 +795,60 @@
   ],
   "connections": 2,
   "first_seen": "2026-12-16T05:03:11.313730+00:00"
+ },
+ {
+  "id": "greenhouse:toast:8501857",
+  "company": "Toast",
+  "title": "Senior Customer Success Manager I, Emerging Markets - Regional Mid-Market (Spanish)",
+  "location": "Remote  | Remote - USA",
+  "remote": null,
+  "url": "https://careers.toasttab.com/jobs?gh_jid=8501857",
+  "posted": "2026-12-23T21:20:37+00:00",
+  "comp": "$95,000 — $152,000",
+  "ats": "greenhouse",
+  "location_tag": "remote-US",
+  "company_tags": [
+   "saas",
+   "linkedin-follow"
+  ],
+  "connections": 2,
+  "first_seen": "2026-12-24T17:47:16.835555+00:00"
+ },
+ {
+  "id": "greenhouse:toast:8501851",
+  "company": "Toast",
+  "title": "Senior Customer Success Manager I, Mid Market",
+  "location": "Remote  | Remote - USA",
+  "remote": null,
+  "url": "https://careers.toasttab.com/jobs?gh_jid=8501851",
+  "posted": "2026-12-23T21:18:38+00:00",
+  "comp": "$95,000 — $152,000",
+  "ats": "greenhouse",
+  "location_tag": "remote-US",
+  "company_tags": [
+   "saas",
+   "linkedin-follow"
+  ],
+  "connections": 2,
+  "first_seen": "2026-12-24T17:47:16.835555+00:00"
+ },
+ {
+  "id": "greenhouse:toast:8501853",
+  "company": "Toast",
+  "title": "Senior Customer Success Manager I, Regional Mid-Market",
+  "location": "Remote  | Remote - USA",
+  "remote": null,
+  "url": "https://careers.toasttab.com/jobs?gh_jid=8501853",
+  "posted": "2026-12-21T22:57:59+00:00",
+  "comp": "$95,000 — $152,000",
+  "ats": "greenhouse",
+  "location_tag": "remote-US",
+  "company_tags": [
+   "saas",
+   "linkedin-follow"
+  ],
+  "connections": 2,
+  "first_seen": "2026-12-24T17:47:16.835555+00:00"
  },
  {
   "id": "greenhouse:okta:8499496",
@@ -1332,6 +1401,23 @@
   "first_seen": "2026-12-15T08:42:35.111965+00:00"
  },
  {
+  "id": "greenhouse:databricks:8975456002",
+  "company": "Databricks",
+  "title": "AI FDE (Forward Deployed Engineer), Master’s/PhD New Grad (2027)",
+  "location": "New York City, New York; San Francisco, California | Remote - California",
+  "remote": null,
+  "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8975456002",
+  "posted": "2026-12-23T18:42:43+00:00",
+  "comp": "",
+  "ats": "greenhouse",
+  "location_tag": "remote-unclear",
+  "company_tags": [
+   "linkedin-follow"
+  ],
+  "connections": 0,
+  "first_seen": "2026-12-24T17:47:16.835555+00:00"
+ },
+ {
   "id": "greenhouse:databricks:8984921002",
   "company": "Databricks",
   "title": "Forward Deployed Engineer",
@@ -1417,23 +1503,6 @@
   "first_seen": "2026-12-16T05:03:11.313730+00:00"
  },
  {
-  "id": "greenhouse:klaviyo:8231770003",
-  "company": "Klaviyo",
-  "title": "Sr. Customer Success Manager",
-  "location": "San Francisco, CA | Boston",
-  "remote": null,
-  "url": "https://www.klaviyo.com/careers/jobs/8231770003?gh_jid=8231770003",
-  "posted": "2026-12-14T13:54:58+00:00",
-  "comp": "$94,000 — $141,000",
-  "ats": "greenhouse",
-  "location_tag": "relocation-NYC/SF",
-  "company_tags": [
-   "connection"
-  ],
-  "connections": 3,
-  "first_seen": "2026-12-15T08:42:35.111965+00:00"
- },
- {
   "id": "greenhouse:zscaler:5324888007",
   "company": "Zscaler",
   "title": "Senior Sales Engineer, Enterprise - Chicago",
@@ -1485,13 +1554,13 @@
   "first_seen": "2026-12-22T17:59:11.785132+00:00"
  },
  {
-  "id": "greenhouse:chainguard:4728582006",
-  "company": "Chainguard",
-  "title": "Enterprise Sales Engineer - Central",
-  "location": "United States - Remote | Remote - US",
+  "id": "greenhouse:swoogo:4766969005",
+  "company": "Swoogo",
+  "title": "Sales Development Representative Manager",
+  "location": "Remote - United States  | Remote, United States",
   "remote": null,
-  "url": "https://job-boards.greenhouse.io/chainguard/jobs/4728582006",
-  "posted": "2026-12-18T01:30:38+00:00",
+  "url": "https://swoogo.events/careers/job-listing/4766969005/?gh_jid=4766969005",
+  "posted": "2026-12-23T23:48:59+00:00",
   "comp": "",
   "ats": "greenhouse",
   "location_tag": "remote-US",
@@ -1499,7 +1568,7 @@
    "connection"
   ],
   "connections": 1,
-  "first_seen": "2026-12-18T16:48:33.111592+00:00"
+  "first_seen": "2026-12-24T17:47:16.835555+00:00"
  },
  {
   "id": "greenhouse:assetwatch:4749966005",
@@ -1517,23 +1586,6 @@
   ],
   "connections": 1,
   "first_seen": "2026-12-23T17:55:03.593142+00:00"
- },
- {
-  "id": "greenhouse:assetwatch:4762904005",
-  "company": "AssetWatch",
-  "title": "Implementation Manager",
-  "location": "United States",
-  "remote": null,
-  "url": "https://job-boards.greenhouse.io/assetwatch/jobs/4762904005",
-  "posted": "2026-12-14T16:09:25+00:00",
-  "comp": "$96,000 — $110,000",
-  "ats": "greenhouse",
-  "location_tag": "US",
-  "company_tags": [
-   "connection"
-  ],
-  "connections": 1,
-  "first_seen": "2026-12-15T08:42:35.111965+00:00"
  },
  {
   "id": "greenhouse:cordance:5513675008",
@@ -1585,23 +1637,6 @@
   ],
   "connections": 0,
   "first_seen": "2026-12-22T17:59:11.785132+00:00"
- },
- {
-  "id": "greenhouse:solera:8508306",
-  "company": "Solera Health",
-  "title": "Client Success Manager",
-  "location": "Remote - United States | Solera",
-  "remote": null,
-  "url": "https://job-boards.greenhouse.io/solera/jobs/8508306",
-  "posted": "2026-12-22T23:36:32+00:00",
-  "comp": "",
-  "ats": "greenhouse",
-  "location_tag": "remote-US",
-  "company_tags": [
-   "healthtech"
-  ],
-  "connections": 0,
-  "first_seen": "2026-12-23T17:55:03.593142+00:00"
  },
  {
   "id": "greenhouse:appfire:4766281005",
