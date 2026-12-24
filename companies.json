@@ -3185,5 +3185,29 @@
    "saas",
    "fintech"
   ]
+ },
+ {
+  "name": "SpryPoint",
+  "slug": "sprypointservices",
+  "ats": "lever",
+  "tags": []
+ },
+ {
+  "name": "Agicap",
+  "slug": "agicap",
+  "ats": "lever",
+  "tags": []
+ },
+ {
+  "name": "Eltropy",
+  "slug": "eltropyinc",
+  "ats": "greenhouse",
+  "tags": []
+ },
+ {
+  "name": "Minitab",
+  "slug": "minitab",
+  "ats": "greenhouse",
+  "tags": []
  }
 ]
