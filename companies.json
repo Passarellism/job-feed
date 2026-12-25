@@ -3209,5 +3209,11 @@
   "slug": "minitab",
   "ats": "greenhouse",
   "tags": []
- }
+ },
+  {"name": "Omni", "slug": "omni", "ats": "ashby", "tags": []},
+  {"name": "Freshpaint", "slug": "freshpaint", "ats": "ashby", "tags": []},
+  {"name": "Chamelio", "slug": "chamelio", "ats": "ashby", "tags": []},
+  {"name": "Copado", "slug": "copado", "ats": "rippling", "tags": []},
+  {"name": "Roadrunner", "slug": "Roadrunner", "ats": "ashby", "tags": []},
+  {"name": "PeakMetrics", "slug": "PeakMetrics", "ats": "ashby", "tags": []}
 ]
