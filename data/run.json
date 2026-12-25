@@ -1,20 +1,16 @@
 {
- "companies": 441,
- "boards_found": 295,
- "jobs_scanned": 15098,
+ "companies": 447,
+ "boards_found": 302,
+ "jobs_scanned": 15125,
  "by_ats": {
-  "workable": 21,
+  "workable": 23,
   "greenhouse": 117,
-  "ashby": 131,
+  "ashby": 136,
   "lever": 21,
   "smartrecruiters": 4,
   "recruitee": 1
  },
  "failures": [
-  {
-   "company": "Polimorphic",
-   "error": "smartrecruiters/polimorphic: empty smartrecruiters board; rippling/polimorphic: HTTP Error 403: Forbidden"
-  },
   {
    "company": "Paytronix",
    "error": "no board found (all 404)"
@@ -42,15 +38,19 @@
   {
    "company": "Pear Suite",
    "error": "rippling/pear-suites-career-page: HTTP Error 403: Forbidden"
+  },
+  {
+   "company": "Copado",
+   "error": "rippling/copado: HTTP Error 403: Forbidden"
   }
  ],
  "dropped": {
-  "title": 13611,
-  "location": 739,
-  "age": 636,
+  "title": 13622,
+  "location": 749,
+  "age": 653,
   "pay": 3
  },
- "run_at": "2026-12-24T17:47:16.835555+00:00",
- "matched_open": 105,
- "new": 8
+ "run_at": "2026-12-25T17:48:41.490337+00:00",
+ "matched_open": 94,
+ "new": 1
 }
