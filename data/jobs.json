@@ -35,13 +35,13 @@
   "first_seen": "2026-12-16T20:18:53.859408+00:00"
  },
  {
-  "id": "greenhouse:brex:8993786002",
+  "id": "greenhouse:brex:8993718002",
   "company": "Brex",
   "title": "Enterprise Customer Success Manager",
-  "location": "Vancouver, British Columbia, Canada | New York, NY | San Francisco, CA | Seattle, WA | Vancouver | San Francisco, California, United States | New York, NY | San Francisco, CA | Seattle, WA | Vancouver | New York, New York, United States | New York, NY | San Francisco, CA | Seattle, WA | Vancouver | Seattle, Washington, United States | New York, NY | San Francisco, CA | Seattle, WA | Vancouver",
+  "location": "San Francisco, California, United States | New York, NY | San Francisco, CA | Seattle, WA | Vancouver | Seattle, Washington, United States | New York, NY | San Francisco, CA | Seattle, WA | Vancouver | Vancouver, British Columbia, Canada | New York, NY | San Francisco, CA | Seattle, WA | Vancouver | New York, New York, United States | New York, NY | San Francisco, CA | Seattle, WA | Vancouver",
   "remote": null,
-  "url": "https://www.brex.com/careers/8993786002?gh_jid=8993786002",
-  "posted": "2026-12-18T21:37:36+00:00",
+  "url": "https://www.brex.com/careers/8993718002?gh_jid=8993718002",
+  "posted": "2026-12-18T21:37:31+00:00",
   "comp": "$130,000 - $165,000",
   "ats": "greenhouse",
   "location_tag": "relocation-NYC/SF",
@@ -50,7 +50,7 @@
    "linkedin-follow"
   ],
   "connections": 0,
-  "first_seen": "2026-12-19T15:55:29.139373+00:00"
+  "first_seen": "2026-12-26T16:52:39.615865+00:00"
  },
  {
   "id": "ashby:airwallex:ded2dd49-2b6c-4a1e-af73-9fc4003b9310",
@@ -361,23 +361,6 @@
   "first_seen": "2026-12-23T17:55:03.593142+00:00"
  },
  {
-  "id": "ashby:linear:a8041e0e-350e-47d0-9190-454089216fb8",
-  "company": "Linear",
-  "title": "Solutions Engineer",
-  "location": "North America | United States",
-  "remote": true,
-  "url": "https://jobs.ashbyhq.com/linear/a8041e0e-350e-47d0-9190-454089216fb8",
-  "posted": "2026-12-15T22:12:25.737000+00:00",
-  "comp": "",
-  "ats": "ashby",
-  "location_tag": "remote-US",
-  "company_tags": [
-   "saas"
-  ],
-  "connections": 0,
-  "first_seen": "2026-12-16T05:03:11.313730+00:00"
- },
- {
   "id": "greenhouse:asana:8304422",
   "company": "Asana",
   "title": "Sales Engineer, L3",
@@ -449,23 +432,6 @@
   "first_seen": "2026-12-21T20:16:43.015499+00:00"
  },
  {
-  "id": "greenhouse:datadog:8460526",
-  "company": "Datadog",
-  "title": "Enterprise Customer Success Manager",
-  "location": "Denver, Colorado, USA | Denver",
-  "remote": null,
-  "url": "https://careers.datadoghq.com/detail/8460526/?gh_jid=8460526",
-  "posted": "2026-12-16T14:11:11+00:00",
-  "comp": "$90,000 — $120,000",
-  "ats": "greenhouse",
-  "location_tag": "CO",
-  "company_tags": [
-   "saas"
-  ],
-  "connections": 2,
-  "first_seen": "2026-12-16T20:18:53.859408+00:00"
- },
- {
   "id": "greenhouse:datadog:8498418",
   "company": "Datadog",
   "title": "Enterprise Sales Engineer - TOLA",
@@ -534,23 +500,6 @@
   "first_seen": "2026-12-19T15:55:29.139373+00:00"
  },
  {
-  "id": "ashby:cohere:1fa01a03-9253-4f62-8f10-0fe368b38cb9",
-  "company": "Cohere",
-  "title": "Forward Deployed Engineer, Agentic Platform",
-  "location": "San Francisco | United States | San Francisco, California, United States",
-  "remote": true,
-  "url": "https://jobs.ashbyhq.com/cohere/1fa01a03-9253-4f62-8f10-0fe368b38cb9",
-  "posted": "2026-12-15T21:48:45.875000+00:00",
-  "comp": "CA$175K – CA$385K • Offers Equity • Multiple Ranges",
-  "ats": "ashby",
-  "location_tag": "remote-US",
-  "company_tags": [
-   "saas"
-  ],
-  "connections": 0,
-  "first_seen": "2026-12-12T04:15:03.834159+00:00"
- },
- {
   "id": "greenhouse:anthropic:5517985008",
   "company": "Anthropic",
   "title": "Commercial Counsel, Forward Deployed Engineering (FDE)",
@@ -583,24 +532,6 @@
   ],
   "connections": 0,
   "first_seen": "2026-12-20T16:10:52.762475+00:00"
- },
- {
-  "id": "ashby:openai:795dbbc9-998d-4c9e-885a-5598553a186c",
-  "company": "OpenAI",
-  "title": "Founding Data Scientist Lead, Forward Deployed Engineering",
-  "location": "San Francisco | San Francisco, California, United States",
-  "remote": true,
-  "url": "https://jobs.ashbyhq.com/openai/795dbbc9-998d-4c9e-885a-5598553a186c",
-  "posted": "2026-12-15T23:15:39.588000+00:00",
-  "comp": "$347K – $445K • Offers Equity",
-  "ats": "ashby",
-  "location_tag": "remote-US",
-  "company_tags": [
-   "saas",
-   "linkedin-follow"
-  ],
-  "connections": 0,
-  "first_seen": "2026-12-16T05:03:11.313730+00:00"
  },
  {
   "id": "ashby:openai:1feb4383-2671-43f1-8ab6-6b06e63104ef",
@@ -783,24 +714,6 @@
   "first_seen": "2026-12-23T17:55:03.593142+00:00"
  },
  {
-  "id": "greenhouse:tines:6296215004",
-  "company": "Tines",
-  "title": "Senior Customer Success Engineer - East/Central",
-  "location": "United States",
-  "remote": null,
-  "url": "https://job-boards.greenhouse.io/tines/jobs/6296215004",
-  "posted": "2026-12-16T16:36:26+00:00",
-  "comp": "",
-  "ats": "greenhouse",
-  "location_tag": "US",
-  "company_tags": [
-   "saas",
-   "linkedin-follow"
-  ],
-  "connections": 0,
-  "first_seen": "2026-12-16T20:18:53.859408+00:00"
- },
- {
   "id": "greenhouse:zocdoc:8503389",
   "company": "Zocdoc",
   "title": "Technical Implementation Specialist II",
@@ -965,23 +878,6 @@
   "comp": "$190K – $240K • Offers Equity",
   "ats": "ashby",
   "location_tag": "remote-US",
-  "company_tags": [
-   "linkedin-follow"
-  ],
-  "connections": 0,
-  "first_seen": "2026-12-16T20:18:53.859408+00:00"
- },
- {
-  "id": "ashby:merge:7a464e87-111a-4a24-b92f-8851296521df",
-  "company": "Merge",
-  "title": "Customer Success Manager, Velocity",
-  "location": "New York, NY | New York, New York, United States",
-  "remote": false,
-  "url": "https://jobs.ashbyhq.com/merge/7a464e87-111a-4a24-b92f-8851296521df",
-  "posted": "2026-12-16T15:26:49.343000+00:00",
-  "comp": "$110,000-$125,000",
-  "ats": "ashby",
-  "location_tag": "relocation-NYC/SF",
   "company_tags": [
    "linkedin-follow"
   ],
@@ -1227,40 +1123,6 @@
   "first_seen": "2026-12-24T17:47:16.835555+00:00"
  },
  {
-  "id": "greenhouse:databricks:8984921002",
-  "company": "Databricks",
-  "title": "Forward Deployed Engineer",
-  "location": "Atlanta, Georgia; Austin, Texas; Bellevue, Washington; Boston, Massachusetts; Chicago, Illinois; Dallas, Texas; Denver, Colorado; Los Angeles, California; Mountain View, California; New York City, New York; Remote - California; San Francisco, California; Seattle, Washington | San Francisco, California",
-  "remote": null,
-  "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8984921002",
-  "posted": "2026-12-16T01:37:45+00:00",
-  "comp": "$139,000 — $208,000",
-  "ats": "greenhouse",
-  "location_tag": "CO",
-  "company_tags": [
-   "linkedin-follow"
-  ],
-  "connections": 0,
-  "first_seen": "2026-12-16T05:03:11.313730+00:00"
- },
- {
-  "id": "greenhouse:databricks:8979814002",
-  "company": "Databricks",
-  "title": "Sr. Forward Deployed Engineer (Industries)",
-  "location": "United States | Remote - California",
-  "remote": null,
-  "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8979814002",
-  "posted": "2026-12-16T00:09:04+00:00",
-  "comp": "$182,000 — $250,208",
-  "ats": "greenhouse",
-  "location_tag": "remote-US",
-  "company_tags": [
-   "linkedin-follow"
-  ],
-  "connections": 0,
-  "first_seen": "2026-12-18T16:48:33.111592+00:00"
- },
- {
   "id": "greenhouse:databricks:8969901002",
   "company": "Databricks",
   "title": "Sr. Solutions Engineer",
@@ -1276,40 +1138,6 @@
   ],
   "connections": 0,
   "first_seen": "2026-12-17T17:13:53.581328+00:00"
- },
- {
-  "id": "ashby:zip:92a29f76-06f2-4b39-92b4-243642d1da81",
-  "company": "Zip",
-  "title": "Business Development Representative",
-  "location": "San Francisco | San Francisco, California, United States",
-  "remote": false,
-  "url": "https://jobs.ashbyhq.com/zip/92a29f76-06f2-4b39-92b4-243642d1da81",
-  "posted": "2026-12-15T18:23:43.126000+00:00",
-  "comp": "$90,000 - $100,000",
-  "ats": "ashby",
-  "location_tag": "relocation-NYC/SF",
-  "company_tags": [
-   "linkedin-follow"
-  ],
-  "connections": 0,
-  "first_seen": "2026-12-16T05:03:11.313730+00:00"
- },
- {
-  "id": "greenhouse:sumologic:8444002",
-  "company": "Sumo Logic",
-  "title": "Senior Solutions Engineer",
-  "location": "Remote USA | United States",
-  "remote": null,
-  "url": "https://job-boards.greenhouse.io/sumologic/jobs/8444002",
-  "posted": "2026-12-16T00:00:07+00:00",
-  "comp": "$136,000 - $160,000",
-  "ats": "greenhouse",
-  "location_tag": "remote-US",
-  "company_tags": [
-   "linkedin-follow"
-  ],
-  "connections": 0,
-  "first_seen": "2026-12-16T05:03:11.313730+00:00"
  },
  {
   "id": "greenhouse:zscaler:5324888007",
@@ -1507,23 +1335,6 @@
   "remote": null,
   "url": "https://job-boards.greenhouse.io/brighthire/jobs/6304757004",
   "posted": "2026-12-22T20:23:07+00:00",
-  "comp": "",
-  "ats": "greenhouse",
-  "location_tag": "remote-US",
-  "company_tags": [
-   "saas"
-  ],
-  "connections": 0,
-  "first_seen": "2026-12-23T17:55:03.593142+00:00"
- },
- {
-  "id": "greenhouse:brighthire:6293515004",
-  "company": "BrightHire",
-  "title": "Sales Development Representative",
-  "location": "Remote - Canada | Remote - US",
-  "remote": null,
-  "url": "https://job-boards.greenhouse.io/brighthire/jobs/6293515004",
-  "posted": "2026-12-15T18:48:59+00:00",
   "comp": "",
   "ats": "greenhouse",
   "location_tag": "remote-US",
