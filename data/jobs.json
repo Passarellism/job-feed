@@ -17,24 +17,6 @@
   "first_seen": "2026-12-18T16:48:33.111592+00:00"
  },
  {
-  "id": "ashby:ramp:59d37975-3e84-4d55-adb7-11dccf97ad88",
-  "company": "Ramp",
-  "title": "Sales Development Representative | New Grad",
-  "location": "New York, NY (HQ) | San Francisco, CA | Remote (US) | Miami, FL | New York City, NY, USA",
-  "remote": true,
-  "url": "https://jobs.ashbyhq.com/ramp/59d37975-3e84-4d55-adb7-11dccf97ad88",
-  "posted": "2026-12-16T18:10:46.344000+00:00",
-  "comp": "$85K – $105K • Offers Equity • Offers Commission",
-  "ats": "ashby",
-  "location_tag": "remote-US",
-  "company_tags": [
-   "fintech",
-   "linkedin-follow"
-  ],
-  "connections": 6,
-  "first_seen": "2026-12-16T20:18:53.859408+00:00"
- },
- {
   "id": "greenhouse:brex:8993718002",
   "company": "Brex",
   "title": "Enterprise Customer Success Manager",
@@ -104,23 +86,6 @@
   "first_seen": "2026-12-21T20:16:43.015499+00:00"
  },
  {
-  "id": "ashby:socure:f2330d9e-1c1d-493e-adb7-e7602efc789f",
-  "company": "Socure",
-  "title": "Associate Solution Consultant",
-  "location": "Hub - New York | Hub - San Francisco | Hub - Miami | Hub - Washington DC | Hub - Seattle | Hub - Austin | New York, New York, United States",
-  "remote": true,
-  "url": "https://jobs.ashbyhq.com/socure/f2330d9e-1c1d-493e-adb7-e7602efc789f",
-  "posted": "2026-12-17T15:08:31.621000+00:00",
-  "comp": "$105K – $132K • Offers Equity • $50K Commission • Multiple Ranges",
-  "ats": "ashby",
-  "location_tag": "remote-US",
-  "company_tags": [
-   "fintech"
-  ],
-  "connections": 0,
-  "first_seen": "2026-11-15T20:19:26.903438+00:00"
- },
- {
   "id": "ashby:socure:0dbf0789-e0fd-4e73-a897-cd2285e3af2a",
   "company": "Socure",
   "title": "Senior Strategic Customer Success Manager",
@@ -136,23 +101,6 @@
   ],
   "connections": 0,
   "first_seen": "2026-12-23T17:55:03.593142+00:00"
- },
- {
-  "id": "ashby:secureframe:711b25ca-65a9-4c65-aa8b-3fb66c0d50fa",
-  "company": "Secureframe",
-  "title": "Customer Success Manager, Federal",
-  "location": "New York, NY | New York, New York, United States",
-  "remote": true,
-  "url": "https://jobs.ashbyhq.com/secureframe/711b25ca-65a9-4c65-aa8b-3fb66c0d50fa",
-  "posted": "2026-12-16T18:10:01.161000+00:00",
-  "comp": "$115K – $140K",
-  "ats": "ashby",
-  "location_tag": "remote-US",
-  "company_tags": [
-   "saas"
-  ],
-  "connections": 0,
-  "first_seen": "2026-12-16T20:18:53.859408+00:00"
  },
  {
   "id": "ashby:hex:7aad1dab-bcc7-4b35-8cbe-7d9d6f19189e",
@@ -205,57 +153,6 @@
   ],
   "connections": 0,
   "first_seen": "2026-12-24T17:47:16.835555+00:00"
- },
- {
-  "id": "ashby:writer:2236b10d-5bd1-4968-89b9-9a1c3d17857a",
-  "company": "Writer",
-  "title": "AI deployment engineer (Central)",
-  "location": "Chicago, IL | Austin, TX | Chicago, Illinois , United States",
-  "remote": true,
-  "url": "https://jobs.ashbyhq.com/WRITER/2236b10d-5bd1-4968-89b9-9a1c3d17857a",
-  "posted": "2026-12-16T23:31:11.364000+00:00",
-  "comp": "$132K – $184K • Offers Equity",
-  "ats": "ashby",
-  "location_tag": "remote-US",
-  "company_tags": [
-   "saas"
-  ],
-  "connections": 0,
-  "first_seen": "2026-12-17T17:13:53.581328+00:00"
- },
- {
-  "id": "ashby:writer:f46621ab-1532-402f-9cd6-96b03f9eaec5",
-  "company": "Writer",
-  "title": "AI deployment engineer (West)",
-  "location": "San Francisco, CA | Seattle, WA | San Francisco, California, United States",
-  "remote": true,
-  "url": "https://jobs.ashbyhq.com/WRITER/f46621ab-1532-402f-9cd6-96b03f9eaec5",
-  "posted": "2026-12-16T23:31:59.873000+00:00",
-  "comp": "$146K – $204K • Offers Equity",
-  "ats": "ashby",
-  "location_tag": "remote-US",
-  "company_tags": [
-   "saas"
-  ],
-  "connections": 0,
-  "first_seen": "2026-12-17T17:13:53.581328+00:00"
- },
- {
-  "id": "ashby:writer:30144ea0-2470-4a48-b3f2-dc4df798a9e5",
-  "company": "Writer",
-  "title": "Sales development representative (US)",
-  "location": "San Francisco, CA | Chicago, IL | New York City, NY | San Francisco, California, United States",
-  "remote": true,
-  "url": "https://jobs.ashbyhq.com/WRITER/30144ea0-2470-4a48-b3f2-dc4df798a9e5",
-  "posted": "2026-12-16T23:39:32.988000+00:00",
-  "comp": "$90K – $110K • Offers Equity • Offers Commission",
-  "ats": "ashby",
-  "location_tag": "remote-US",
-  "company_tags": [
-   "saas"
-  ],
-  "connections": 0,
-  "first_seen": "2026-12-17T17:13:53.581328+00:00"
  },
  {
   "id": "ashby:harvey:2aaa1dab-b27a-4f4d-b4ac-ca8886d37411",
@@ -588,42 +485,6 @@
   "first_seen": "2026-12-18T16:48:33.111592+00:00"
  },
  {
-  "id": "greenhouse:toast:8496338",
-  "company": "Toast",
-  "title": "Enterprise Onboarding Consultant III, Sports & Entertainment",
-  "location": "Remote, US | Field Position - USA",
-  "remote": null,
-  "url": "https://careers.toasttab.com/jobs?gh_jid=8496338",
-  "posted": "2026-12-16T20:26:28+00:00",
-  "comp": "$93,000 — $149,000",
-  "ats": "greenhouse",
-  "location_tag": "remote-US",
-  "company_tags": [
-   "saas",
-   "linkedin-follow"
-  ],
-  "connections": 2,
-  "first_seen": "2026-12-17T17:13:53.581328+00:00"
- },
- {
-  "id": "greenhouse:toast:8429993",
-  "company": "Toast",
-  "title": "GTM Engineer, Payments",
-  "location": "Remote, US | Remote - USA",
-  "remote": null,
-  "url": "https://careers.toasttab.com/jobs?gh_jid=8429993",
-  "posted": "2026-12-16T19:16:48+00:00",
-  "comp": "$128,000 — $205,000",
-  "ats": "greenhouse",
-  "location_tag": "remote-US",
-  "company_tags": [
-   "saas",
-   "linkedin-follow"
-  ],
-  "connections": 2,
-  "first_seen": "2026-12-16T20:18:53.859408+00:00"
- },
- {
   "id": "greenhouse:toast:8501857",
   "company": "Toast",
   "title": "Senior Customer Success Manager I, Emerging Markets - Regional Mid-Market (Spanish)",
@@ -731,40 +592,6 @@
   "first_seen": "2026-12-23T17:55:03.593142+00:00"
  },
  {
-  "id": "ashby:talkiatry:e9e2eb43-21ea-462e-a634-85d16ce1dfe4",
-  "company": "Talkiatry",
-  "title": "Provider Partnerships Manager - Los Angeles, CA",
-  "location": "Los Angeles, CA | United States",
-  "remote": true,
-  "url": "https://jobs.ashbyhq.com/talkiatry/e9e2eb43-21ea-462e-a634-85d16ce1dfe4",
-  "posted": "2026-12-17T16:48:47.902000+00:00",
-  "comp": "$80K – $105K • Offers Commission • Offers Bonus • Uncapped Commission",
-  "ats": "ashby",
-  "location_tag": "remote-US",
-  "company_tags": [
-   "healthtech"
-  ],
-  "connections": 0,
-  "first_seen": "2026-12-17T17:13:53.581328+00:00"
- },
- {
-  "id": "ashby:talkiatry:675b39c0-9a5a-4037-8021-7d8d073a6c1b",
-  "company": "Talkiatry",
-  "title": "Provider Partnerships Manager - Salt Lake City, UT",
-  "location": "Salt Lake City, UT | Salt Lake City, Utah, United States",
-  "remote": true,
-  "url": "https://jobs.ashbyhq.com/talkiatry/675b39c0-9a5a-4037-8021-7d8d073a6c1b",
-  "posted": "2026-12-17T15:57:30.368000+00:00",
-  "comp": "$80K – $105K • Offers Commission • Offers Bonus • Uncapped Commission",
-  "ats": "ashby",
-  "location_tag": "remote-US",
-  "company_tags": [
-   "healthtech"
-  ],
-  "connections": 0,
-  "first_seen": "2026-12-17T17:13:53.581328+00:00"
- },
- {
   "id": "ashby:talkiatry:41bcaa42-5bde-4380-bcc5-4d0f7ed89964",
   "company": "Talkiatry",
   "title": "Provider Partnerships Manager - Portland, OR",
@@ -799,41 +626,6 @@
   "first_seen": "2026-12-18T16:48:33.111592+00:00"
  },
  {
-  "id": "ashby:talkiatry:82042109-f26f-4f47-b2a2-4e21d0823d2d",
-  "company": "Talkiatry",
-  "title": "Provider Partnerships Manager - Detroit, MI",
-  "location": "Detroit, MI | Detroit, Michigan, United States",
-  "remote": true,
-  "url": "https://jobs.ashbyhq.com/talkiatry/82042109-f26f-4f47-b2a2-4e21d0823d2d",
-  "posted": "2026-12-17T17:10:28.780000+00:00",
-  "comp": "$80K – $95K • Offers Commission • Offers Bonus • Uncapped Commission",
-  "ats": "ashby",
-  "location_tag": "remote-US",
-  "company_tags": [
-   "healthtech"
-  ],
-  "connections": 0,
-  "first_seen": "2026-12-17T17:13:53.581328+00:00"
- },
- {
-  "id": "greenhouse:garnerhealth:6295944004",
-  "company": "Garner Health",
-  "title": "Client Success Executive, Jumbo Market  – Central/Midwest",
-  "location": "Remote",
-  "remote": null,
-  "url": "https://job-boards.greenhouse.io/garnerhealth/jobs/6295944004",
-  "posted": "2026-12-16T19:19:26+00:00",
-  "comp": "$160,000 - $188,000",
-  "ats": "greenhouse",
-  "location_tag": "remote-unclear",
-  "company_tags": [
-   "healthtech",
-   "linkedin-follow"
-  ],
-  "connections": 0,
-  "first_seen": "2026-12-16T20:18:53.859408+00:00"
- },
- {
   "id": "ashby:cognition:31d6fdfd-4395-40a2-8ead-33c7ceb6d06b",
   "company": "Cognition",
   "title": "Onboarding Coordinator",
@@ -866,23 +658,6 @@
   ],
   "connections": 0,
   "first_seen": "2026-12-22T17:59:11.785132+00:00"
- },
- {
-  "id": "ashby:assorthealth:1985cc04-e4df-4701-b7e1-4d07780ee0ad",
-  "company": "Assort Health",
-  "title": "Senior Solutions Engineer",
-  "location": "Remote, USA | United States",
-  "remote": true,
-  "url": "https://jobs.ashbyhq.com/assorthealth/1985cc04-e4df-4701-b7e1-4d07780ee0ad",
-  "posted": "2026-12-16T18:22:58.856000+00:00",
-  "comp": "$190K – $240K • Offers Equity",
-  "ats": "ashby",
-  "location_tag": "remote-US",
-  "company_tags": [
-   "linkedin-follow"
-  ],
-  "connections": 0,
-  "first_seen": "2026-12-16T20:18:53.859408+00:00"
  },
  {
   "id": "greenhouse:talkspace:6301500004",
@@ -1123,23 +898,6 @@
   "first_seen": "2026-12-24T17:47:16.835555+00:00"
  },
  {
-  "id": "greenhouse:databricks:8969901002",
-  "company": "Databricks",
-  "title": "Sr. Solutions Engineer",
-  "location": "Colorado; Mountain View, California; New York City, New York; Seattle, Washington; United States | New York City, New York",
-  "remote": null,
-  "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8969901002",
-  "posted": "2026-12-17T16:49:23+00:00",
-  "comp": "",
-  "ats": "greenhouse",
-  "location_tag": "CO",
-  "company_tags": [
-   "linkedin-follow"
-  ],
-  "connections": 0,
-  "first_seen": "2026-12-17T17:13:53.581328+00:00"
- },
- {
   "id": "greenhouse:zscaler:5324888007",
   "company": "Zscaler",
   "title": "Senior Sales Engineer, Enterprise - Chicago",
@@ -1206,23 +964,6 @@
   ],
   "connections": 1,
   "first_seen": "2026-12-23T17:55:03.593142+00:00"
- },
- {
-  "id": "greenhouse:cordance:5513675008",
-  "company": "Cordance",
-  "title": "Onboarding Specialist",
-  "location": "United States - Remote",
-  "remote": null,
-  "url": "https://job-boards.greenhouse.io/cordance/jobs/5513675008",
-  "posted": "2026-12-17T15:53:56+00:00",
-  "comp": "",
-  "ats": "greenhouse",
-  "location_tag": "remote-US",
-  "company_tags": [
-   "saas"
-  ],
-  "connections": 0,
-  "first_seen": "2026-12-17T17:13:53.581328+00:00"
  },
  {
   "id": "ashby:sereact:6b930054-a810-4321-8709-5863474c2ba0",
