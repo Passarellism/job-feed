@@ -1,22 +1,5 @@
 [
  {
-  "id": "greenhouse:vercel:6297106004",
-  "company": "Vercel",
-  "title": "Senior Partner Manager",
-  "location": "Hybrid - San Francisco, New York City, Austin | Office - Austin | Office - New York City | Office - San Francisco",
-  "remote": null,
-  "url": "https://job-boards.greenhouse.io/vercel/jobs/6297106004",
-  "posted": "2026-12-17T22:12:21+00:00",
-  "comp": "$170,000 - $208,000",
-  "ats": "greenhouse",
-  "location_tag": "relocation-NYC/SF",
-  "company_tags": [
-   "saas"
-  ],
-  "connections": 2,
-  "first_seen": "2026-12-18T16:48:33.111592+00:00"
- },
- {
   "id": "greenhouse:brex:8993718002",
   "company": "Brex",
   "title": "Enterprise Customer Success Manager",
@@ -206,24 +189,6 @@
   "first_seen": "2026-12-19T15:55:29.139373+00:00"
  },
  {
-  "id": "ashby:ashby:17b670f6-4371-4f6b-8094-14ad36485fe9",
-  "company": "Ashby",
-  "title": "Solutions Engineer, Startup Programs",
-  "location": "Remote - US | Remote - Canada | United States",
-  "remote": true,
-  "url": "https://jobs.ashbyhq.com/Ashby/17b670f6-4371-4f6b-8094-14ad36485fe9",
-  "posted": "2026-12-18T16:42:30.422000+00:00",
-  "comp": "$220,500 – $280,313 • Offers Equity • Offers Commission • Multiple Ranges",
-  "ats": "ashby",
-  "location_tag": "remote-US",
-  "company_tags": [
-   "saas",
-   "linkedin-follow"
-  ],
-  "connections": 1,
-  "first_seen": "2026-12-18T16:48:33.111592+00:00"
- },
- {
   "id": "ashby:notion:9c657032-41df-4799-99e6-28c8da06d5cb",
   "company": "Notion",
   "title": "Enterprise Business Development Representative",
@@ -363,23 +328,6 @@
   "first_seen": "2026-12-22T17:59:11.785132+00:00"
  },
  {
-  "id": "ashby:temporal:cc7bb102-f3c5-413e-a096-1eb5cfdc2882",
-  "company": "Temporal",
-  "title": "Sr. Business Development Representative",
-  "location": "San Francisco, California | San Francisco, California, United States",
-  "remote": true,
-  "url": "https://jobs.ashbyhq.com/temporal/cc7bb102-f3c5-413e-a096-1eb5cfdc2882",
-  "posted": "2026-12-18T17:47:32.124000+00:00",
-  "comp": "$84K • Offers Equity • $36K Commission",
-  "ats": "ashby",
-  "location_tag": "remote-US",
-  "company_tags": [
-   "saas"
-  ],
-  "connections": 0,
-  "first_seen": "2026-12-19T15:55:29.139373+00:00"
- },
- {
   "id": "ashby:modal:670abc68-f1a0-415e-ac90-8bd477746d9b",
   "company": "Modal",
   "title": "GTM Engineer - AE Velocity",
@@ -431,60 +379,6 @@
   "first_seen": "2026-12-20T16:10:52.762475+00:00"
  },
  {
-  "id": "ashby:openai:1feb4383-2671-43f1-8ab6-6b06e63104ef",
-  "company": "OpenAI",
-  "title": "Deployment Lead, Cyber",
-  "location": "San Francisco | New York City | San Francisco, California, United States",
-  "remote": true,
-  "url": "https://jobs.ashbyhq.com/openai/1feb4383-2671-43f1-8ab6-6b06e63104ef",
-  "posted": "2026-12-17T22:28:13.216000+00:00",
-  "comp": "$207K – $294K • Offers Equity",
-  "ats": "ashby",
-  "location_tag": "remote-US",
-  "company_tags": [
-   "saas",
-   "linkedin-follow"
-  ],
-  "connections": 0,
-  "first_seen": "2026-12-18T16:48:33.111592+00:00"
- },
- {
-  "id": "ashby:openai:e7562d50-063b-498e-a834-a8ff067e3b3e",
-  "company": "OpenAI",
-  "title": "Workday Integrations Engineer",
-  "location": "San Francisco | San Francisco, California, United States",
-  "remote": false,
-  "url": "https://jobs.ashbyhq.com/openai/e7562d50-063b-498e-a834-a8ff067e3b3e",
-  "posted": "2026-12-18T02:00:52.994000+00:00",
-  "comp": "$270K – $300K • Offers Equity",
-  "ats": "ashby",
-  "location_tag": "relocation-NYC/SF",
-  "company_tags": [
-   "saas",
-   "linkedin-follow"
-  ],
-  "connections": 0,
-  "first_seen": "2026-12-18T16:48:33.111592+00:00"
- },
- {
-  "id": "ashby:openai:e2eb2fe4-dcd3-4897-9d02-53c0b71aa54a",
-  "company": "OpenAI",
-  "title": "Deployment Lead, Physical Engineering",
-  "location": "San Francisco | San Francisco, California, United States",
-  "remote": true,
-  "url": "https://jobs.ashbyhq.com/openai/e2eb2fe4-dcd3-4897-9d02-53c0b71aa54a",
-  "posted": "2026-12-17T22:27:31.137000+00:00",
-  "comp": "$207K – $294K • Offers Equity",
-  "ats": "ashby",
-  "location_tag": "remote-US",
-  "company_tags": [
-   "saas",
-   "linkedin-follow"
-  ],
-  "connections": 0,
-  "first_seen": "2026-12-18T16:48:33.111592+00:00"
- },
- {
   "id": "greenhouse:toast:8501857",
   "company": "Toast",
   "title": "Senior Customer Success Manager I, Emerging Markets - Regional Mid-Market (Spanish)",
@@ -492,24 +386,6 @@
   "remote": null,
   "url": "https://careers.toasttab.com/jobs?gh_jid=8501857",
   "posted": "2026-12-23T21:20:37+00:00",
-  "comp": "$95,000 — $152,000",
-  "ats": "greenhouse",
-  "location_tag": "remote-US",
-  "company_tags": [
-   "saas",
-   "linkedin-follow"
-  ],
-  "connections": 2,
-  "first_seen": "2026-12-24T17:47:16.835555+00:00"
- },
- {
-  "id": "greenhouse:toast:8501851",
-  "company": "Toast",
-  "title": "Senior Customer Success Manager I, Mid Market",
-  "location": "Remote  | Remote - USA",
-  "remote": null,
-  "url": "https://careers.toasttab.com/jobs?gh_jid=8501851",
-  "posted": "2026-12-23T21:18:38+00:00",
   "comp": "$95,000 — $152,000",
   "ats": "greenhouse",
   "location_tag": "remote-US",
@@ -537,24 +413,6 @@
   ],
   "connections": 2,
   "first_seen": "2026-12-24T17:47:16.835555+00:00"
- },
- {
-  "id": "greenhouse:okta:8499496",
-  "company": "Okta",
-  "title": "Senior Solutions Engineer, Auth0 (TOLA or Bay Area - Sourcing)",
-  "location": "Arkansas Remote; Louisiana Remote; Oklahoma Remote; Texas Remote; US Remote West Coast | San Francisco | US Remote Central",
-  "remote": null,
-  "url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8499496",
-  "posted": "2026-12-18T15:11:19+00:00",
-  "comp": "$204,000 — $280,500",
-  "ats": "greenhouse",
-  "location_tag": "remote-US",
-  "company_tags": [
-   "saas",
-   "linkedin-follow"
-  ],
-  "connections": 0,
-  "first_seen": "2026-12-18T16:48:33.111592+00:00"
  },
  {
   "id": "greenhouse:okta:8511390",
@@ -592,40 +450,6 @@
   "first_seen": "2026-12-23T17:55:03.593142+00:00"
  },
  {
-  "id": "ashby:talkiatry:41bcaa42-5bde-4380-bcc5-4d0f7ed89964",
-  "company": "Talkiatry",
-  "title": "Provider Partnerships Manager - Portland, OR",
-  "location": "Portland, OR | Portland, Oregon, United States",
-  "remote": true,
-  "url": "https://jobs.ashbyhq.com/talkiatry/41bcaa42-5bde-4380-bcc5-4d0f7ed89964",
-  "posted": "2026-12-17T17:31:36.993000+00:00",
-  "comp": "$80K – $105K • Offers Commission • Offers Bonus • Uncapped Commission",
-  "ats": "ashby",
-  "location_tag": "remote-US",
-  "company_tags": [
-   "healthtech"
-  ],
-  "connections": 0,
-  "first_seen": "2026-12-18T16:48:33.111592+00:00"
- },
- {
-  "id": "ashby:talkiatry:050c05f7-9d7e-4260-9bfe-57f09f9a28d1",
-  "company": "Talkiatry",
-  "title": "Provider Partnerships Manager - Central | Edison, NJ",
-  "location": "Edison, NJ",
-  "remote": true,
-  "url": "https://jobs.ashbyhq.com/talkiatry/050c05f7-9d7e-4260-9bfe-57f09f9a28d1",
-  "posted": "2026-12-17T18:24:16.186000+00:00",
-  "comp": "$80K – $95K • Offers Commission • Offers Bonus • Uncapped Commission",
-  "ats": "ashby",
-  "location_tag": "remote-unclear",
-  "company_tags": [
-   "healthtech"
-  ],
-  "connections": 0,
-  "first_seen": "2026-12-18T16:48:33.111592+00:00"
- },
- {
   "id": "ashby:cognition:31d6fdfd-4395-40a2-8ead-33c7ceb6d06b",
   "company": "Cognition",
   "title": "Onboarding Coordinator",
@@ -658,23 +482,6 @@
   ],
   "connections": 0,
   "first_seen": "2026-12-22T17:59:11.785132+00:00"
- },
- {
-  "id": "greenhouse:talkspace:6301500004",
-  "company": "Talkspace",
-  "title": "Implementation & Operations Lead, Care Connect",
-  "location": "New York, NY (Remote) | Talkspace",
-  "remote": null,
-  "url": "https://www.talkspace.com/careers/job?gh_jid=6301500004",
-  "posted": "2026-12-18T20:56:32+00:00",
-  "comp": "$90,000",
-  "ats": "greenhouse",
-  "location_tag": "remote-unclear",
-  "company_tags": [
-   "linkedin-follow"
-  ],
-  "connections": 0,
-  "first_seen": "2026-12-19T15:55:29.139373+00:00"
  },
  {
   "id": "ashby:grow-therapy:6e00d02a-6939-4fef-ab90-2016a954c574",
@@ -864,23 +671,6 @@
   "first_seen": "2026-12-23T17:55:03.593142+00:00"
  },
  {
-  "id": "ashby:docker:1fe084b8-bce4-4470-8263-0c95b12b510f",
-  "company": "Docker",
-  "title": "Senior Technical Account Manager",
-  "location": "Canada | United States",
-  "remote": true,
-  "url": "https://jobs.ashbyhq.com/docker/1fe084b8-bce4-4470-8263-0c95b12b510f",
-  "posted": "2026-12-17T17:49:29.059000+00:00",
-  "comp": "$161,280",
-  "ats": "ashby",
-  "location_tag": "remote-US",
-  "company_tags": [
-   "linkedin-follow"
-  ],
-  "connections": 0,
-  "first_seen": "2026-12-18T16:48:33.111592+00:00"
- },
- {
   "id": "greenhouse:databricks:8975456002",
   "company": "Databricks",
   "title": "AI FDE (Forward Deployed Engineer), Master’s/PhD New Grad (2027)",
@@ -896,40 +686,6 @@
   ],
   "connections": 0,
   "first_seen": "2026-12-24T17:47:16.835555+00:00"
- },
- {
-  "id": "greenhouse:zscaler:5324888007",
-  "company": "Zscaler",
-  "title": "Senior Sales Engineer, Enterprise - Chicago",
-  "location": "Remote - Illinois, USA | Remote - USA",
-  "remote": null,
-  "url": "https://job-boards.greenhouse.io/zscaler/jobs/5324888007",
-  "posted": "2026-12-18T16:57:19+00:00",
-  "comp": "$154,875 — $221,250",
-  "ats": "greenhouse",
-  "location_tag": "remote-US",
-  "company_tags": [
-   "connection"
-  ],
-  "connections": 2,
-  "first_seen": "2026-12-19T15:55:29.139373+00:00"
- },
- {
-  "id": "greenhouse:zscaler:5324890007",
-  "company": "Zscaler",
-  "title": "Senior Sales Engineer, Enterprise - MI/OH/PA",
-  "location": "Remote - Michigan, USA; Remote - Ohio, USA; Remote - Pennsylvania, USA | Remote - USA",
-  "remote": null,
-  "url": "https://job-boards.greenhouse.io/zscaler/jobs/5324890007",
-  "posted": "2026-12-18T15:21:33+00:00",
-  "comp": "$154,875 — $221,250",
-  "ats": "greenhouse",
-  "location_tag": "remote-US",
-  "company_tags": [
-   "connection"
-  ],
-  "connections": 2,
-  "first_seen": "2026-12-18T16:48:33.111592+00:00"
  },
  {
   "id": "greenhouse:swoogo:4766969005",
@@ -1167,5 +923,125 @@
   "company_tags": [],
   "connections": 0,
   "first_seen": "2026-12-25T17:48:41.490337+00:00"
+ },
+ {
+  "id": "greenhouse:paveakatroveinformationtechnologies:4766446005",
+  "company": "Pave",
+  "title": "Senior Solutions Consultant",
+  "location": "San Francisco, CA | San Francisco",
+  "remote": null,
+  "url": "https://job-boards.greenhouse.io/paveakatroveinformationtechnologies/jobs/4766446005",
+  "posted": "2026-12-22T04:30:58+00:00",
+  "comp": "$215,000",
+  "ats": "greenhouse",
+  "location_tag": "relocation-NYC/SF",
+  "company_tags": [
+   "saas"
+  ],
+  "connections": 0,
+  "first_seen": "2026-12-28T21:31:41.502344+00:00"
+ },
+ {
+  "id": "greenhouse:keepersecurity:4566956009",
+  "company": "Keeper Security",
+  "title": "Customer Success Manager, Mid-Market",
+  "location": "Remote, US",
+  "remote": null,
+  "url": "https://job-boards.greenhouse.io/keepersecurity/jobs/4566956009",
+  "posted": "2026-12-23T14:40:28+00:00",
+  "comp": "",
+  "ats": "greenhouse",
+  "location_tag": "remote-US",
+  "company_tags": [
+   "saas"
+  ],
+  "connections": 0,
+  "first_seen": "2026-12-28T21:31:41.502344+00:00"
+ },
+ {
+  "id": "greenhouse:keepersecurity:4566980009",
+  "company": "Keeper Security",
+  "title": "SLED Customer Success Manager, Mid-Market",
+  "location": "Remote, US",
+  "remote": null,
+  "url": "https://job-boards.greenhouse.io/keepersecurity/jobs/4566980009",
+  "posted": "2026-12-23T14:52:55+00:00",
+  "comp": "",
+  "ats": "greenhouse",
+  "location_tag": "remote-US",
+  "company_tags": [
+   "saas"
+  ],
+  "connections": 0,
+  "first_seen": "2026-12-28T21:31:41.502344+00:00"
+ },
+ {
+  "id": "greenhouse:keepersecurity:4566217009",
+  "company": "Keeper Security",
+  "title": "Technical Implementation Specialist",
+  "location": "Remote, US",
+  "remote": null,
+  "url": "https://job-boards.greenhouse.io/keepersecurity/jobs/4566217009",
+  "posted": "2026-12-22T20:16:19+00:00",
+  "comp": "",
+  "ats": "greenhouse",
+  "location_tag": "remote-US",
+  "company_tags": [
+   "saas"
+  ],
+  "connections": 0,
+  "first_seen": "2026-12-28T21:31:41.502344+00:00"
+ },
+ {
+  "id": "ashby:workyard:57145b03-30c4-4b2a-8be5-8f7f2609450b",
+  "company": "Workyard",
+  "title": "Software Implementation Specialist (United States)",
+  "location": "United States - Remote | San Francisco Bay Area, California, United States",
+  "remote": true,
+  "url": "https://jobs.ashbyhq.com/workyard/57145b03-30c4-4b2a-8be5-8f7f2609450b",
+  "posted": "2026-12-23T09:25:30.006000+00:00",
+  "comp": "$70,000 - $80,000",
+  "ats": "ashby",
+  "location_tag": "remote-US",
+  "company_tags": [
+   "saas"
+  ],
+  "connections": 0,
+  "first_seen": "2026-12-28T21:31:41.502344+00:00"
+ },
+ {
+  "id": "ashby:tapcheck:3f80d0ce-6cf3-442b-a010-ab1b0f650641",
+  "company": "Tapcheck",
+  "title": "Lead Customer Success Manager",
+  "location": "Remote - United States | Plano, Texas, US",
+  "remote": true,
+  "url": "https://jobs.ashbyhq.com/tapcheck/3f80d0ce-6cf3-442b-a010-ab1b0f650641",
+  "posted": "2026-12-23T16:31:27.629000+00:00",
+  "comp": "",
+  "ats": "ashby",
+  "location_tag": "remote-US",
+  "company_tags": [
+   "fintech"
+  ],
+  "connections": 0,
+  "first_seen": "2026-12-28T21:31:41.502344+00:00"
+ },
+ {
+  "id": "ashby:boredm:2541f962-adc7-4b6e-a000-98d32e165ce9",
+  "company": "BoreDM",
+  "title": "Solutions Engineer, Civil Design",
+  "location": "Remote, U.S. | United States, Phoenix, United States",
+  "remote": true,
+  "url": "https://jobs.ashbyhq.com/boredm/2541f962-adc7-4b6e-a000-98d32e165ce9",
+  "posted": "2026-12-23T21:41:20.760000+00:00",
+  "comp": "$90K – $135K",
+  "ats": "ashby",
+  "location_tag": "remote-US",
+  "company_tags": [
+   "saas",
+   "denver"
+  ],
+  "connections": 0,
+  "first_seen": "2026-12-28T21:31:41.502344+00:00"
  }
 ]

@@ -1,16 +1,20 @@
 {
- "companies": 447,
- "boards_found": 302,
- "jobs_scanned": 15126,
+ "companies": 476,
+ "boards_found": 327,
+ "jobs_scanned": 15504,
  "by_ats": {
   "workable": 23,
-  "greenhouse": 117,
-  "ashby": 136,
-  "lever": 21,
+  "greenhouse": 131,
+  "ashby": 144,
+  "lever": 24,
   "smartrecruiters": 4,
   "recruitee": 1
  },
  "failures": [
+  {
+   "company": "Zus Health",
+   "error": "smartrecruiters/zushealth: empty smartrecruiters board; rippling/zushealth: HTTP Error 403: Forbidden"
+  },
   {
    "company": "Paytronix",
    "error": "no board found (all 404)"
@@ -42,15 +46,31 @@
   {
    "company": "Copado",
    "error": "rippling/copado: HTTP Error 403: Forbidden"
+  },
+  {
+   "company": "Vori Health",
+   "error": "no board found (all 404)"
+  },
+  {
+   "company": "Benchling",
+   "error": "no board found (all 404)"
+  },
+  {
+   "company": "Noom",
+   "error": "greenhouse/noomgrowth: board belongs to 'Noom US'"
+  },
+  {
+   "company": "Portside",
+   "error": "rippling/portside: HTTP Error 403: Forbidden"
   }
  ],
  "dropped": {
-  "title": 13622,
-  "location": 750,
-  "age": 679,
+  "title": 13951,
+  "location": 759,
+  "age": 726,
   "pay": 3
  },
- "run_at": "2026-12-27T17:23:51.097120+00:00",
- "matched_open": 68,
- "new": 1
+ "run_at": "2026-12-28T21:31:41.502344+00:00",
+ "matched_open": 61,
+ "new": 7
 }

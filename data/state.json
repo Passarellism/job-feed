@@ -1,5 +1,9 @@
 {
  "detected": {
+  "12twenty": {
+   "ats": "greenhouse",
+   "slug": "12twenty"
+  },
   "15Five": {
    "ats": "lever",
    "slug": "15five"
@@ -100,6 +104,10 @@
    "ats": "lever",
    "slug": "artera"
   },
+  "Artie": {
+   "ats": "ashby",
+   "slug": "artie"
+  },
   "Asana": {
    "ats": "greenhouse",
    "slug": "asana"
@@ -151,6 +159,10 @@
   "Bolt": {
    "ats": "ashby",
    "slug": "bolt"
+  },
+  "BoreDM": {
+   "ats": "ashby",
+   "slug": "boredm"
   },
   "Boulevard": {
    "ats": "greenhouse",
@@ -256,6 +268,10 @@
    "ats": "greenhouse",
    "slug": "coalition"
   },
+  "Cofactr": {
+   "ats": "lever",
+   "slug": "Cofactr"
+  },
   "Cognition": {
    "ats": "ashby",
    "slug": "cognition"
@@ -263,6 +279,14 @@
   "Cohere": {
    "ats": "ashby",
    "slug": "cohere"
+  },
+  "Cohere Health": {
+   "ats": "greenhouse",
+   "slug": "coherehealth"
+  },
+  "Collective Health": {
+   "ats": "greenhouse",
+   "slug": "collectivehealth"
   },
   "Cologix": {
    "ats": "lever",
@@ -359,6 +383,10 @@
   "Eltropy": {
    "ats": "greenhouse",
    "slug": "eltropyinc"
+  },
+  "Everbridge": {
+   "ats": "lever",
+   "slug": "everbridge"
   },
   "Exa": {
    "ats": "ashby",
@@ -459,6 +487,10 @@
   "Gusto": {
    "ats": "greenhouse",
    "slug": "gusto"
+  },
+  "Harper Insurance": {
+   "ats": "ashby",
+   "slug": "harperinsure"
   },
   "Harvey": {
    "ats": "ashby",
@@ -564,6 +596,10 @@
    "ats": "greenhouse",
    "slug": "justworks"
   },
+  "Keeper Security": {
+   "ats": "greenhouse",
+   "slug": "keepersecurity"
+  },
   "Klaviyo": {
    "ats": "greenhouse",
    "slug": "klaviyo"
@@ -596,6 +632,10 @@
    "ats": "ashby",
    "slug": "linear"
   },
+  "Listen Labs": {
+   "ats": "ashby",
+   "slug": "listenlabs"
+  },
   "Lithic": {
    "ats": "greenhouse",
    "slug": "lithic"
@@ -627,6 +667,10 @@
   "Lyra Health": {
    "ats": "ashby",
    "slug": "lyrahealth"
+  },
+  "Mashgin": {
+   "ats": "lever",
+   "slug": "mashgin"
   },
   "Medallion": {
    "ats": "ashby",
@@ -663,6 +707,10 @@
   "Middesk": {
    "ats": "ashby",
    "slug": "middesk"
+  },
+  "Midi Health": {
+   "ats": "greenhouse",
+   "slug": "midihealth"
   },
   "Minitab": {
    "ats": "greenhouse",
@@ -800,6 +848,14 @@
    "ats": "greenhouse",
    "slug": "pandadoc"
   },
+  "Parsley Health": {
+   "ats": "greenhouse",
+   "slug": "parsleyhealth"
+  },
+  "Pave": {
+   "ats": "greenhouse",
+   "slug": "paveakatroveinformationtechnologies"
+  },
   "Payabli": {
    "ats": "lever",
    "slug": "payabli"
@@ -864,9 +920,17 @@
    "ats": "ashby",
    "slug": "posthog"
   },
+  "Procare Solutions": {
+   "ats": "greenhouse",
+   "slug": "procaresolutions"
+  },
   "Prodigal": {
    "ats": "greenhouse",
    "slug": "prodigal"
+  },
+  "Pump.co": {
+   "ats": "greenhouse",
+   "slug": "pumpcareers"
   },
   "Pylon": {
    "ats": "ashby",
@@ -936,6 +1000,10 @@
    "ats": "ashby",
    "slug": "rula"
   },
+  "SRS Acquiom": {
+   "ats": "greenhouse",
+   "slug": "srsacquiom"
+  },
   "Salesloft": {
    "ats": "greenhouse",
    "slug": "salesloft"
@@ -963,6 +1031,10 @@
   "Secureframe": {
    "ats": "ashby",
    "slug": "secureframe"
+  },
+  "Sendbird": {
+   "ats": "greenhouse",
+   "slug": "sendbird"
   },
   "Sentry": {
    "ats": "ashby",
@@ -1028,6 +1100,10 @@
    "ats": "workable",
    "slug": "staxpayments"
   },
+  "StratusGrid": {
+   "ats": "ashby",
+   "slug": "stratusgrid"
+  },
   "Strava": {
    "ats": "ashby",
    "slug": "strava"
@@ -1075,6 +1151,10 @@
   "Talkspace": {
    "ats": "greenhouse",
    "slug": "talkspace"
+  },
+  "Tapcheck": {
+   "ats": "ashby",
+   "slug": "tapcheck"
   },
   "Taxbit": {
    "ats": "greenhouse",
@@ -1136,6 +1216,10 @@
    "ats": "greenhouse",
    "slug": "upstart"
   },
+  "Valon": {
+   "ats": "ashby",
+   "slug": "Valon"
+  },
   "Vanta": {
    "ats": "ashby",
    "slug": "vanta"
@@ -1176,6 +1260,14 @@
    "ats": "ashby",
    "slug": "wiz"
   },
+  "Workhelix": {
+   "ats": "greenhouse",
+   "slug": "workhelix"
+  },
+  "Workyard": {
+   "ats": "ashby",
+   "slug": "workyard"
+  },
   "Writer": {
    "ats": "ashby",
    "slug": "writer"
@@ -1183,6 +1275,10 @@
   "Zapier": {
    "ats": "ashby",
    "slug": "zapier"
+  },
+  "ZenBusiness": {
+   "ats": "greenhouse",
+   "slug": "zenbusiness"
   },
   "Zip": {
    "ats": "ashby",
@@ -1199,6 +1295,10 @@
   "Zscaler": {
    "ats": "greenhouse",
    "slug": "zscaler"
+  },
+  "firsthand": {
+   "ats": "greenhouse",
+   "slug": "firsthand"
   },
   "iManage": {
    "ats": "greenhouse",
@@ -1235,6 +1335,7 @@
   "ashby:baseten:114188ad-ce2b-4cbf-afd1-c1ce118dd6b9": "2026-12-04T19:44:18.010969+00:00",
   "ashby:baseten:5a1a7b6c-646b-495c-911a-8fa435c78b6f": "2026-11-15T20:41:38.452073+00:00",
   "ashby:baseten:fdbbf773-0857-4771-8b90-f3dfa1d8683f": "2026-11-15T20:41:38.452073+00:00",
+  "ashby:boredm:2541f962-adc7-4b6e-a000-98d32e165ce9": "2026-12-28T21:31:41.502344+00:00",
   "ashby:brainco:135184c8-1623-4ddd-890f-ef0ad8e9d4a8": "2026-11-15T20:41:38.452073+00:00",
   "ashby:brainco:cfdd60e3-ca4b-463d-8ee9-9e6abbe4261a": "2026-11-15T20:41:38.452073+00:00",
   "ashby:braintrust:0a099dbd-0972-426c-ba10-fc280135de43": "2026-11-15T20:41:38.452073+00:00",
@@ -1478,6 +1579,7 @@
   "ashby:talkiatry:82042109-f26f-4f47-b2a2-4e21d0823d2d": "2026-12-17T17:13:53.581328+00:00",
   "ashby:talkiatry:9d2ab9e2-972c-432b-9785-a0d0ce16af05": "2026-11-19T19:30:00.086965+00:00",
   "ashby:talkiatry:e9e2eb43-21ea-462e-a634-85d16ce1dfe4": "2026-12-17T17:13:53.581328+00:00",
+  "ashby:tapcheck:3f80d0ce-6cf3-442b-a010-ab1b0f650641": "2026-12-28T21:31:41.502344+00:00",
   "ashby:teleskope:0afb1aa8-27b0-4ed9-820b-046d73fc2e4f": "2026-11-16T17:42:26.914189+00:00",
   "ashby:teleskope:8a9c07ca-94ee-47c2-ae3d-b5f9f8cd1788": "2026-11-16T17:42:26.914189+00:00",
   "ashby:temporal:1aa528e5-5076-4d98-8b07-92444c692ade": "2026-11-15T20:19:26.903438+00:00",
@@ -1490,6 +1592,7 @@
   "ashby:virtuous:aff75264-7ace-4d3b-b2a3-2500ea945708": "2026-11-20T19:07:54.875478+00:00",
   "ashby:virtuous:f31e326b-485a-4314-81b5-af9a25340cdf": "2026-11-15T20:41:38.452073+00:00",
   "ashby:vitally:f74c9f35-4d7a-4082-b0fc-3a679ef5ef2a": "2026-11-19T19:30:00.086965+00:00",
+  "ashby:workyard:57145b03-30c4-4b2a-8be5-8f7f2609450b": "2026-12-28T21:31:41.502344+00:00",
   "ashby:writer:2111a9b4-8dab-4562-9692-ad7cb2c7b968": "2026-11-15T20:19:26.903438+00:00",
   "ashby:writer:2236b10d-5bd1-4968-89b9-9a1c3d17857a": "2026-12-17T17:13:53.581328+00:00",
   "ashby:writer:30144ea0-2470-4a48-b3f2-dc4df798a9e5": "2026-12-17T17:13:53.581328+00:00",
@@ -1720,6 +1823,9 @@
   "greenhouse:justworks:8356649": "2026-11-16T17:42:26.914189+00:00",
   "greenhouse:justworks:8383270": "2026-11-15T20:41:38.452073+00:00",
   "greenhouse:justworks:8404062": "2026-11-23T22:41:34.124912+00:00",
+  "greenhouse:keepersecurity:4566217009": "2026-12-28T21:31:41.502344+00:00",
+  "greenhouse:keepersecurity:4566956009": "2026-12-28T21:31:41.502344+00:00",
+  "greenhouse:keepersecurity:4566980009": "2026-12-28T21:31:41.502344+00:00",
   "greenhouse:klaviyo:8017124003": "2026-11-15T20:41:38.452073+00:00",
   "greenhouse:klaviyo:8182739003": "2026-11-15T20:41:38.452073+00:00",
   "greenhouse:klaviyo:8231770003": "2026-12-15T08:42:35.111965+00:00",
@@ -1740,6 +1846,7 @@
   "greenhouse:omadahealth:8397950": "2026-11-25T20:29:28.190999+00:00",
   "greenhouse:omadahealth:8435153": "2026-12-15T08:42:35.111965+00:00",
   "greenhouse:pandadoc:8438335": "2026-12-10T01:32:11.671603+00:00",
+  "greenhouse:paveakatroveinformationtechnologies:4766446005": "2026-12-28T21:31:41.502344+00:00",
   "greenhouse:pendo:8933351002": "2026-11-15T20:19:26.903438+00:00",
   "greenhouse:pingidentity:8912619002": "2026-11-15T20:19:26.903438+00:00",
   "greenhouse:pingidentity:8912626002": "2026-11-15T20:19:26.903438+00:00",
@@ -1839,23 +1946,24 @@
   "Abnormal Security": "2026-12-22T17:59:11.785132+00:00",
   "AgentSync": "2026-12-22T17:59:11.785132+00:00",
   "Aha!": "2026-12-22T17:59:11.785132+00:00",
-  "Aircall": "2026-12-27T17:23:51.097120+00:00",
+  "Aircall": "2026-12-28T21:31:41.502344+00:00",
   "Akido Labs": "2026-12-22T17:59:11.785132+00:00",
   "Alteryx": "2026-12-22T17:59:11.785132+00:00",
   "Apartment List": "2026-12-22T17:59:11.785132+00:00",
   "Arcteryx": "2026-12-22T17:59:11.785132+00:00",
   "Arctic Wolf": "2026-12-22T17:59:11.785132+00:00",
   "Arrows": "2026-12-22T17:59:11.785132+00:00",
-  "Ascend Analytics": "2026-12-27T17:23:51.097120+00:00",
+  "Ascend Analytics": "2026-12-28T21:31:41.502344+00:00",
   "Ascent": "2026-12-22T17:59:11.785132+00:00",
   "Athelas": "2026-12-22T17:59:11.785132+00:00",
   "AuditBoard": "2026-12-22T17:59:11.785132+00:00",
   "Avature": "2026-12-22T17:59:11.785132+00:00",
   "Backcountry": "2026-12-22T17:59:11.785132+00:00",
+  "Benchling": "2026-12-28T21:31:41.502344+00:00",
   "Birdeye": "2026-12-22T17:59:11.785132+00:00",
   "Black Diamond Equipment": "2026-12-22T17:59:11.785132+00:00",
   "Bluebeam": "2026-12-22T17:59:11.785132+00:00",
-  "Buyers Edge Platform": "2026-12-27T17:23:51.097120+00:00",
+  "Buyers Edge Platform": "2026-12-28T21:31:41.502344+00:00",
   "CHEQ": "2026-12-22T17:59:11.785132+00:00",
   "Catalyst Software": "2026-12-22T17:59:11.785132+00:00",
   "Cedar": "2026-12-22T17:59:11.785132+00:00",
@@ -1870,7 +1978,7 @@
   "Color Health": "2026-12-22T17:59:11.785132+00:00",
   "Columbia Sportswear Company": "2026-12-22T17:59:11.785132+00:00",
   "Common Room": "2026-12-22T17:59:11.785132+00:00",
-  "Copado": "2026-12-27T17:23:51.097120+00:00",
+  "Copado": "2026-12-28T21:31:41.502344+00:00",
   "Craft": "2026-12-22T17:59:11.785132+00:00",
   "Crossbeam": "2026-12-22T17:59:11.785132+00:00",
   "CrowdStrike": "2026-12-22T17:59:11.785132+00:00",
@@ -1892,7 +2000,7 @@
   "Fundraise Up": "2026-12-22T17:59:11.785132+00:00",
   "GUIDEcx": "2026-12-22T17:59:11.785132+00:00",
   "GitHub": "2026-12-22T17:59:11.785132+00:00",
-  "Givebacks": "2026-12-27T17:23:51.097120+00:00",
+  "Givebacks": "2026-12-28T21:31:41.502344+00:00",
   "Gloo": "2026-12-22T17:59:11.785132+00:00",
   "Hack The Box": "2026-12-22T17:59:11.785132+00:00",
   "Headspace": "2026-12-22T17:59:11.785132+00:00",
@@ -1921,6 +2029,7 @@
   "Moveworks": "2026-12-22T17:59:11.785132+00:00",
   "N-able": "2026-12-22T17:59:11.785132+00:00",
   "Navina": "2026-12-22T17:59:11.785132+00:00",
+  "Noom": "2026-12-28T21:31:41.502344+00:00",
   "Numerated": "2026-12-22T17:59:11.785132+00:00",
   "Papaya Global": "2026-12-22T17:59:11.785132+00:00",
   "Paperplane": "2026-12-22T17:59:11.785132+00:00",
@@ -1929,14 +2038,15 @@
   "Patagonia": "2026-12-22T17:59:11.785132+00:00",
   "Pax8": "2026-12-22T17:59:11.785132+00:00",
   "Paylocity": "2026-12-22T17:59:11.785132+00:00",
-  "Paytronix": "2026-12-27T17:23:51.097120+00:00",
-  "Pear Suite": "2026-12-27T17:23:51.097120+00:00",
+  "Paytronix": "2026-12-28T21:31:41.502344+00:00",
+  "Pear Suite": "2026-12-28T21:31:41.502344+00:00",
   "Phreesia": "2026-12-22T17:59:11.785132+00:00",
   "Pinwheel": "2026-12-22T17:59:11.785132+00:00",
   "Placer.ai": "2026-12-22T17:59:11.785132+00:00",
   "Pocus": "2026-12-22T17:59:11.785132+00:00",
   "Polimorphic": "2026-12-24T17:47:16.835555+00:00",
   "Popfly": "2026-12-22T17:59:11.785132+00:00",
+  "Portside": "2026-12-28T21:31:41.502344+00:00",
   "Postman": "2026-12-22T17:59:11.785132+00:00",
   "Procore": "2026-12-22T17:59:11.785132+00:00",
   "Propensity": "2026-12-22T17:59:11.785132+00:00",
@@ -1944,7 +2054,7 @@
   "Qualified Health": "2026-12-22T17:59:11.785132+00:00",
   "QualityAI": "2026-12-22T17:59:11.785132+00:00",
   "Quantinuum": "2026-12-22T17:59:11.785132+00:00",
-  "RADICL": "2026-12-27T17:23:51.097120+00:00",
+  "RADICL": "2026-12-28T21:31:41.502344+00:00",
   "Rattle": "2026-12-22T17:59:11.785132+00:00",
   "Redox": "2026-12-22T17:59:11.785132+00:00",
   "Retool": "2026-12-22T17:59:11.785132+00:00",
@@ -1971,11 +2081,12 @@
   "Userpilot": "2026-12-22T17:59:11.785132+00:00",
   "Virsec": "2026-12-22T17:59:11.785132+00:00",
   "Viz.ai": "2026-12-22T17:59:11.785132+00:00",
+  "Vori Health": "2026-12-28T21:31:41.502344+00:00",
   "WebPT": "2026-12-22T17:59:11.785132+00:00",
   "Weights & Biases": "2026-12-22T17:59:11.785132+00:00",
   "Welltok": "2026-12-22T17:59:11.785132+00:00",
   "Zayo": "2026-12-22T17:59:11.785132+00:00",
-  "Zus Health": "2026-12-21T20:16:43.015499+00:00",
+  "Zus Health": "2026-12-28T21:31:41.502344+00:00",
   "athenahealth": "2026-12-22T17:59:11.785132+00:00",
   "dbt Labs": "2026-12-22T17:59:11.785132+00:00",
   "env0": "2026-12-22T17:59:11.785132+00:00",

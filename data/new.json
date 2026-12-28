@@ -1,17 +1,122 @@
 [
  {
-  "id": "ashby:omni:80695f2f-f009-412e-9b05-a796f59cdaa9",
-  "company": "Omni",
-  "title": "Customer Success Manager (North America)",
-  "location": "Remote - US | San Francisco, CA | United States",
-  "url": "https://jobs.ashbyhq.com/omni/80695f2f-f009-412e-9b05-a796f59cdaa9",
-  "posted": "2026-12-23T19:24:28.739000+00:00",
-  "comp": "$128K – $180K • Offers Equity",
+  "id": "ashby:boredm:2541f962-adc7-4b6e-a000-98d32e165ce9",
+  "company": "BoreDM",
+  "title": "Solutions Engineer, Civil Design",
+  "location": "Remote, U.S. | United States, Phoenix, United States",
+  "url": "https://jobs.ashbyhq.com/boredm/2541f962-adc7-4b6e-a000-98d32e165ce9",
+  "posted": "2026-12-23T21:41:20.760000+00:00",
+  "comp": "$90K – $135K",
   "location_tag": "remote-US",
-  "company_tags": [],
+  "company_tags": [
+   "saas",
+   "denver"
+  ],
   "connections": 0,
-  "first_seen": "2026-12-25T17:48:41.490337+00:00",
-  "years": 2,
-  "excerpt": "ABOUT OMNI\nOmni is the AI analytics platform that turns company data into a trusted source of truth for AI. Built on a semantic model, Omni gives teams a governed context graph, so everyone gets the same trusted answer. Ask in plain English, refine in workbooks, or bring your data into tools like Claude, ChatGPT, Cursor, and Slack.\nOur team has spent decades building data platforms, and we started\n...\nABOUT YOU\n - 2–5 years of experience in customer success, account management, or sales at a B2B SaaS company\n - Experience managing a book of business, including owning renewals and a renewal forecast\n - A track record against retention metrics such as GRR and NDR\n - Comfortable leading commercial conversations on pricing, term length, and renewal conditions with business and procurement stakeholders\n - Experience covering a high-volume book through prioritization, segmentation, and scaled programs, not one-to-one coverage alone\n - Working knowledge of data and analytics concepts: enough to understand how customers use Omni and to know when to bring in Professional Services\n - Proficiency with Salesforce or a similar CRM, and using account data to decide where to spend your time\nNICE TO HAVES\n - Background in BI or analytics SaaS (e.g., Looker, Tableau, Power BI, dbt)\n - Experience at an early-stage, Seed–Series D startup\n - Experience with AI products, especially usage-based or credit-based pricing\nINTERVIEW PROCESS\n 1. Hiring Manager Screen (30 mins)\n 2. VP of Sales Screen (30"
+  "first_seen": "2026-12-28T21:31:41.502344+00:00",
+  "years": 5,
+  "excerpt": "ABOUT BOREDM\nBoreDM is the modern standard for subsurface data management — loved by 20+ state Departments of Transportation (DOTs) and top engineering firms globally to accelerate construction, reduce risk, and build more resilient infrastructure. Our software combines powerful data management tools with appealing, intuitive interfaces to enable engineers to efficiently generate deliverables whil\n...\nWHO YOU ARE\n - 5+ years of hands-on CAD experience in civil design, with knowledge of both Bentley OpenRoads and Autodesk Civil 3D.\n - Experience setting up workspaces, maintaining standards and templates, and getting designers unstuck.\n - A track record of training people on software.\n - Enthusiasm for being in front of customers.\n - Eagerness to learn about selling. Prior sales experience isn't required, and we'll coach you.\n - Comfort with ambiguity: at a growth stage company, not everything will be in place Day 1.\n - Experience with state DOT CAD standards, geotechnical or subsurface data, or a customer-facing role such as sales or consulting is a plus.\nWHAT YOU'LL DO\nDEMOS & SALES\n - Demo BoreDM's OpenRoads and Civil 3D integrations to engineering firms and state DOTs, working alongside our Account Executives.\n - Take a prospect's workspace files and CAD standards, rebuild their environment on your side, and demo in their context.\n - Build demo environments and talk tracks tailored to each customer's standards and workflows.\n - Sell. You'll be the technical voice in the roo"
+ },
+ {
+  "id": "ashby:tapcheck:3f80d0ce-6cf3-442b-a010-ab1b0f650641",
+  "company": "Tapcheck",
+  "title": "Lead Customer Success Manager",
+  "location": "Remote - United States | Plano, Texas, US",
+  "url": "https://jobs.ashbyhq.com/tapcheck/3f80d0ce-6cf3-442b-a010-ab1b0f650641",
+  "posted": "2026-12-23T16:31:27.629000+00:00",
+  "comp": "",
+  "location_tag": "remote-US",
+  "company_tags": [
+   "fintech"
+  ],
+  "connections": 0,
+  "first_seen": "2026-12-28T21:31:41.502344+00:00",
+  "years": 5,
+  "excerpt": "This role is open to remote or hybrid candidates. Candidates based in the Dallas area will work from our Plano, Texas headquarters Tuesday through Thursday each week. Remote candidates will ideally sit in the following states: AZ, CA, CO, FL, GA, ID, IL, LA, MA, ME, MO, NC, NJ, NV, NY, PA, SC, TX, UT, WA, WI.\nAt this time, Tapcheck does not provide sponsorship for employment-based visas (e.g., H-1B, L-1, TN, etc.). Therefore, candidates must already possess the right to work in the United States without the need for employment-based visa sponsorship now or in the future.\nAbout the Job\nThe Lead Customer Success Manager owns a portfolio of approximately 50–60 of our highest-value, most complex customers, end to end. These are strategic accounts across segments, chosen for their growth potential. This is a commercially minded account management role: you own retention, adoption, renewals and expansion for your book, and you grow what you own. You will work with stakeholders at every level, from day-to-day payroll and HR contacts to senior leaders, so customers see clear value from Tapcheck.\nThis is an individual contributor role with no direct reports. Alongside your own portfolio, you will be a go-to resource for fellow CSMs: mentoring newer teammates, sharing what works and helping improve the playbooks the team uses. The role reports to the Director of Customer Success and suits a commercially minded operator who does not take no for an answer, always finds a way and enjoys h"
+ },
+ {
+  "id": "greenhouse:keepersecurity:4566980009",
+  "company": "Keeper Security",
+  "title": "SLED Customer Success Manager, Mid-Market",
+  "location": "Remote, US",
+  "url": "https://job-boards.greenhouse.io/keepersecurity/jobs/4566980009",
+  "posted": "2026-12-23T14:52:55+00:00",
+  "comp": "",
+  "location_tag": "remote-US",
+  "company_tags": [
+   "saas"
+  ],
+  "connections": 0,
+  "first_seen": "2026-12-28T21:31:41.502344+00:00",
+  "years": null,
+  "excerpt": "Description \n Keeper is hiring a driven SLED Customer Success Manager to join our high-performing B2B sales division. This can be a 100% remote position from select locations, with an opportunity to work a hybrid schedule for candidates based in the Chicago, IL metro area.\n Keeper’s cybersecurity software is trusted by millions of people and thousands of organizations globally. Keeper is published in 23 languages and sold in over 150 countries. Join one of the fastest-growing cybersecurity companies and help protect recurring revenue, strengthen customer relationships and support public sector organizations as they secure their environments.\n About Keeper \n Keeper Security is one of the fastest-growing cybersecurity software companies, protecting thousands of organizations and millions of people in over 150 countries. Keeper is a pioneer of zero-knowledge and zero-trust security built for any IT environment. Its core offering, KeeperPAM®, is an AI-enabled, cloud-native platform that protects users, devices and infrastructure from cyber attacks. Recognized for its innovation in the Gartner Magic Quadrant for Privileged Access Management (PAM), Keeper secures passwords and passkeys, infrastructure secrets, remote connections and endpoints with role-based enforcement policies, least privilege and just-in-time access. Learn why Keeper is trusted by leading organizations to defend against modern adversaries at KeeperSecurity.com.\n About the Role \n As a SLED Customer Success Manage"
+ },
+ {
+  "id": "greenhouse:keepersecurity:4566956009",
+  "company": "Keeper Security",
+  "title": "Customer Success Manager, Mid-Market",
+  "location": "Remote, US",
+  "url": "https://job-boards.greenhouse.io/keepersecurity/jobs/4566956009",
+  "posted": "2026-12-23T14:40:28+00:00",
+  "comp": "",
+  "location_tag": "remote-US",
+  "company_tags": [
+   "saas"
+  ],
+  "connections": 0,
+  "first_seen": "2026-12-28T21:31:41.502344+00:00",
+  "years": null,
+  "excerpt": "Description \n Keeper is hiring a driven Customer Success Manager to join our high-performing B2B sales division. This can be a 100% remote position from select locations, with an opportunity to work a hybrid schedule for candidates based in the Chicago, IL metro area.\n Keeper’s cybersecurity software is trusted by millions of people and thousands of organizations globally. Keeper is published in 23 languages and sold in over 150 countries. Join one of the fastest-growing cybersecurity companies and play an important role in protecting recurring revenue, strengthening customer relationships and supporting the continued growth of our enterprise customer base.\n About Keeper \n Keeper Security is one of the fastest-growing cybersecurity software companies that protects thousands of organizations and millions of people in over 150 countries. Keeper is a pioneer of zero-knowledge and zero-trust security built for any IT environment. Its core offering, KeeperPAM®, is an AI-enabled, cloud-native platform that protects all users, devices and infrastructure from cyber attacks. Recognized for its innovation in the Gartner Magic Quadrant for Privileged Access Management (PAM), Keeper secures passwords and passkeys, infrastructure secrets, remote connections and endpoints with role-based enforcement policies, least privilege and just-in-time access. Learn why Keeper is trusted by leading organizations to defend against modern adversaries at KeeperSecurity.com.\n About the Role \n As a Custom"
+ },
+ {
+  "id": "ashby:workyard:57145b03-30c4-4b2a-8be5-8f7f2609450b",
+  "company": "Workyard",
+  "title": "Software Implementation Specialist (United States)",
+  "location": "United States - Remote | San Francisco Bay Area, California, United States",
+  "url": "https://jobs.ashbyhq.com/workyard/57145b03-30c4-4b2a-8be5-8f7f2609450b",
+  "posted": "2026-12-23T09:25:30.006000+00:00",
+  "comp": "$70,000 - $80,000",
+  "location_tag": "remote-US",
+  "company_tags": [
+   "saas"
+  ],
+  "connections": 0,
+  "first_seen": "2026-12-28T21:31:41.502344+00:00",
+  "years": 5,
+  "excerpt": "Workyard is a growing startup developing an industry changing workforce management SaaS solution for the construction industry. In a market where $300 billion is spent annually on labor, we are fundamentally transforming the experience for both companies and workers by adding trust, transparency, and modern technologies to the work management process.\nWe are seeking a Software Implementation Speci\n...\nRequirements\n - 5+ years experience in Implementation for a SaaS solution\n - Understanding of business process and data mapping\n - Strong analytical and problem-solving abilities, with proficiency in troubleshooting and identifying multiple options for resolution\n - Excellent communication and problem-solving skills\n - Multi-tasking abilities\n - Adaptability to a fast paced, and constantly changing environment\n - Aptitude and appetite to learn new technologies\n - Patience when handling tough cases or clients\n - Bonus points for domain knowledge in payroll applications or the construction industry\nBenefits\nComprehensive benefits including Aetna medical, dental, and vision coverage, Flexible Spending Accounts (FSA), Teladoc virtual care, One Medical membership, Kindbody family-building support, an Employee Assistance Program, 401(k) retirement plan through Empower, and pre-tax commuter benefits (for those based in our San Francisco office).\nEqual Opportunity Employer\nWorkyard is an Equal Opportunity Employer and does not discriminate based on race, color, religion, sex, sexual ori"
+ },
+ {
+  "id": "greenhouse:keepersecurity:4566217009",
+  "company": "Keeper Security",
+  "title": "Technical Implementation Specialist",
+  "location": "Remote, US",
+  "url": "https://job-boards.greenhouse.io/keepersecurity/jobs/4566217009",
+  "posted": "2026-12-22T20:16:19+00:00",
+  "comp": "",
+  "location_tag": "remote-US",
+  "company_tags": [
+   "saas"
+  ],
+  "connections": 0,
+  "first_seen": "2026-12-28T21:31:41.502344+00:00",
+  "years": 4,
+  "excerpt": "Keeper is hiring a Technical Implementation Specialist to join our B2B Support team. This is a 100% remote position from select locations, with an opportunity to work a hybrid schedule for candidates based in the Chicago, IL metro area.\n Keeper’s cybersecurity software is trusted by millions of people and thousands of organizations worldwide. Keeper is published in 23 languages and sold in over 15\n...\nQualifications \n 4+ years of progressive experience in SaaS implementation, technica"
+ },
+ {
+  "id": "greenhouse:paveakatroveinformationtechnologies:4766446005",
+  "company": "Pave",
+  "title": "Senior Solutions Consultant",
+  "location": "San Francisco, CA | San Francisco",
+  "url": "https://job-boards.greenhouse.io/paveakatroveinformationtechnologies/jobs/4766446005",
+  "posted": "2026-12-22T04:30:58+00:00",
+  "comp": "$215,000",
+  "location_tag": "relocation-NYC/SF",
+  "company_tags": [
+   "saas"
+  ],
+  "connections": 0,
+  "first_seen": "2026-12-28T21:31:41.502344+00:00",
+  "years": 5,
+  "excerpt": "Who We Are \n At Pave, we're building the industry’s leading compensation platform, combining the world's largest real-time compensation dataset with deep expertise in AI and machine learning. Our platform is perfecting the art and science of pay to give 9,000+ companies unparalleled confidence in every compensation decision. \n Top tier companies like OpenAI, McDonald’s, Instacart, Atlassian, Affir\n...\nWhat You'll Bring \n 5+ years of experience in solutions consulting, sales engineering, or a similar presales role, ideally selling to enterprise buyers\n A track record of supporting complex, multi-stakeholder deals through technical wins and contributing to revenue targets\n Strong discovery skills and a clear, customer-specific storytelling style, with comfort presenting to executives\n Working knowledge of enterprise SaaS and HR technology, including HRIS, ATS, or equity management integrations\n Knowledge of compensation, total rewards, or HR processes, or a record of learning a technical domain quickly\n Fluency with AI tools and enthusiasm for selling agentic products honestly, including their current limits\n Comfort discussing APIs, data flows, and security questions with technical buyers\n A collaborative, coachable approach: you partner as an equal with AEs, Product, and teammates, and you lift those around you\n Experience at a startup or high-growth B2B software company (preferred)\n Able to work in our San Francisco office on our hybrid schedule; Bachelors degree obtained\n B"
  }
 ]
