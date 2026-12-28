@@ -873,6 +873,14 @@
   "role": "Enterprise Solutions Consultant",
   "source": "Feed"
  },
+ "ashby:omni:80695f2f-f009-412e-9b05-a796f59cdaa9": {
+  "company": "Omni",
+  "first_seen": "2026-12-25T12:46:50.610267+00:00",
+  "outcome": "Shown (fit 8)",
+  "role": "Customer Success Manager (North America)",
+  "source": "feed",
+  "url": "https://jobs.ashbyhq.com/omni/80695f2f-f009-412e-9b05-a796f59cdaa9"
+ },
  "ashby:openai:1feb4383-2671-43f1-8ab6-6b06e63104ef": {
   "company": "OpenAI",
   "first_seen": "2026-12-21T12:45:41.826818+00:00",
@@ -1607,7 +1615,7 @@
  "ashby:writer:30144ea0-2470-4a48-b3f2-dc4df798a9e5": {
   "company": "Writer",
   "first_seen": "2026-12-18T12:45:11.580581+00:00",
-  "outcome": "Shown (fit 7, 1d, $90-110K, 2 yrs, enterprise AI; listing shows SF/Chi/NYC - confirm remote)",
+  "outcome": "Expired (no action)",
   "role": "Sales Development Representative (US)",
   "source": "Feed",
   "url": "https://jobs.ashbyhq.com/WRITER/30144ea0-2470-4a48-b3f2-dc4df798a9e5"
@@ -1687,6 +1695,14 @@
   "outcome": "Excluded (size exception, evergreen repost)",
   "role": "Solutions Engineer, DX",
   "source": "PreSales Collective"
+ },
+ "builtin:10036650": {
+  "company": "EQS Group",
+  "first_seen": "2026-12-28T12:48:31.284933+00:00",
+  "outcome": "Shown (fit 7, Denver hybrid, $80-95K, date unclear)",
+  "role": "Customer Success Manager",
+  "source": "Built In",
+  "url": "https://www.builtincolorado.com/job/customer-success-manager/10036650"
  },
  "builtin:10101005": {
   "company": "Mesh",
@@ -3763,7 +3779,7 @@
  "builtin:13737405": {
   "company": "Enumerate",
   "first_seen": "2026-12-18T12:45:11.580581+00:00",
-  "outcome": "Shown (fit 7, 1d, remote US, $70-100K OTE, no SDR exp required, HOA/property mgmt domain, Built In apply)",
+  "outcome": "Expired (no action)",
   "role": "SDR",
   "source": "Built In",
   "url": "https://www.builtincolorado.com/job/sdr/13737405"
@@ -3794,7 +3810,7 @@
  "builtin:13749500": {
   "company": "Progyny",
   "first_seen": "2026-12-18T12:45:11.580581+00:00",
-  "outcome": "Worth a look (5, <24h, remote Mid-West residents, $90-105K, 3-5 yrs benefits, size unclear, Built In apply)",
+  "outcome": "Expired (no action)",
   "role": "Client Success Manager, Mid Market - Mid-West",
   "source": "Built In",
   "url": "https://www.builtincolorado.com/job/client-success-manager-mid-market-mid-west/13749500"
@@ -3802,7 +3818,7 @@
  "builtin:13750858": {
   "company": "Opendate",
   "first_seen": "2026-12-18T12:45:11.580581+00:00",
-  "outcome": "Worth a look (5, <24h, remote US, no range, 3-5+ yrs, 10-25% travel, Built In apply)",
+  "outcome": "Expired (no action)",
   "role": "Client Success Manager",
   "source": "Built In",
   "url": "https://www.builtincolorado.com/job/client-success-manager/13750858"
@@ -4037,6 +4053,14 @@
   "role": "Customer Success Manager",
   "source": "builtin"
  },
+ "builtin:13837071": {
+  "company": "Ooma",
+  "first_seen": "2026-12-28T12:48:31.284933+00:00",
+  "outcome": "Excluded (size over 1000)",
+  "role": "Implementation Specialist",
+  "source": "Built In",
+  "url": "https://builtin.com/job/implementation-specialist/13837071"
+ },
  "builtin:13837759": {
   "company": "EverCommerce",
   "first_seen": "2026-12-22T12:47:58.322498+00:00",
@@ -4057,6 +4081,14 @@
   "outcome": "Low fit (4, size, title only)",
   "role": "Customer Success Manager",
   "source": "builtin"
+ },
+ "builtin:13839640": {
+  "company": "Grafana Labs",
+  "first_seen": "2026-12-28T12:48:31.284933+00:00",
+  "outcome": "Excluded (size over 1000, senior)",
+  "role": "Senior Solutions Engineer, Acquisition",
+  "source": "Built In",
+  "url": "https://builtin.com/job/senior-solutions-engineer-acquisition-central-remote/13839640"
  },
  "builtin:13840728": {
   "company": "Leap Tools",
@@ -5018,7 +5050,7 @@
  "greenhouse:cordance:5513675008": {
   "company": "Cordance",
   "first_seen": "2026-12-18T12:45:11.580581+00:00",
-  "outcome": "Shown (fit 7, <24h, remote US, no range, no years stated, SaaS holding co)",
+  "outcome": "Expired (no action)",
   "role": "Onboarding & Implementation Specialist",
   "source": "Feed",
   "url": "https://job-boards.greenhouse.io/cordance/jobs/5513675008"
@@ -6165,7 +6197,7 @@
  "greenhouse:toast:8496338": {
   "company": "Toast",
   "first_seen": "2026-12-18T12:45:11.580581+00:00",
-  "outcome": "Referral - apply via referral (fit 5, <24h, remote US, $93-149K, 6 yrs gap, 2 connections)",
+  "outcome": "Expired (no action)",
   "role": "Enterprise Onboarding Consultant III, Sports & Entertainment",
   "source": "Feed",
   "url": "https://careers.toasttab.com/jobs?gh_jid=8496338"
@@ -6347,6 +6379,14 @@
   "role": "Senior Forward Deployed Engineer, Managed Services",
   "source": "Feed"
  },
+ "li:4318517865": {
+  "company": "Rillet",
+  "first_seen": "2026-12-28T12:48:31.284933+00:00",
+  "outcome": "Excluded (age, employer posted Jul)",
+  "role": "Solutions Consultant",
+  "source": "LinkedIn alert",
+  "url": "https://www.linkedin.com/jobs/view/4318517865/"
+ },
  "li:4328814876": {
   "company": "Pinterest",
   "first_seen": "2026-12-22T12:47:58.322498+00:00",
@@ -6379,6 +6419,14 @@
   "source": "linkedin",
   "url": "https://www.linkedin.com/jobs/view/4387488738/"
  },
+ "li:4387600300": {
+  "company": "Ramp",
+  "first_seen": "2026-12-28T12:48:31.284933+00:00",
+  "outcome": "Excluded (age, employer posted Aug 4)",
+  "role": "Customer Activation Manager | Commercial",
+  "source": "LinkedIn alert",
+  "url": "https://www.linkedin.com/jobs/view/4387600300/"
+ },
  "li:4408721807": {
   "company": "Anrok",
   "first_seen": "2026-12-23T12:47:34.411153+00:00",
@@ -6386,6 +6434,22 @@
   "role": "Solutions Engineer, Pre Sales",
   "source": "linkedin",
   "url": "https://www.linkedin.com/jobs/view/4408721807/"
+ },
+ "li:4410073368": {
+  "company": "Dynatrace",
+  "first_seen": "2026-12-28T12:48:31.284933+00:00",
+  "outcome": "Shown (fit 8, Denver, $90K OTE, size exception, date unclear)",
+  "role": "Sales Development Representative",
+  "source": "LinkedIn alert",
+  "url": "https://www.linkedin.com/jobs/view/4410073368/"
+ },
+ "li:4414725546": {
+  "company": "RingCentral",
+  "first_seen": "2026-12-28T12:48:31.284933+00:00",
+  "outcome": "Shown (fit 7, Denver hybrid, $52.5-89K, size exception, date unclear)",
+  "role": "Business Development Representative",
+  "source": "LinkedIn alert",
+  "url": "https://www.linkedin.com/jobs/view/4414725546/"
  },
  "li:4419528877": {
   "company": "Foundation Medicine",
@@ -6417,6 +6481,22 @@
   "role": "Staff Software Engineer, Big Data Storage",
   "source": "li",
   "url": "https://www.linkedin.com/jobs/view/4424937233/"
+ },
+ "li:4426579399": {
+  "company": "Listen Labs",
+  "first_seen": "2026-12-28T12:48:31.284933+00:00",
+  "outcome": "Excluded (age, employer posted Oct)",
+  "role": "Business Development Representative",
+  "source": "LinkedIn alert",
+  "url": "https://www.linkedin.com/jobs/view/4426579399/"
+ },
+ "li:4426687202": {
+  "company": "Valon",
+  "first_seen": "2026-12-28T12:48:31.284933+00:00",
+  "outcome": "Excluded (age, employer posted Jun)",
+  "role": "Sales Engineer",
+  "source": "LinkedIn alert",
+  "url": "https://www.linkedin.com/jobs/view/4426687202/"
  },
  "li:4427655743": {
   "company": "Pinterest",
@@ -6520,6 +6600,14 @@
   "source": "li",
   "url": "https://www.linkedin.com/jobs/view/4461614278/"
  },
+ "li:4461704785": {
+  "company": "Harper",
+  "first_seen": "2026-12-28T12:48:31.284933+00:00",
+  "outcome": "Excluded (age, employer posted May)",
+  "role": "Sales Development Representative",
+  "source": "LinkedIn alert",
+  "url": "https://www.linkedin.com/jobs/view/4461704785/"
+ },
  "li:4462080849": {
   "company": "Toast",
   "first_seen": "2026-12-22T12:47:58.322498+00:00",
@@ -6565,6 +6653,14 @@
   "source": "linkedin",
   "url": "https://www.linkedin.com/jobs/view/4464131401/"
  },
+ "li:4465322344": {
+  "company": "Peloton Consulting Group",
+  "first_seen": "2026-12-28T12:48:31.284933+00:00",
+  "outcome": "Low fit (3, Oracle consulting domain)",
+  "role": "Technical Implementation Consultant - Analyst",
+  "source": "LinkedIn alert",
+  "url": "https://www.linkedin.com/jobs/view/4465322344/"
+ },
  "li:4465605269": {
   "company": "Gusto",
   "first_seen": "2026-11-15T12:00:00+00:00",
@@ -6596,6 +6692,14 @@
   "role": "Senior Solutions Consultant",
   "source": "li",
   "url": "https://www.linkedin.com/jobs/view/4471848932/"
+ },
+ "li:4471981236": {
+  "company": "Artie",
+  "first_seen": "2026-12-28T12:48:31.284933+00:00",
+  "outcome": "Excluded (age, employer posted Aug 30)",
+  "role": "Solutions Engineer",
+  "source": "LinkedIn alert",
+  "url": "https://www.linkedin.com/jobs/view/4471981236/"
  },
  "li:4472035995": {
   "company": "Jumio Corporation",
@@ -6730,6 +6834,14 @@
   "source": "linkedin",
   "url": "https://www.linkedin.com/jobs/view/4479390027/"
  },
+ "li:4479434176": {
+  "company": "Checkout.com",
+  "first_seen": "2026-12-28T12:48:31.284933+00:00",
+  "outcome": "Excluded (people manager)",
+  "role": "Manager, Solutions Engineering (Sales)",
+  "source": "LinkedIn alert",
+  "url": "https://www.linkedin.com/jobs/view/4479434176/"
+ },
  "li:4479645099": {
   "company": "Garner Health",
   "first_seen": "2026-12-22T12:47:58.322498+00:00",
@@ -6762,6 +6874,14 @@
   "source": "li",
   "url": "https://www.linkedin.com/jobs/view/4480142771/"
  },
+ "li:4480491649": {
+  "company": "LangChain",
+  "first_seen": "2026-12-28T12:48:31.284933+00:00",
+  "outcome": "Low fit (3, APAC coverage)",
+  "role": "Sales Development Representative (APAC Coverage)",
+  "source": "LinkedIn alert",
+  "url": "https://www.linkedin.com/jobs/view/4480491649/"
+ },
  "li:4480575002": {
   "company": "Gusto",
   "first_seen": "2026-12-22T12:47:58.322498+00:00",
@@ -6786,6 +6906,46 @@
   "source": "li",
   "url": "https://www.linkedin.com/jobs/view/4481009573/"
  },
+ "li:4481147712": {
+  "company": "Trimble Inc.",
+  "first_seen": "2026-12-28T12:48:31.284933+00:00",
+  "outcome": "Excluded (people manager, size)",
+  "role": "Manager, Customer Success",
+  "source": "LinkedIn alert",
+  "url": "https://www.linkedin.com/jobs/view/4481147712/"
+ },
+ "li:4481769774": {
+  "company": "Ramp",
+  "first_seen": "2026-12-28T12:48:31.284933+00:00",
+  "outcome": "Excluded (age, employer posted Sep 3)",
+  "role": "Sales Development Representative | Commercial",
+  "source": "LinkedIn alert",
+  "url": "https://www.linkedin.com/jobs/view/4481769774/"
+ },
+ "li:4481771686": {
+  "company": "Ramp",
+  "first_seen": "2026-12-28T12:48:31.284933+00:00",
+  "outcome": "Excluded (age, employer posted Sep 3)",
+  "role": "Sales Development Representative, Mid-Market",
+  "source": "LinkedIn alert",
+  "url": "https://www.linkedin.com/jobs/view/4481771686/"
+ },
+ "li:4481785488": {
+  "company": "Pump.co",
+  "first_seen": "2026-12-28T12:48:31.284933+00:00",
+  "outcome": "Excluded (age, employer posted Oct 20)",
+  "role": "Business Development Representative",
+  "source": "LinkedIn alert",
+  "url": "https://www.linkedin.com/jobs/view/4481785488/"
+ },
+ "li:4482118304": {
+  "company": "Pave",
+  "first_seen": "2026-12-28T12:48:31.284933+00:00",
+  "outcome": "Excluded (age, not among recent Pave postings)",
+  "role": "Customer Success Engineer",
+  "source": "LinkedIn alert",
+  "url": "https://www.linkedin.com/jobs/view/4482118304/"
+ },
  "li:4482171191": {
   "company": "ECP",
   "first_seen": "2026-12-24T12:47:04.355616+00:00",
@@ -6794,12 +6954,28 @@
   "source": "linkedin",
   "url": "https://www.linkedin.com/jobs/view/4482171191/"
  },
+ "li:4482197073": {
+  "company": "Clarivate",
+  "first_seen": "2026-12-28T12:48:31.284933+00:00",
+  "outcome": "Low fit (3, IP domain, size)",
+  "role": "Implementation Consultant (Intellectual Property)",
+  "source": "LinkedIn alert",
+  "url": "https://www.linkedin.com/jobs/view/4482197073/"
+ },
  "li:4482714137": {
   "company": "Lovable",
   "first_seen": "2026-11-15T12:00:00+00:00",
   "outcome": "Excluded (location: Boston)",
   "role": "AI-Led Scaled Customer Success Manager",
   "source": "LinkedIn"
+ },
+ "li:4482742990": {
+  "company": "Sovos",
+  "first_seen": "2026-12-28T12:48:31.284933+00:00",
+  "outcome": "Shown (fit 8, Boulder, size exception, no range, date unclear)",
+  "role": "Business Development Representative II",
+  "source": "LinkedIn alert",
+  "url": "https://www.linkedin.com/jobs/view/4482742990/"
  },
  "li:4482751177": {
   "company": "Elation Health",
@@ -6808,6 +6984,22 @@
   "role": "Engagement Advisor",
   "source": "LinkedIn",
   "url": "https://www.linkedin.com/jobs/view/4482751177"
+ },
+ "li:4482776728": {
+  "company": "SRS Acquiom",
+  "first_seen": "2026-12-28T12:48:31.284933+00:00",
+  "outcome": "Excluded (age, employer posted Oct 22)",
+  "role": "Onboarding Associate",
+  "source": "LinkedIn alert",
+  "url": "https://www.linkedin.com/jobs/view/4482776728/"
+ },
+ "li:4482789176": {
+  "company": "SRS Acquiom",
+  "first_seen": "2026-12-28T12:48:31.284933+00:00",
+  "outcome": "Excluded (age, employer posted Oct 22)",
+  "role": "Onboarding Associate",
+  "source": "LinkedIn alert",
+  "url": "https://www.linkedin.com/jobs/view/4482789176/"
  },
  "li:4482820306": {
   "company": "Ramp",
@@ -6910,6 +7102,14 @@
   "role": "Systems Integration Manager I",
   "source": "linkedin",
   "url": "https://www.linkedin.com/jobs/view/4487849803/"
+ },
+ "li:4487864135": {
+  "company": "OnePlan",
+  "first_seen": "2026-12-28T12:48:31.284933+00:00",
+  "outcome": "Shown (fit 8, remote US, no range, date unclear)",
+  "role": "Business Development Representative (BDR)",
+  "source": "LinkedIn alert",
+  "url": "https://www.linkedin.com/jobs/view/4487864135/"
  },
  "li:4488061542": {
   "company": "Stripe",
@@ -7126,6 +7326,14 @@
   "source": "linkedin",
   "url": "https://www.linkedin.com/jobs/view/4489172330/"
  },
+ "li:4489286557": {
+  "company": "LiveRamp",
+  "first_seen": "2026-12-28T12:48:31.284933+00:00",
+  "outcome": "Excluded (size over 1000, fit 6)",
+  "role": "Implementation Consultant",
+  "source": "LinkedIn alert",
+  "url": "https://www.linkedin.com/jobs/view/4489286557/"
+ },
  "li:4489357094": {
   "company": "Oracle",
   "first_seen": "2026-11-15T12:00:00+00:00",
@@ -7141,6 +7349,14 @@
   "role": "Forward Deployed Engineer, Onboarding Services",
   "source": "LinkedIn",
   "url": "https://www.linkedin.com/jobs/view/4489502217"
+ },
+ "li:4489545091": {
+  "company": "Workhelix",
+  "first_seen": "2026-12-28T12:48:31.284933+00:00",
+  "outcome": "Excluded (age, employer posted Sep 18)",
+  "role": "Business Development Representative",
+  "source": "LinkedIn alert",
+  "url": "https://www.linkedin.com/jobs/view/4489545091/"
  },
  "li:4489977476": {
   "company": "Alivo",
@@ -7331,6 +7547,14 @@
   "source": "LinkedIn alert",
   "url": "https://www.linkedin.com/comm/jobs/view/4494869866/"
  },
+ "li:4494972254": {
+  "company": "Portside",
+  "first_seen": "2026-12-28T12:48:31.284933+00:00",
+  "outcome": "Excluded (age, employer posted Nov 4)",
+  "role": "Customer Success Manager",
+  "source": "LinkedIn alert",
+  "url": "https://www.linkedin.com/jobs/view/4494972254/"
+ },
  "li:4495102702": {
   "company": "Spring Health",
   "first_seen": "2026-12-25T12:46:50.610267+00:00",
@@ -7354,6 +7578,14 @@
   "role": "Strategic Customer Success Manager",
   "source": "LinkedIn alert",
   "url": "https://www.linkedin.com/comm/jobs/view/4495445158/"
+ },
+ "li:4495701936": {
+  "company": "Infosys",
+  "first_seen": "2026-12-28T12:48:31.284933+00:00",
+  "outcome": "Excluded (size over 1000)",
+  "role": "Customer Onboarding Specialist",
+  "source": "LinkedIn alert",
+  "url": "https://www.linkedin.com/jobs/view/4495701936/"
  },
  "li:4495729151": {
   "company": "PeakMetrics",
@@ -7394,6 +7626,14 @@
   "role": "Sales Engineer - Mid Market - West",
   "source": "linkedin",
   "url": "https://www.linkedin.com/jobs/view/4496073311/"
+ },
+ "li:4496141139": {
+  "company": "Nofence",
+  "first_seen": "2026-12-28T12:48:31.284933+00:00",
+  "outcome": "Worth a look (5)",
+  "role": "Customer Success Specialist",
+  "source": "LinkedIn alert",
+  "url": "https://nofence.teamtailor.com/jobs/8838748-customer-success-specialist"
  },
  "li:4496522460": {
   "company": "Numa",
@@ -7451,6 +7691,14 @@
   "source": "linkedin",
   "url": "https://jobs.ashbyhq.com/Roadrunner/f9bd71a2-8fb7-45f6-88c4-695560461837"
  },
+ "li:4496986130": {
+  "company": "Advarra",
+  "first_seen": "2026-12-28T12:48:31.284933+00:00",
+  "outcome": "Excluded (size over 1000, fit 4: 3+ yrs healthcare tech)",
+  "role": "Application Implementation Specialist",
+  "source": "LinkedIn alert",
+  "url": "https://www.linkedin.com/jobs/view/4496986130/"
+ },
  "li:4497064538": {
   "company": "Altvia",
   "first_seen": "2026-12-03T12:46:00.047827+00:00",
@@ -7490,6 +7738,14 @@
   "role": "Onboarding Manager, Professional Services",
   "source": "LinkedIn"
  },
+ "li:4497633577": {
+  "company": "Stratus",
+  "first_seen": "2026-12-28T12:48:31.284933+00:00",
+  "outcome": "Low fit (3, construction/MEP platform background required)",
+  "role": "Technical Onboarding Manager",
+  "source": "LinkedIn alert",
+  "url": "https://www.linkedin.com/jobs/view/4497633577/"
+ },
  "li:4497680522": {
   "company": "Medtronic",
   "first_seen": "2026-12-23T12:47:34.411153+00:00",
@@ -7497,6 +7753,38 @@
   "role": "Customer Success Manager (Endoscopy)",
   "source": "linkedin",
   "url": "https://www.linkedin.com/jobs/view/4497680522/"
+ },
+ "li:4497703167": {
+  "company": "Everbridge",
+  "first_seen": "2026-12-28T12:48:31.284933+00:00",
+  "outcome": "Excluded (age, employer posted Nov 18)",
+  "role": "Solutions Consultant",
+  "source": "LinkedIn alert",
+  "url": "https://www.linkedin.com/jobs/view/4497703167/"
+ },
+ "li:4497802579": {
+  "company": "Blytheco",
+  "first_seen": "2026-12-28T12:48:31.284933+00:00",
+  "outcome": "Low fit (3, Acumatica ERP required)",
+  "role": "Acumatica Solutions Engineer",
+  "source": "LinkedIn alert",
+  "url": "https://www.linkedin.com/jobs/view/4497802579/"
+ },
+ "li:4498205940": {
+  "company": "Ateme",
+  "first_seen": "2026-12-28T12:48:31.284933+00:00",
+  "outcome": "Low fit (3, video streaming domain, quota)",
+  "role": "Customer Success Manager",
+  "source": "LinkedIn alert",
+  "url": "https://www.linkedin.com/jobs/view/4498205940/"
+ },
+ "li:4498242951": {
+  "company": "Postman",
+  "first_seen": "2026-12-28T12:48:31.284933+00:00",
+  "outcome": "Shown (fit 7, SF relocation, date unclear)",
+  "role": "Customer Success Engineer",
+  "source": "LinkedIn alert",
+  "url": "https://www.linkedin.com/jobs/view/4498242951/"
  },
  "li:4498324616": {
   "company": "Palo Alto Networks",
@@ -7793,6 +8081,14 @@
   "source": "linkedin",
   "url": "https://www.linkedin.com/jobs/view/4503824989/"
  },
+ "li:4503870361": {
+  "company": "Swooped",
+  "first_seen": "2026-12-28T12:48:31.284933+00:00",
+  "outcome": "Excluded (aggregator)",
+  "role": "Customer Success Manager - Mid Market",
+  "source": "LinkedIn alert",
+  "url": "https://www.linkedin.com/jobs/view/4503870361/"
+ },
  "li:4504043399": {
   "company": "Haystack",
   "first_seen": "2026-12-23T12:47:34.411153+00:00",
@@ -7840,6 +8136,14 @@
   "role": "Business Implementation Manager",
   "source": "linkedin",
   "url": "https://www.linkedin.com/jobs/view/4504096048/"
+ },
+ "li:4504270188": {
+  "company": "TalentHop",
+  "first_seen": "2026-12-28T12:48:31.284933+00:00",
+  "outcome": "Excluded (aggregator)",
+  "role": "Senior Project Manager II, Client Onboarding & Implementation",
+  "source": "LinkedIn alert",
+  "url": "https://www.linkedin.com/jobs/view/4504270188/"
  },
  "li:4504314969": {
   "company": "Cuvo Health",
@@ -7945,6 +8249,14 @@
   "source": "linkedin",
   "url": "https://www.linkedin.com/jobs/view/4505108269/"
  },
+ "li:4505248438": {
+  "company": "Jack",
+  "first_seen": "2026-12-28T12:48:31.284933+00:00",
+  "outcome": "Excluded (recruiter, employer not named)",
+  "role": "Customer Success Manager",
+  "source": "LinkedIn alert",
+  "url": "https://www.linkedin.com/jobs/view/4505248438/"
+ },
  "li:4505475506": {
   "company": "Maxima",
   "first_seen": "2026-12-24T12:47:04.355616+00:00",
@@ -7968,6 +8280,38 @@
   "role": "Business Development Representative",
   "source": "linkedin",
   "url": "https://www.linkedin.com/jobs/view/4505487259/"
+ },
+ "li:4506109596": {
+  "company": "Toast",
+  "first_seen": "2026-12-28T12:48:31.284933+00:00",
+  "outcome": "Low fit (2, Referral, Spanish required)",
+  "role": "Senior Customer Success Manager I, Emerging Markets - Regional Mid-Market (Spanish)",
+  "source": "LinkedIn alert",
+  "url": "https://www.linkedin.com/jobs/view/4506109596/"
+ },
+ "li:4506378215": {
+  "company": "Swooped",
+  "first_seen": "2026-12-28T12:48:31.284933+00:00",
+  "outcome": "Excluded (aggregator)",
+  "role": "Manager, Client Onboarding and Implementation",
+  "source": "LinkedIn alert",
+  "url": "https://www.linkedin.com/jobs/view/4506378215/"
+ },
+ "li:4506621536": {
+  "company": "Ramp",
+  "first_seen": "2026-12-28T12:48:31.284933+00:00",
+  "outcome": "Excluded (age; Ramp enterprise tier)",
+  "role": "Customer Activation Manager | Enterprise Bill Pay & Procurement",
+  "source": "LinkedIn alert",
+  "url": "https://www.linkedin.com/jobs/view/4506621536/"
+ },
+ "li:4506626240": {
+  "company": "Ramp",
+  "first_seen": "2026-12-28T12:48:31.284933+00:00",
+  "outcome": "Excluded (age; Ramp enterprise tier)",
+  "role": "Customer Activation Manager | Enterprise Bill Pay & Procurement",
+  "source": "LinkedIn alert",
+  "url": "https://www.linkedin.com/jobs/view/4506626240/"
  },
  "li:alert-hike-gtm-1219": {
   "company": "Hike Medical",
@@ -8109,7 +8453,7 @@
  "rippling:radicl-defense:26c570f3-8f64-43f1-a641-52cfeb9471b3": {
   "company": "RADICL",
   "first_seen": "2026-12-18T12:45:11.580581+00:00",
-  "outcome": "Worth a look (5, Boulder, date unclear, ~$60-80K, cybersecurity, 1-3 yrs)",
+  "outcome": "Expired (no action)",
   "role": "Business Development Representative",
   "source": "Feed",
   "url": "https://ats.rippling.com/radicl-defense/jobs/26c570f3-8f64-43f1-a641-52cfeb9471b3"
@@ -8267,6 +8611,14 @@
   "role": "Client Success Manager - Mid Market",
   "source": "LinkedIn"
  },
+ "url:https://apply.careers.dynatrace.com/job/apply/1304135500/": {
+  "company": "Dynatrace",
+  "first_seen": "2026-12-28T12:48:31.284933+00:00",
+  "outcome": "Shown (fit 8)",
+  "role": "Sales Development Representative",
+  "source": "employer",
+  "url": "https://apply.careers.dynatrace.com/job/apply/1304135500/"
+ },
  "url:https://job-boards.greenhouse.io/eltropyinc/jobs/4563055009": {
   "company": "Eltropy",
   "first_seen": "2026-12-24T12:47:04.355616+00:00",
@@ -8299,6 +8651,14 @@
   "source": "linkedin",
   "url": "https://jobs.ashbyhq.com/omni/80695f2f-f009-412e-9b05-a796f59cdaa9"
  },
+ "url:https://jobs.lever.co/everbridge/b71742f6-9299-497e-a47b-2c8cf43e642e": {
+  "company": "Everbridge",
+  "first_seen": "2026-12-28T12:48:31.284933+00:00",
+  "outcome": "Excluded (pay, $40-50K base)",
+  "role": "Business Development Representative",
+  "source": "employer",
+  "url": "https://jobs.lever.co/everbridge/b71742f6-9299-497e-a47b-2c8cf43e642e"
+ },
  "url:https://jobs.lever.co/sprypointservices/5cd5cfb9-6972-4a9e-904e-a254fdc37f95": {
   "company": "SpryPoint",
   "first_seen": "2026-12-24T12:47:04.355616+00:00",
@@ -8306,6 +8666,14 @@
   "role": "Sales Development Representative",
   "source": "web",
   "url": "https://jobs.lever.co/sprypointservices/5cd5cfb9-6972-4a9e-904e-a254fdc37f95"
+ },
+ "url:https://nofence.teamtailor.com/jobs/8838748-customer-success-specialist": {
+  "company": "Nofence",
+  "first_seen": "2026-12-28T12:48:31.284933+00:00",
+  "outcome": "Worth a look (5)",
+  "role": "Customer Success Specialist",
+  "source": "employer",
+  "url": "https://nofence.teamtailor.com/jobs/8838748-customer-success-specialist"
  },
  "url:https://www.google.com/about/careers/applications/jobs/results/108059394289083078": {
   "company": "Google",
