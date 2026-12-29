@@ -1,21 +1,20 @@
 [
  {
-  "id": "greenhouse:brex:8993718002",
-  "company": "Brex",
-  "title": "Enterprise Customer Success Manager",
-  "location": "San Francisco, California, United States | New York, NY | San Francisco, CA | Seattle, WA | Vancouver | Seattle, Washington, United States | New York, NY | San Francisco, CA | Seattle, WA | Vancouver | Vancouver, British Columbia, Canada | New York, NY | San Francisco, CA | Seattle, WA | Vancouver | New York, New York, United States | New York, NY | San Francisco, CA | Seattle, WA | Vancouver",
+  "id": "greenhouse:alloy:9001221002",
+  "company": "Alloy",
+  "title": "Senior Solutions Engineer, Strategic Accounts",
+  "location": "Remote, United States | Alloy San Francisco",
   "remote": null,
-  "url": "https://www.brex.com/careers/8993718002?gh_jid=8993718002",
-  "posted": "2026-12-18T21:37:31+00:00",
-  "comp": "$130,000 - $165,000",
+  "url": "https://www.alloy.com/about/jobs/detail?gh_jid=9001221002&gh_jid=9001221002",
+  "posted": "2026-12-28T23:53:21+00:00",
+  "comp": "$170,000 to $185,000",
   "ats": "greenhouse",
-  "location_tag": "relocation-NYC/SF",
+  "location_tag": "remote-US",
   "company_tags": [
-   "fintech",
-   "linkedin-follow"
+   "fintech"
   ],
   "connections": 0,
-  "first_seen": "2026-12-26T16:52:39.615865+00:00"
+  "first_seen": "2026-12-29T18:52:42.599779+00:00"
  },
  {
   "id": "ashby:airwallex:ded2dd49-2b6c-4a1e-af73-9fc4003b9310",
@@ -172,23 +171,6 @@
   "first_seen": "2026-12-15T08:42:35.111965+00:00"
  },
  {
-  "id": "greenhouse:lattice:8979936002",
-  "company": "Lattice",
-  "title": "GTM Engineer (Temporary)",
-  "location": "Remote - US | Remote - U.S.",
-  "remote": null,
-  "url": "https://lattice.com/job?gh_jid=8979936002",
-  "posted": "2026-12-18T22:29:04+00:00",
-  "comp": "",
-  "ats": "greenhouse",
-  "location_tag": "remote-US",
-  "company_tags": [
-   "saas"
-  ],
-  "connections": 0,
-  "first_seen": "2026-12-19T15:55:29.139373+00:00"
- },
- {
   "id": "ashby:notion:9c657032-41df-4799-99e6-28c8da06d5cb",
   "company": "Notion",
   "title": "Enterprise Business Development Representative",
@@ -276,24 +258,6 @@
   "first_seen": "2026-12-22T17:59:11.785132+00:00"
  },
  {
-  "id": "greenhouse:launchdarkly:8239249003",
-  "company": "LaunchDarkly",
-  "title": "Senior Partner Solutions Engineer",
-  "location": "Remote - US Central",
-  "remote": null,
-  "url": "https://job-boards.greenhouse.io/launchdarkly/jobs/8239249003",
-  "posted": "2026-12-18T23:30:38+00:00",
-  "comp": "$220,200 - $302,720",
-  "ats": "greenhouse",
-  "location_tag": "remote-US",
-  "company_tags": [
-   "saas",
-   "linkedin-follow"
-  ],
-  "connections": 0,
-  "first_seen": "2026-12-21T20:16:43.015499+00:00"
- },
- {
   "id": "greenhouse:datadog:8498418",
   "company": "Datadog",
   "title": "Enterprise Sales Engineer - TOLA",
@@ -326,23 +290,6 @@
   ],
   "connections": 2,
   "first_seen": "2026-12-22T17:59:11.785132+00:00"
- },
- {
-  "id": "ashby:modal:670abc68-f1a0-415e-ac90-8bd477746d9b",
-  "company": "Modal",
-  "title": "GTM Engineer - AE Velocity",
-  "location": "San Francisco | New York | San Francisco, California, USA",
-  "remote": false,
-  "url": "https://jobs.ashbyhq.com/modal/670abc68-f1a0-415e-ac90-8bd477746d9b",
-  "posted": "2026-12-18T21:58:05.272000+00:00",
-  "comp": "$230K – $265K",
-  "ats": "ashby",
-  "location_tag": "relocation-NYC/SF",
-  "company_tags": [
-   "saas"
-  ],
-  "connections": 0,
-  "first_seen": "2026-12-19T15:55:29.139373+00:00"
  },
  {
   "id": "greenhouse:anthropic:5517985008",
@@ -431,6 +378,40 @@
   ],
   "connections": 0,
   "first_seen": "2026-12-23T17:55:03.593142+00:00"
+ },
+ {
+  "id": "ashby:commure:faeeff7f-b1f9-4db2-93ff-99da570f85b0",
+  "company": "Commure",
+  "title": "Forward Deployed Engineer",
+  "location": "Mountain View, CA | Phoenix, AZ | Austin, TX | Los Angeles, CA | Boston, MA | New York City, NY | San Francisco, CA | Mountain View, CA, USA",
+  "remote": true,
+  "url": "https://jobs.ashbyhq.com/Commure/faeeff7f-b1f9-4db2-93ff-99da570f85b0",
+  "posted": "2026-12-29T06:21:10.052000+00:00",
+  "comp": "$150K – $190K • Offers Equity",
+  "ats": "ashby",
+  "location_tag": "remote-US",
+  "company_tags": [
+   "healthtech"
+  ],
+  "connections": 0,
+  "first_seen": "2026-11-19T19:30:00.086965+00:00"
+ },
+ {
+  "id": "ashby:commure:61965fb1-439b-4d66-9d75-ab7b0197b705",
+  "company": "Commure",
+  "title": "Senior Forward Deployed Engineer",
+  "location": "Mountain View, CA | Phoenix, AZ | Austin, TX | Los Angeles, CA | Boston, MA | New York City, NY | San Francisco, CA | Mountain View, CA, USA",
+  "remote": true,
+  "url": "https://jobs.ashbyhq.com/Commure/61965fb1-439b-4d66-9d75-ab7b0197b705",
+  "posted": "2026-12-29T06:21:19.469000+00:00",
+  "comp": "$180K – $230K • Offers Equity",
+  "ats": "ashby",
+  "location_tag": "remote-US",
+  "company_tags": [
+   "healthtech"
+  ],
+  "connections": 0,
+  "first_seen": "2026-12-12T04:15:03.834159+00:00"
  },
  {
   "id": "greenhouse:zocdoc:8503389",
@@ -688,6 +669,40 @@
   "first_seen": "2026-12-24T17:47:16.835555+00:00"
  },
  {
+  "id": "greenhouse:chainguard:4738970006",
+  "company": "Chainguard",
+  "title": "Senior GSI Partner Manager - AMER",
+  "location": "United States - Remote | Remote - US",
+  "remote": null,
+  "url": "https://job-boards.greenhouse.io/chainguard/jobs/4738970006",
+  "posted": "2026-12-29T00:42:53+00:00",
+  "comp": "$145,000 — $170,000",
+  "ats": "greenhouse",
+  "location_tag": "remote-US",
+  "company_tags": [
+   "connection"
+  ],
+  "connections": 1,
+  "first_seen": "2026-12-29T18:52:42.599779+00:00"
+ },
+ {
+  "id": "greenhouse:chainguard:4738967006",
+  "company": "Chainguard",
+  "title": "Senior India GSI Partner Manager - West",
+  "location": "California - Remote; Colorado - Remote; Washington - Remote | Remote - US",
+  "remote": null,
+  "url": "https://job-boards.greenhouse.io/chainguard/jobs/4738967006",
+  "posted": "2026-12-29T00:44:44+00:00",
+  "comp": "$145,000 — $170,000",
+  "ats": "greenhouse",
+  "location_tag": "CO",
+  "company_tags": [
+   "connection"
+  ],
+  "connections": 1,
+  "first_seen": "2026-12-29T18:52:42.599779+00:00"
+ },
+ {
   "id": "greenhouse:swoogo:4766969005",
   "company": "Swoogo",
   "title": "Sales Development Representative Manager",
@@ -942,6 +957,23 @@
   "first_seen": "2026-12-28T21:31:41.502344+00:00"
  },
  {
+  "id": "greenhouse:keepersecurity:4570794009",
+  "company": "Keeper Security",
+  "title": "Business Development Representative, Enterprise",
+  "location": "Remote, US",
+  "remote": null,
+  "url": "https://job-boards.greenhouse.io/keepersecurity/jobs/4570794009",
+  "posted": "2026-12-28T22:39:29+00:00",
+  "comp": "",
+  "ats": "greenhouse",
+  "location_tag": "remote-US",
+  "company_tags": [
+   "saas"
+  ],
+  "connections": 0,
+  "first_seen": "2026-12-29T18:52:42.599779+00:00"
+ },
+ {
   "id": "greenhouse:keepersecurity:4566956009",
   "company": "Keeper Security",
   "title": "Customer Success Manager, Mid-Market",
@@ -1043,5 +1075,22 @@
   ],
   "connections": 0,
   "first_seen": "2026-12-28T21:31:41.502344+00:00"
+ },
+ {
+  "id": "greenhouse:muckrack:9000733002",
+  "company": "Muck Rack",
+  "title": "Outbound Sales Development Representative, Strategic Accounts",
+  "location": "Remote (United States) | Muck Rack",
+  "remote": null,
+  "url": "https://job-boards.greenhouse.io/muckrack/jobs/9000733002",
+  "posted": "2026-12-28T16:23:01+00:00",
+  "comp": "$80,840",
+  "ats": "greenhouse",
+  "location_tag": "remote-US",
+  "company_tags": [
+   "saas"
+  ],
+  "connections": 0,
+  "first_seen": "2026-12-29T18:52:42.599779+00:00"
  }
 ]
