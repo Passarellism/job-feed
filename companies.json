@@ -3479,5 +3479,13 @@
    "saas",
    "denver"
   ]
+ },
+ {
+  "name": "Muck Rack",
+  "slug": "muckrack",
+  "ats": "greenhouse",
+  "tags": [
+   "saas"
+  ]
  }
 ]
