@@ -139,7 +139,7 @@
  {
   "id": "ashby:harvey:2aaa1dab-b27a-4f4d-b4ac-ca8886d37411",
   "company": "Harvey",
-  "title": "Enterprise Customer Success Manager",
+  "title": "Enterprise Customer Success Manager (Dallas)",
   "location": "Dallas | Dallas, Texas, United States",
   "remote": true,
   "url": "https://jobs.ashbyhq.com/harvey/2aaa1dab-b27a-4f4d-b4ac-ca8886d37411",
@@ -207,7 +207,7 @@
  {
   "id": "greenhouse:asana:8304422",
   "company": "Asana",
-  "title": "Sales Engineer, L3",
+  "title": "Sales Engineer",
   "location": "Chicago | US IL Chicago - Remote",
   "remote": null,
   "url": "https://www.asana.com/jobs/apply/8304422?gh_jid=8304422",
@@ -309,59 +309,6 @@
   "first_seen": "2026-12-23T17:55:03.593142+00:00"
  },
  {
-  "id": "greenhouse:anthropic:5515771008",
-  "company": "Anthropic",
-  "title": "Finance Systems Integration Engineer",
-  "location": "San Francisco, CA",
-  "remote": null,
-  "url": "https://job-boards.greenhouse.io/anthropic/jobs/5515771008",
-  "posted": "2026-12-19T21:47:23+00:00",
-  "comp": "$210,000 — $270,000",
-  "ats": "greenhouse",
-  "location_tag": "relocation-NYC/SF",
-  "company_tags": [
-   "saas"
-  ],
-  "connections": 0,
-  "first_seen": "2026-12-20T16:10:52.762475+00:00"
- },
- {
-  "id": "greenhouse:toast:8501857",
-  "company": "Toast",
-  "title": "Senior Customer Success Manager I, Emerging Markets - Regional Mid-Market (Spanish)",
-  "location": "Remote  | Remote - USA",
-  "remote": null,
-  "url": "https://careers.toasttab.com/jobs?gh_jid=8501857",
-  "posted": "2026-12-23T21:20:37+00:00",
-  "comp": "$95,000 — $152,000",
-  "ats": "greenhouse",
-  "location_tag": "remote-US",
-  "company_tags": [
-   "saas",
-   "linkedin-follow"
-  ],
-  "connections": 2,
-  "first_seen": "2026-12-24T17:47:16.835555+00:00"
- },
- {
-  "id": "greenhouse:toast:8501853",
-  "company": "Toast",
-  "title": "Senior Customer Success Manager I, Regional Mid-Market",
-  "location": "Remote  | Remote - USA",
-  "remote": null,
-  "url": "https://careers.toasttab.com/jobs?gh_jid=8501853",
-  "posted": "2026-12-21T22:57:59+00:00",
-  "comp": "$95,000 — $152,000",
-  "ats": "greenhouse",
-  "location_tag": "remote-US",
-  "company_tags": [
-   "saas",
-   "linkedin-follow"
-  ],
-  "connections": 2,
-  "first_seen": "2026-12-24T17:47:16.835555+00:00"
- },
- {
   "id": "greenhouse:okta:8511390",
   "company": "Okta",
   "title": "Senior Solutions Engineer, Okta",
@@ -429,6 +376,24 @@
   ],
   "connections": 0,
   "first_seen": "2026-12-23T17:55:03.593142+00:00"
+ },
+ {
+  "id": "greenhouse:garnerhealth:6308290004",
+  "company": "Garner Health",
+  "title": "Senior Client Success Manager, Gold",
+  "location": "Remote",
+  "remote": null,
+  "url": "https://job-boards.greenhouse.io/garnerhealth/jobs/6308290004",
+  "posted": "2026-12-29T20:29:46+00:00",
+  "comp": "$125,000 to $150,000",
+  "ats": "greenhouse",
+  "location_tag": "remote-unclear",
+  "company_tags": [
+   "healthtech",
+   "linkedin-follow"
+  ],
+  "connections": 0,
+  "first_seen": "2026-12-30T23:07:20.087348+00:00"
  },
  {
   "id": "ashby:cognition:31d6fdfd-4395-40a2-8ead-33c7ceb6d06b",
@@ -654,12 +619,12 @@
  {
   "id": "greenhouse:databricks:8975456002",
   "company": "Databricks",
-  "title": "AI FDE (Forward Deployed Engineer), Master’s/PhD New Grad (2027)",
+  "title": "AI FDE (Forward Deployed Engineer) - New Grad (2027)",
   "location": "New York City, New York; San Francisco, California | Remote - California",
   "remote": null,
   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8975456002",
   "posted": "2026-12-23T18:42:43+00:00",
-  "comp": "",
+  "comp": "$150,000 — $160,000",
   "ats": "greenhouse",
   "location_tag": "remote-unclear",
   "company_tags": [
@@ -667,6 +632,40 @@
   ],
   "connections": 0,
   "first_seen": "2026-12-24T17:47:16.835555+00:00"
+ },
+ {
+  "id": "ashby:payscale:e72fe859-ff8d-4b2d-9069-fc50f8232993",
+  "company": "Payscale",
+  "title": "Implementation Manager II",
+  "location": "Remote-United States | US",
+  "remote": true,
+  "url": "https://jobs.ashbyhq.com/Payscale/e72fe859-ff8d-4b2d-9069-fc50f8232993",
+  "posted": "2026-12-29T22:23:33.072000+00:00",
+  "comp": "$70,560 – $105,840 • Offers Bonus • 10% CBP",
+  "ats": "ashby",
+  "location_tag": "remote-US",
+  "company_tags": [
+   "linkedin-follow"
+  ],
+  "connections": 0,
+  "first_seen": "2026-12-30T23:07:20.087348+00:00"
+ },
+ {
+  "id": "ashby:payscale:472c4687-2084-4374-962b-59e3d6255728",
+  "company": "Payscale",
+  "title": "Implementation Manager I",
+  "location": "Remote-United States | US",
+  "remote": true,
+  "url": "https://jobs.ashbyhq.com/Payscale/472c4687-2084-4374-962b-59e3d6255728",
+  "posted": "2026-12-29T22:23:04.638000+00:00",
+  "comp": "$62,720 – $94,080 • Offers Bonus • 10% CBP",
+  "ats": "ashby",
+  "location_tag": "remote-US",
+  "company_tags": [
+   "linkedin-follow"
+  ],
+  "connections": 0,
+  "first_seen": "2026-12-30T23:07:20.087348+00:00"
  },
  {
   "id": "greenhouse:chainguard:4738970006",
@@ -689,13 +688,13 @@
   "id": "greenhouse:chainguard:4738967006",
   "company": "Chainguard",
   "title": "Senior India GSI Partner Manager - West",
-  "location": "California - Remote; Colorado - Remote; Washington - Remote | Remote - US",
+  "location": "California - Remote | Remote - US",
   "remote": null,
   "url": "https://job-boards.greenhouse.io/chainguard/jobs/4738967006",
   "posted": "2026-12-29T00:44:44+00:00",
   "comp": "$145,000 — $170,000",
   "ats": "greenhouse",
-  "location_tag": "CO",
+  "location_tag": "remote-US",
   "company_tags": [
    "connection"
   ],
@@ -940,6 +939,21 @@
   "first_seen": "2026-12-25T17:48:41.490337+00:00"
  },
  {
+  "id": "ashby:chamelio:cc9331d3-cd3e-4459-8311-dfb21c7af09d",
+  "company": "Chamelio",
+  "title": "Sales Development Representative",
+  "location": "Boston, MA | Boston, MA , United States",
+  "remote": true,
+  "url": "https://jobs.ashbyhq.com/chamelio/cc9331d3-cd3e-4459-8311-dfb21c7af09d",
+  "posted": "2026-12-29T20:52:13.661000+00:00",
+  "comp": "",
+  "ats": "ashby",
+  "location_tag": "remote-US",
+  "company_tags": [],
+  "connections": 0,
+  "first_seen": "2026-12-30T23:07:20.087348+00:00"
+ },
+ {
   "id": "greenhouse:paveakatroveinformationtechnologies:4766446005",
   "company": "Pave",
   "title": "Senior Solutions Consultant",
@@ -955,6 +969,91 @@
   ],
   "connections": 0,
   "first_seen": "2026-12-28T21:31:41.502344+00:00"
+ },
+ {
+  "id": "ashby:harperinsure:ff621379-3a3e-427a-b588-938ca26d502d",
+  "company": "Harper Insurance",
+  "title": "Customer Success Manager, AI-Native",
+  "location": "San Francisco | San Francisco, California, United States",
+  "remote": false,
+  "url": "https://jobs.ashbyhq.com/harperinsure/ff621379-3a3e-427a-b588-938ca26d502d",
+  "posted": "2026-12-30T07:11:01.037000+00:00",
+  "comp": "$110K – $130K • Offers Equity",
+  "ats": "ashby",
+  "location_tag": "relocation-NYC/SF",
+  "company_tags": [
+   "fintech"
+  ],
+  "connections": 0,
+  "first_seen": "2026-12-30T23:07:20.087348+00:00"
+ },
+ {
+  "id": "ashby:harperinsure:ee057d2e-a2b8-4de0-84b9-ce991ada8455",
+  "company": "Harper Insurance",
+  "title": "Forward Deployed Operations",
+  "location": "San Francisco | San Francisco, California, United States",
+  "remote": false,
+  "url": "https://jobs.ashbyhq.com/harperinsure/ee057d2e-a2b8-4de0-84b9-ce991ada8455",
+  "posted": "2026-12-30T07:12:07.609000+00:00",
+  "comp": "$125K – $170K • Offers Equity • Offers Bonus",
+  "ats": "ashby",
+  "location_tag": "relocation-NYC/SF",
+  "company_tags": [
+   "fintech"
+  ],
+  "connections": 0,
+  "first_seen": "2026-12-30T23:07:20.087348+00:00"
+ },
+ {
+  "id": "ashby:harperinsure:b6b66e14-ff6d-4105-a6ba-57c2270e04c3",
+  "company": "Harper Insurance",
+  "title": "Forward Deployed Operator, Customer Operations",
+  "location": "San Francisco | San Francisco, California, United States",
+  "remote": false,
+  "url": "https://jobs.ashbyhq.com/harperinsure/b6b66e14-ff6d-4105-a6ba-57c2270e04c3",
+  "posted": "2026-12-30T07:16:42.189000+00:00",
+  "comp": "$150K – $180K • Offers Equity • Offers Bonus",
+  "ats": "ashby",
+  "location_tag": "relocation-NYC/SF",
+  "company_tags": [
+   "fintech"
+  ],
+  "connections": 0,
+  "first_seen": "2026-12-30T23:07:20.087348+00:00"
+ },
+ {
+  "id": "ashby:harperinsure:e145357b-4104-43be-b8fe-ddd27684905d",
+  "company": "Harper Insurance",
+  "title": "Sales Development Representative",
+  "location": "San Francisco | San Francisco, California, United States",
+  "remote": false,
+  "url": "https://jobs.ashbyhq.com/harperinsure/e145357b-4104-43be-b8fe-ddd27684905d",
+  "posted": "2026-12-30T07:31:10.348000+00:00",
+  "comp": "$70K – $130K • Offers Equity • Multiple Ranges",
+  "ats": "ashby",
+  "location_tag": "relocation-NYC/SF",
+  "company_tags": [
+   "fintech"
+  ],
+  "connections": 0,
+  "first_seen": "2026-12-30T23:07:20.087348+00:00"
+ },
+ {
+  "id": "ashby:harperinsure:19ae788d-276f-4a91-a48c-cd08c29b7543",
+  "company": "Harper Insurance",
+  "title": "Sales Development Representative Manager",
+  "location": "San Francisco | San Francisco, California, United States",
+  "remote": false,
+  "url": "https://jobs.ashbyhq.com/harperinsure/19ae788d-276f-4a91-a48c-cd08c29b7543",
+  "posted": "2026-12-30T07:32:02.012000+00:00",
+  "comp": "$120K – $140K",
+  "ats": "ashby",
+  "location_tag": "relocation-NYC/SF",
+  "company_tags": [
+   "fintech"
+  ],
+  "connections": 0,
+  "first_seen": "2026-12-30T23:07:20.087348+00:00"
  },
  {
   "id": "greenhouse:keepersecurity:4570794009",
