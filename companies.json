@@ -3496,5 +3496,13 @@
    "saas",
    "denver"
   ]
+ },
+ {
+  "name": "CloudBees",
+  "slug": "cloudbees",
+  "ats": "ashby",
+  "tags": [
+   "saas"
+  ]
  }
 ]
