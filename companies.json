@@ -3504,5 +3504,13 @@
   "tags": [
    "saas"
   ]
+ },
+ {
+  "name": "FloQast",
+  "slug": "floqast",
+  "ats": "lever",
+  "tags": [
+   "fintech"
+  ]
  }
 ]
