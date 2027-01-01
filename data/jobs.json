@@ -68,23 +68,6 @@
   "first_seen": "2026-12-23T17:55:03.593142+00:00"
  },
  {
-  "id": "ashby:hex:7aad1dab-bcc7-4b35-8cbe-7d9d6f19189e",
-  "company": "Hex",
-  "title": "Sales Engineer, Commercial Mid-Market",
-  "location": "Remote - US | San Francisco | New York | United States",
-  "remote": true,
-  "url": "https://jobs.ashbyhq.com/hex/7aad1dab-bcc7-4b35-8cbe-7d9d6f19189e",
-  "posted": "2026-12-21T19:12:50.960000+00:00",
-  "comp": "$175K – $235K • Offers Equity",
-  "ats": "ashby",
-  "location_tag": "remote-US",
-  "company_tags": [
-   "saas"
-  ],
-  "connections": 0,
-  "first_seen": "2026-12-21T20:16:43.015499+00:00"
- },
- {
   "id": "ashby:attio:ce226be1-8237-41ce-b5ca-97c18d3ca8e6",
   "company": "Attio",
   "title": "Solutions Engineer [Pre and Post-Sales] - SMB",
@@ -100,40 +83,6 @@
   ],
   "connections": 0,
   "first_seen": "2026-12-24T17:47:16.835555+00:00"
- },
- {
-  "id": "ashby:harvey:2aaa1dab-b27a-4f4d-b4ac-ca8886d37411",
-  "company": "Harvey",
-  "title": "Enterprise Customer Success Manager (Dallas)",
-  "location": "Dallas | Dallas, Texas, United States",
-  "remote": true,
-  "url": "https://jobs.ashbyhq.com/harvey/2aaa1dab-b27a-4f4d-b4ac-ca8886d37411",
-  "posted": "2026-12-22T18:09:22.597000+00:00",
-  "comp": "$160K – $185K • Offers Equity • OTE 80/20",
-  "ats": "ashby",
-  "location_tag": "remote-US",
-  "company_tags": [
-   "saas"
-  ],
-  "connections": 0,
-  "first_seen": "2026-12-23T17:55:03.593142+00:00"
- },
- {
-  "id": "ashby:harvey:161de0e8-7def-4650-8205-7c8566489453",
-  "company": "Harvey",
-  "title": "Customer Success Manager, Enterprise Public Sector",
-  "location": "New York | New York, New York, USA",
-  "remote": true,
-  "url": "https://jobs.ashbyhq.com/harvey/161de0e8-7def-4650-8205-7c8566489453",
-  "posted": "2026-12-21T21:09:45.130000+00:00",
-  "comp": "$165K – $185K • Offers Equity • OTE 80/20",
-  "ats": "ashby",
-  "location_tag": "remote-US",
-  "company_tags": [
-   "saas"
-  ],
-  "connections": 0,
-  "first_seen": "2026-12-15T08:42:35.111965+00:00"
  },
  {
   "id": "ashby:notion:c95e9307-edfd-4c4d-8020-1b6eef7c1e26",
@@ -168,76 +117,6 @@
   ],
   "connections": 0,
   "first_seen": "2026-12-24T17:47:16.835555+00:00"
- },
- {
-  "id": "ashby:amplitude:9a1c7a02-43ec-4c50-b769-861e36333d80",
-  "company": "Amplitude",
-  "title": "Senior Solutions Consultant, Emerging Enterprise - West",
-  "location": "San Francisco  | Seattle | Remote - Colorado | Remote - Missouri | Remote-California | Remote - Illinois | Remote - Arizona | Salt Lake City | Remote - Nevada | Remote - Texas | Minneapolis | Remote - Indiana | San Diego | Portland | Remote - Oregon | Scottsdale | Dallas | Austin | Denver | Los Angeles | Remote - Washington | Phoenix | Houston | Indianapolis | Chicago | San Francisco, California, United States",
-  "remote": true,
-  "url": "https://jobs.ashbyhq.com/amplitude/9a1c7a02-43ec-4c50-b769-861e36333d80",
-  "posted": "2026-12-22T14:48:17.946000+00:00",
-  "comp": "$174K – $291K • Offers Equity • Offers Commission • Multiple Ranges",
-  "ats": "ashby",
-  "location_tag": "CO",
-  "company_tags": [
-   "saas",
-   "linkedin-follow"
-  ],
-  "connections": 0,
-  "first_seen": "2026-12-22T17:59:11.785132+00:00"
- },
- {
-  "id": "ashby:amplitude:07945e8c-e957-43d0-a563-b5912be838ae",
-  "company": "Amplitude",
-  "title": "Solutions Consultant, Emerging Enterprise - West",
-  "location": "San Francisco  | Seattle | Remote - Colorado | Remote - Missouri | Remote - Minnesota | Remote-California | Remote - Illinois | Remote - Arizona | Salt Lake City | Las Vegas | Remote - Nevada | Remote - Texas | Remote - Indiana | Washington DC | San Diego | Portland | Remote - Oregon | Scottsdale | Dallas | Austin | Denver | Los Angeles | St Louis | Phoenix | Houston | Indianapolis | Chicago | San Francisco, California, United States",
-  "remote": false,
-  "url": "https://jobs.ashbyhq.com/amplitude/07945e8c-e957-43d0-a563-b5912be838ae",
-  "posted": "2026-12-22T15:46:38.640000+00:00",
-  "comp": "$151K – $252K • Offers Equity • Offers Commission • Multiple Ranges",
-  "ats": "ashby",
-  "location_tag": "CO",
-  "company_tags": [
-   "saas",
-   "linkedin-follow"
-  ],
-  "connections": 0,
-  "first_seen": "2026-12-22T17:59:11.785132+00:00"
- },
- {
-  "id": "greenhouse:datadog:8498418",
-  "company": "Datadog",
-  "title": "Enterprise Sales Engineer - TOLA",
-  "location": "Texas, USA, Remote | Remote - Texas",
-  "remote": null,
-  "url": "https://careers.datadoghq.com/detail/8498418/?gh_jid=8498418",
-  "posted": "2026-12-21T19:30:44+00:00",
-  "comp": "$118,000 — $157,000",
-  "ats": "greenhouse",
-  "location_tag": "remote-US",
-  "company_tags": [
-   "saas"
-  ],
-  "connections": 2,
-  "first_seen": "2026-12-21T20:16:43.015499+00:00"
- },
- {
-  "id": "greenhouse:datadog:8443104",
-  "company": "Datadog",
-  "title": "Senior Sales Engineer - Key Accounts",
-  "location": "New York, USA, Remote | Remote - New York",
-  "remote": null,
-  "url": "https://careers.datadoghq.com/detail/8443104/?gh_jid=8443104",
-  "posted": "2026-12-22T17:02:55+00:00",
-  "comp": "$149,000 — $198,000",
-  "ats": "greenhouse",
-  "location_tag": "remote-US",
-  "company_tags": [
-   "saas"
-  ],
-  "connections": 2,
-  "first_seen": "2026-12-22T17:59:11.785132+00:00"
  },
  {
   "id": "greenhouse:anthropic:5517985008",
@@ -359,23 +238,6 @@
   ],
   "connections": 0,
   "first_seen": "2026-12-23T17:55:03.593142+00:00"
- },
- {
-  "id": "ashby:cognition:1c199b6b-0d6a-4dac-b1cc-f8d9894fe24b",
-  "company": "Cognition",
-  "title": "GTM Engineer",
-  "location": "San Francisco | United States",
-  "remote": false,
-  "url": "https://jobs.ashbyhq.com/cognition/1c199b6b-0d6a-4dac-b1cc-f8d9894fe24b",
-  "posted": "2026-12-22T02:04:48.227000+00:00",
-  "comp": "",
-  "ats": "ashby",
-  "location_tag": "relocation-NYC/SF",
-  "company_tags": [
-   "linkedin-follow"
-  ],
-  "connections": 0,
-  "first_seen": "2026-12-22T17:59:11.785132+00:00"
  },
  {
   "id": "ashby:grow-therapy:6e00d02a-6939-4fef-ab90-2016a954c574",
@@ -684,23 +546,6 @@
   "first_seen": "2026-12-23T17:55:03.593142+00:00"
  },
  {
-  "id": "ashby:sereact:6b930054-a810-4321-8709-5863474c2ba0",
-  "company": "Sereact",
-  "title": "Customer Success Manager - North America",
-  "location": "United States | Boston, Massachusetts, US",
-  "remote": true,
-  "url": "https://jobs.ashbyhq.com/sereact/6b930054-a810-4321-8709-5863474c2ba0",
-  "posted": "2026-12-22T08:34:58.957000+00:00",
-  "comp": "$85,000-$110,000",
-  "ats": "ashby",
-  "location_tag": "remote-US",
-  "company_tags": [
-   "saas"
-  ],
-  "connections": 0,
-  "first_seen": "2026-12-22T17:59:11.785132+00:00"
- },
- {
   "id": "greenhouse:appfire:4766281005",
   "company": "Appfire",
   "title": "Customer Success Manager",
@@ -736,40 +581,6 @@
   "first_seen": "2026-12-23T17:55:03.593142+00:00"
  },
  {
-  "id": "greenhouse:imanage:4564988009",
-  "company": "iManage",
-  "title": "Customer Success Manager, Closing Folders",
-  "location": "Remote, Canada | Remote - United States",
-  "remote": null,
-  "url": "https://job-boards.greenhouse.io/imanage/jobs/4564988009",
-  "posted": "2026-12-22T15:22:37+00:00",
-  "comp": "",
-  "ats": "greenhouse",
-  "location_tag": "remote-US",
-  "company_tags": [
-   "saas"
-  ],
-  "connections": 0,
-  "first_seen": "2026-12-23T17:55:03.593142+00:00"
- },
- {
-  "id": "greenhouse:imanage:4563437009",
-  "company": "iManage",
-  "title": "Customer Success Manager, Closing Folders (West Coast)",
-  "location": "Remote, United States | Remote - United States",
-  "remote": null,
-  "url": "https://job-boards.greenhouse.io/imanage/jobs/4563437009",
-  "posted": "2026-12-22T15:20:23+00:00",
-  "comp": "$90,000 — $125,000",
-  "ats": "greenhouse",
-  "location_tag": "remote-US",
-  "company_tags": [
-   "saas"
-  ],
-  "connections": 0,
-  "first_seen": "2026-12-23T17:55:03.593142+00:00"
- },
- {
   "id": "greenhouse:brighthire:6304757004",
   "company": "BrightHire",
   "title": "Founding Solutions Engineer",
@@ -779,23 +590,6 @@
   "posted": "2026-12-22T20:23:07+00:00",
   "comp": "",
   "ats": "greenhouse",
-  "location_tag": "remote-US",
-  "company_tags": [
-   "saas"
-  ],
-  "connections": 0,
-  "first_seen": "2026-12-23T17:55:03.593142+00:00"
- },
- {
-  "id": "ashby:serval:e023c4b2-2c19-4f53-a93f-b6d944723d66",
-  "company": "Serval",
-  "title": "Solutions Engineer, Federal",
-  "location": "Remote | Washington DC | United States",
-  "remote": true,
-  "url": "https://jobs.ashbyhq.com/Serval/e023c4b2-2c19-4f53-a93f-b6d944723d66",
-  "posted": "2026-12-22T17:46:21.130000+00:00",
-  "comp": "$300K • Offers Equity",
-  "ats": "ashby",
   "location_tag": "remote-US",
   "company_tags": [
    "saas"
@@ -838,23 +632,6 @@
   "first_seen": "2026-12-23T17:55:03.593142+00:00"
  },
  {
-  "id": "ashby:serval:89674c69-da44-4847-8f9a-b43bad312fee",
-  "company": "Serval",
-  "title": "Solutions Engineer, SLED",
-  "location": "Remote | United States",
-  "remote": true,
-  "url": "https://jobs.ashbyhq.com/Serval/89674c69-da44-4847-8f9a-b43bad312fee",
-  "posted": "2026-12-22T17:59:26.017000+00:00",
-  "comp": "",
-  "ats": "ashby",
-  "location_tag": "remote-US",
-  "company_tags": [
-   "saas"
-  ],
-  "connections": 0,
-  "first_seen": "2026-12-23T17:55:03.593142+00:00"
- },
- {
   "id": "ashby:omni:80695f2f-f009-412e-9b05-a796f59cdaa9",
   "company": "Omni",
   "title": "Customer Success Manager (North America)",
@@ -883,23 +660,6 @@
   "company_tags": [],
   "connections": 0,
   "first_seen": "2026-12-30T23:07:20.087348+00:00"
- },
- {
-  "id": "greenhouse:paveakatroveinformationtechnologies:4766446005",
-  "company": "Pave",
-  "title": "Senior Solutions Consultant",
-  "location": "San Francisco, CA | San Francisco",
-  "remote": null,
-  "url": "https://job-boards.greenhouse.io/paveakatroveinformationtechnologies/jobs/4766446005",
-  "posted": "2026-12-22T04:30:58+00:00",
-  "comp": "$215,000",
-  "ats": "greenhouse",
-  "location_tag": "relocation-NYC/SF",
-  "company_tags": [
-   "saas"
-  ],
-  "connections": 0,
-  "first_seen": "2026-12-28T21:31:41.502344+00:00"
  },
  {
   "id": "ashby:harperinsure:ff621379-3a3e-427a-b588-938ca26d502d",
@@ -1139,5 +899,22 @@
   ],
   "connections": 0,
   "first_seen": "2026-12-31T18:49:43.831959+00:00"
+ },
+ {
+  "id": "lever:floqast:b1e515ac-d7f8-476c-b6d6-c175a4603222",
+  "company": "FloQast",
+  "title": "Technical Solutions Consultant, Integrations",
+  "location": "United States",
+  "remote": true,
+  "url": "https://jobs.lever.co/floqast/b1e515ac-d7f8-476c-b6d6-c175a4603222",
+  "posted": "2026-12-30T14:39:55.273000+00:00",
+  "comp": "$107,000 - $145,000",
+  "ats": "lever",
+  "location_tag": "remote-US",
+  "company_tags": [
+   "fintech"
+  ],
+  "connections": 0,
+  "first_seen": "2027-01-01T18:53:22.948865+00:00"
  }
 ]
